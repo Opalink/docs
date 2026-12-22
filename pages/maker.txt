@@ -1,0 +1,4 @@
+# Post maker
+> Type a headline, pick a look, save the picture.
+
+The post maker is a tool on the docs website. It makes pictures in the looks and sizes from the Social page. It has no rules of its own.

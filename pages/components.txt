@@ -1,0 +1,25 @@
+# Components
+> The parts that already exist. Reuse them before drawing a new one.
+
+Dark button: Ink fill, white label, 9 x 16 px padding on desktop and 12 x 22 on phones. Glass button: white at 14%, 1 px inner line at 16%, 14 px blur, 13 x 24 px padding on desktop and 16 x 28 on phones. Card: Panel fill, 24 px padding, 352 px high. Night panel: `#241A2A`, 440 px high, 24 px padding, heading centred and slightly high, three points along the bottom.
+
+## Which one to use
+| Part | Use it for | Do not use it for |
+|---|---|---|
+| Dark button | The one main action on a light screen | Two actions side by side |
+| Glass button | The one main action on a dark gradient | White backgrounds |
+| Card | One idea: a title and one sentence | Long text, lists, or a lone card |
+| Night panel | The one serious point on a page | More than once on a page |
+| Bloom word | One key phrase in a headline | Whole sentences or buttons |
+| Code block | Commands, code and prompts to copy | Quotes, headlines or decoration |
+| Icon link | Social profiles in the top corner | Decoration |
+
+## Rules
+- **COMPONENTS-01 [DECIDED]** Buttons are small.
+- **COMPONENTS-02 [BUILT]** One main button per screen.
+- **COMPONENTS-03 [BUILT]** Card titles are two to four words. The sentence is under 15 words.
+- **COMPONENTS-04 [PROPOSED]** A new component starts from these surfaces: white, Panel, Night, or Glass. No fifth surface.
+- **COMPONENTS-05 [PROPOSED]** Every new component gets a picture, a use and a limit in this table before it is used twice.
+
+## Still to design
+- **COMPONENTS-06 [OPEN]** Form fields, menus, tables, dialogs and notifications. Proposals for these are in [App design](#app).

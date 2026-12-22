@@ -1,0 +1,30 @@
+# Logo
+> The word Opalink, set in Inter SemiBold with tight spacing.
+
+Files: `logo/opalink-logo-ink.svg` and `logo/opalink-logo-white.svg`.
+
+## Wordmark
+- **LOGO-01 [DECIDED]** Inter SemiBold 600, letter spacing -0.07em. In Canva that is -70.
+- **LOGO-02 [DECIDED]** White on dark and on gradient. Near black purple on white.
+- **LOGO-03 [BUILT]** The wordmark changes to white by itself as dark areas pass under it on the website.
+- **LOGO-04 [PROPOSED]** Use the SVG files, not typed text, whenever the tool can place an image. The letters are already spaced.
+- **LOGO-05 [PROPOSED]** Clear space on every side is at least the height of the letter O.
+- **LOGO-06 [PROPOSED]** Smallest size: 14 px high text on screen, 8 mm wide in print.
+- **LOGO-07 [PROPOSED]** Never add a symbol, tagline, outline, shadow, gradient or tilt to the wordmark.
+
+## Placement
+- **LOGO-08 [DECIDED]** On the website it sits top left and stays locked there while the page scrolls.
+- **LOGO-09 [DECIDED]** On a banner, "top right" means tucked into the corner, not floating near it.
+- **LOGO-10 [BUILT]** LinkedIn personal banner: text size 40, 48 px from the top and right edges, on a 1584 by 396 canvas.
+- **LOGO-11 [PROPOSED]** On social posts it sits top left at the margin. The name appears once.
+
+## Favicon and profile symbol
+- **LOGO-12 [DECIDED]** The favicon is Horizon: a small purple circle with a line of light through it.
+- **LOGO-13 [DECIDED]** Always the circle, never the square version.
+- **LOGO-14 [OPEN]** The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.
+
+Files: `logo/horizon-512.png`, `horizon-48.png`, `horizon-32.png`, `horizon-16.png`.
+
+## App icon
+- **LOGO-15 [DECIDED]** A symbol with no text, a bar of light, a fine grainy gradient, and an Apple finish.
+- **LOGO-16 [OPEN]** The final drawing. The current draft is a glass circle with the light passing through it. It is not final.

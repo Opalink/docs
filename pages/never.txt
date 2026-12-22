@@ -1,0 +1,22 @@
+# Never do this
+> These do not belong in the brand. Give this list to any AI along with the brief.
+
+- **NEVER-01 [NEVER]** Horizontal lines and dividers.
+- **NEVER-02 [NEVER]** Underlines on hover.
+- **NEVER-03 [NEVER]** ASCII, grid and square textures.
+- **NEVER-04 [NEVER]** Pixelated, blocky or speckled gradients.
+- **NEVER-05 [NEVER]** A strip of coloured light across words.
+- **NEVER-06 [NEVER]** Black sides on highlighted words.
+- **NEVER-07 [NEVER]** Large areas of flat mid purple.
+- **NEVER-08 [NEVER]** Circles behind icons on hover.
+- **NEVER-09 [NEVER]** Light spilling outside a button.
+- **NEVER-10 [NEVER]** A glass button that turns white on hover.
+- **NEVER-11 [NEVER]** Fast automatic scrolling.
+- **NEVER-12 [NEVER]** Whole screens of empty white.
+- **NEVER-13 [NEVER]** Tiny labels above headings.
+- **NEVER-14 [NEVER]** One lone line of small text between sections.
+- **NEVER-15 [NEVER]** Extra pages, menus and forms on the company website.
+- **NEVER-16 [NEVER]** Logos floating away from their corner.
+- **NEVER-17 [NEVER]** Demos and toys with no purpose.
+- **NEVER-18 [NEVER]** Em dashes.
+- **NEVER-19 [NEVER]** Shaking backgrounds and bars that cut the colour off on phones.

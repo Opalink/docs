@@ -1,0 +1,69 @@
+/* Opalink design tokens. Made from tokens.json, do not edit by hand. */
+:root {
+  color-scheme: light;
+  --op-white: #FFFFFF;
+  --op-ink: #170A20;
+  --op-grey: #6A6470;
+  --op-panel: #F4F2F5;
+  --op-night: #241A2A;
+  --op-night-text: #DED7E4;
+  --op-deep: #0B050F;
+  --op-mist: #E0DBE2;
+  --op-haze: #A79BB0;
+  --op-violet: #5B3F74;
+  --op-plum: #2B1238;
+  --op-dusk: #55405F;
+  --op-glow: #CFC3D4;
+  --op-bloom-light: #9C85D2;
+  --op-bloom-lilac: #8B71CC;
+  --op-bloom-crest: #B07AC8;
+  --op-bloom-violet: #6A4DB5;
+  --op-bloom-deep: #503091;
+  --op-font: Inter, -apple-system, "Helvetica Neue", Arial, sans-serif;
+  --op-headline: 600 28px/32px var(--op-font);
+  --op-headline-tracking: -0.07em;
+  --op-heading: 600 28px/34px var(--op-font);
+  --op-heading-tracking: -0.07em;
+  --op-logo: 600 18px/20px var(--op-font);
+  --op-logo-tracking: -0.07em;
+  --op-label: 600 14px/20px var(--op-font);
+  --op-label-tracking: -0.035em;
+  --op-sentence: 400 12px/18px var(--op-font);
+  --op-sentence-tracking: 0;
+  --op-space-8: 8px;
+  --op-space-16: 16px;
+  --op-space-20: 20px;
+  --op-space-24: 24px;
+  --op-space-32: 32px;
+  --op-space-48: 48px;
+  --op-space-80: 80px;
+  --op-space-128: 128px;
+  --op-space-136: 136px;
+  --op-space-192: 192px;
+  --op-column: 960px;
+  --op-gap: 20px;
+  --op-margin: 40px;
+  --op-section: 192px;
+  --op-head: 48px;
+  --op-radius: 20px;
+  --op-ease: cubic-bezier(.22,1,.36,1);
+}
+@media (max-width: 768px) {
+  :root {
+    --op-headline: 600 32px/36px var(--op-font);
+    --op-heading: 600 32px/37px var(--op-font);
+    --op-logo: 600 18px/22px var(--op-font);
+    --op-label: 600 15px/22px var(--op-font);
+    --op-sentence: 400 13px/20px var(--op-font);
+    --op-gap: 16px;
+    --op-margin: 24px;
+    --op-section: 136px;
+    --op-head: 40px;
+    --op-radius: 24px;
+  }
+}
+@font-face { font-family: Inter; font-weight: 400; font-display: swap; src: url(fonts/inter-regular.woff2) format("woff2"); }
+@font-face { font-family: Inter; font-weight: 600; font-display: swap; src: url(fonts/inter-semibold.woff2) format("woff2"); }
+/* the continuous corner: add class op-corner to any box */
+.op-corner { border-radius: var(--op-radius); }
+@supports (corner-shape: superellipse(1.7)) { .op-corner { border-radius: calc(var(--op-radius) * 1.528); corner-shape: superellipse(1.7); } }

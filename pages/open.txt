@@ -1,0 +1,24 @@
+# Still open
+> Choices that are not final yet.
+
+- **LOGO-14** (Logo) The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.
+- **LOGO-16** (Logo) The final drawing. The current draft is a glass circle with the light passing through it. It is not final.
+- **COMPONENTS-06** (Components) Form fields, menus, tables, dialogs and notifications. Proposals for these are in [App design](#app).
+- **APP-12** (App design) Whether the app is light only, or also has a dark version.
+- **APP-13** (App design) What the first screen of the dashboard has to answer.
+- **APP-14** (App design) The final app icon.
+- **SOCIAL-12** (Social) The regular themes. Suggested: how private AI works, one problem and how to measure it, a small build shown on screen, and control and approvals.
+- **SOCIAL-13** (Social) How often, and which channel comes first.
+- **PHOTO-11** (Photography) Photos at all, or gradient only.
+- **PHOTO-12** (Photography) Colour, or black and white. Both suit the brand.
+- **PHOTO-13** (Photography) Five reference photos to set the direction.
+- **VIDEO-09** (Video) Whether there is a voice, and whose.
+- **VIDEO-11** (Video) Who appears on camera.
+- **VIDEO-12** (Video) Three reference videos.
+- **VIDEO-13** (Video) The first format to make.
+- **DOCUMENTS-10** (Documents and decks) Whether to turn this into a Canva or PowerPoint template next.
+
+## How to change a rule
+1. Open `source/sections` in the repository and edit the page.
+2. A line that starts with [O] or [P] becomes [D] once it is decided.
+3. Run `python3 source/build.py`, then upload the changed files.

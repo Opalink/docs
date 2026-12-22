@@ -1,0 +1,41 @@
+# Opalink brand system
+
+> Brand and design system for Opalink, which builds private AI infrastructure for large companies.
+
+Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestion that is not final: use it for drafts and say so. OPEN means undecided: ask, do not guess. NEVER means leave it out.
+
+## Start here
+
+- [Whole system in one file](https://docs.opalink.ai/opalink-brand.txt)
+- [One page version](https://docs.opalink.ai/opalink-brand-short.txt)
+- [Design tokens](https://docs.opalink.ai/tokens.json)
+- [Tokens as CSS](https://docs.opalink.ai/tokens.css)
+- [Gradient code](https://docs.opalink.ai/opalink-gradient.js)
+
+## Pages
+
+- [Start here](https://docs.opalink.ai/pages/start.txt): One place for how Opalink looks, moves and sounds. People read the pages. AI tools read the files.
+- [Setup](https://docs.opalink.ai/pages/setup.txt): Copy a block, paste it, and start making things in the brand.
+- [Philosophy](https://docs.opalink.ai/pages/philosophy.txt): Seamless, simple and quietly technical.
+- [Audience and message](https://docs.opalink.ai/pages/message.txt): Who we speak to, and the one thing they should remember.
+- [Voice and copy](https://docs.opalink.ai/pages/voice.txt): Clear enough for a busy person to understand on the first read.
+- [Logo](https://docs.opalink.ai/pages/logo.txt): The word Opalink, set in Inter SemiBold with tight spacing.
+- [Colour](https://docs.opalink.ai/pages/colour.txt): White, near black purple, and the purples in between.
+- [Gradients](https://docs.opalink.ai/pages/gradients.txt): Light moving through purple, with fine grain. This is the signature of the brand.
+- [Typography](https://docs.opalink.ai/pages/type.txt): Inter, in two weights. A code font for code.
+- [Layout and spacing](https://docs.opalink.ai/pages/layout.txt): One centred grid. A lot of air. No lines.
+- [Shape and edges](https://docs.opalink.ai/pages/shape.txt): Corners like an Apple device. Edges you feel more than see.
+- [Motion and hover](https://docs.opalink.ai/pages/motion.txt): Smooth, slow to stop, and never showing off.
+- [Website](https://docs.opalink.ai/pages/web.txt): One page. Few words. A light first screen and a dark ending.
+- [Mobile](https://docs.opalink.ai/pages/mobile.txt): Designed for the thumb, not shrunk from the desktop.
+- [Components](https://docs.opalink.ai/pages/components.txt): The parts that already exist. Reuse them before drawing a new one.
+- [App design](https://docs.opalink.ai/pages/app.txt): A starting point for the dashboard and any product screen. This section is a draft.
+- [Social](https://docs.opalink.ai/pages/social.txt): Every post is one thought in a quiet frame.
+- [Photography](https://docs.opalink.ai/pages/photo.txt): A draft direction. The final style is still open.
+- [Video](https://docs.opalink.ai/pages/video.txt): A draft direction. The final style is still open.
+- [Documents and decks](https://docs.opalink.ai/pages/documents.txt): Proposals, slides, one page summaries and email.
+- [Accessibility](https://docs.opalink.ai/pages/access.txt): Calm design is only good if everyone can use it.
+- [Never do this](https://docs.opalink.ai/pages/never.txt): These do not belong in the brand. Give this list to any AI along with the brief.
+- [Prompts](https://docs.opalink.ai/pages/prompts.txt): Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.
+- [Post maker](https://docs.opalink.ai/pages/maker.txt): Type a headline, pick a look, save the picture.
+- [Still open](https://docs.opalink.ai/pages/open.txt): Choices that are not final yet.

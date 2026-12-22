@@ -1,0 +1,31 @@
+# Typography
+> Inter, in two weights. A code font for code.
+
+| Style | Desktop size/line | Phone size/line | Weight | Letter spacing |
+|---|---|---|---|---|
+| Headline | 28/32 | 32/36 | 600 | -0.07em |
+| Heading | 28/34 | 32/37 | 600 | -0.07em |
+| Logo | 18/20 | 18/22 | 600 | -0.07em |
+| Label | 14/20 | 15/22 | 600 | -0.035em |
+| Sentence | 12/18 | 13/20 | 400 | 0 |
+
+## Rules
+- **TYPE-01 [DECIDED]** Inter everywhere. One family across the website, the logo and everything after them.
+- **TYPE-02 [BUILT]** Two weights: SemiBold 600 for the logo, headings, card titles and buttons. Regular 400 for sentences.
+- **TYPE-03 [DECIDED]** Small text with clear contrast in weight.
+- **TYPE-04 [BUILT]** Headings are set tight: letter spacing -0.07em, word spacing 0.05em. Labels are -0.035em. Sentences are 0.
+- **TYPE-05 [DECIDED]** Keep the sizes consistent from top to bottom.
+- **TYPE-06 [DECIDED]** On desktop, smaller than you first think.
+- **TYPE-07 [DECIDED]** On phones, do not shrink it too far.
+- **TYPE-08 [BUILT]** The largest text on the website is 28 px on desktop and 32 px on phones.
+- **TYPE-09 [PROPOSED]** Break headlines by meaning, so no line ends on a single stray word.
+- **TYPE-10 [DECIDED]** No tiny label above a heading.
+- **TYPE-11 [DECIDED]** No lone line of small text floating between two sections.
+- **TYPE-12 [DECIDED]** Code sits in a monospace font, inside a dark code block. It is never used for headings, labels or normal text.
+- **TYPE-13 [BUILT]** The code font is Geist Mono, Regular 400, 12.5 px.
+
+## When Inter is not available
+- **TYPE-14 [PROPOSED]** In Google Docs, Slides and Canva, Inter is in the font list. In email, fall back to Arial. Do not swap in another display font.
+
+## Other uses of the scale
+- **TYPE-15 [PROPOSED]** For slides, posts and print, keep the ratio and scale all sizes together. On a 1080 px wide post the headline is 72 px, the sentence 30 px and the logo 40 px.

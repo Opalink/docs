@@ -1,0 +1,1088 @@
+# Opalink brand system
+
+Version 0.1, updated 23 December 2026. From https://docs.opalink.ai
+
+Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestion that is not final: use it for drafts and say so. OPEN means undecided: ask, do not guess. NEVER means leave it out.
+Where a number here and tokens.json disagree, tokens.json wins.
+
+## Start here
+> One place for how Opalink looks, moves and sounds. People read the pages. AI tools read the files.
+
+### How to read a rule
+Every rule carries one of five marks, so nobody mistakes an idea for a decision.
+
+| Mark | Meaning | What to do |
+|---|---|---|
+| Decided | A fixed brand rule. | Follow it. |
+| Built | It is live on opalink.ai, measured from the real page. | Follow it. |
+| Proposed | A suggestion that fits the decided rules. It is not final. | Use it for drafts and say it is a proposal. |
+| Open | Not decided yet. | Ask Opalink. Do not guess. |
+| Never | It does not belong in the brand. | Leave it out. |
+
+When two rules disagree, the newer decision wins. When a page and a file disagree, the file `tokens.json` wins for numbers.
+
+### Use it with any AI
+The Setup page has everything ready to copy: a prompt for any AI chat, one command for a project, and a page to start from. The Prompts page has one for each kind of work.
+
+Files: `opalink-brand.txt` (everything), `opalink-brand-short.txt` (one page), `tokens.json`, `tokens.css`, `opalink-gradient.js`, `llms.txt`.
+
+### The five rules that matter most
+1. White space first. When in doubt, remove something.
+2. One typeface, Inter, in two weights, at a small number of sizes.
+3. White, near black purple, and one family of grainy purple gradients.
+4. Separate things with space and layout, never with lines.
+5. Every corner is a continuous curve, and every movement is quiet and smooth.
+
+## Setup
+> Copy a block, paste it, and start making things in the brand.
+
+### Any AI chat
+Paste this as your first message. To keep it for good, save it in the instructions of a project or a custom assistant.
+
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it for everything you make for Opalink.
+Decided and Built rules are fixed. Say when you use a Proposed rule. Ask me about anything marked Open.
+Do not invent facts, numbers, clients or logos.
+
+Make: [what you need]
+```
+
+If your tool cannot open links, download opalink-brand.txt, attach it, and change the first line to "Read the attached file".
+
+### Add the brand to a project
+Run this in the project folder. It saves the rules, values, gradients, fonts and logos in a folder called `opalink`. Run it again at any time to update them.
+
+```sh
+curl -fsSL --create-dirs "https://docs.opalink.ai/{opalink-brand.txt,tokens.css,tokens.json,opalink-gradient.js,fonts/inter-regular.woff2,fonts/inter-semibold.woff2,logo/opalink-logo-ink.svg,logo/opalink-logo-white.svg,logo/horizon-32.png}" -o "opalink/#1"
+```
+
+### AI coding tools
+Many coding tools read a file called `AGENTS.md` before they start. After the step above, run this in the same folder.
+
+```sh
+echo "Read opalink/opalink-brand.txt before any design or copy work, and follow it. Use opalink/tokens.css for values and opalink/opalink-gradient.js for gradients." >> AGENTS.md
+```
+
+If your tool reads a different file, put the same sentence there.
+
+### A page to start from
+Save this as `index.html` next to the `opalink` folder, then open it.
+
+```html
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Opalink</title>
+  <link rel="icon" href="opalink/logo/horizon-32.png">
+  <link rel="stylesheet" href="opalink/tokens.css">
+  <style>
+    body { margin: 0; color: var(--op-ink); font: var(--op-sentence); }
+    .first {
+      position: relative; height: 100svh; text-align: center;
+      display: grid; place-content: center; justify-items: center; gap: 24px;
+    }
+    .first canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+    .logo { position: absolute; top: 32px; left: var(--op-margin); height: 17px; }
+    h1 {
+      margin: 0; max-width: 12em; text-wrap: balance; word-spacing: .05em;
+      font: var(--op-headline); letter-spacing: var(--op-headline-tracking);
+    }
+    .button {
+      padding: 10px 18px; border-radius: 99px; text-decoration: none;
+      background: var(--op-ink); color: #fff;
+      font: var(--op-label); letter-spacing: var(--op-label-tracking);
+    }
+  </style>
+</head>
+<body>
+  <main class="first">
+    <canvas data-opalink="air"></canvas>
+    <img class="logo" src="opalink/logo/opalink-logo-ink.svg" alt="Opalink">
+    <h1>Your headline goes here</h1>
+    <a class="button" href="mailto:contact@opalink.ai">Talk to us</a>
+  </main>
+  <script src="opalink/opalink-gradient.js"></script>
+</body>
+</html>
+```
+
+### Any gradient
+Put the canvas in a box that has a size and `position: relative`. Load the script once per page. For a first screen with dark text use `air`, which stays white behind the words. The names are `rise`, `panel`, `night`, `air` and `bloom`.
+
+```html
+<div style="position: relative; height: 360px; overflow: hidden" class="op-corner">
+  <canvas data-opalink="night"
+    style="position: absolute; inset: 0; width: 100%; height: 100%"></canvas>
+</div>
+<script src="opalink/opalink-gradient.js"></script>
+```
+
+### Check the work
+Paste this when something is finished.
+
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and check this work against it.
+List every break of a Decided or Built rule, with its rule code and the fix.
+```
+
+## Philosophy
+> Seamless, simple and quietly technical.
+
+Opalink builds systems that sit inside serious companies. The brand should feel the same way: calm on the surface, exact underneath. The page is mostly empty. The one or two things on it are made extremely well.
+
+### Principles
+- **PHILOSOPHY-01 [DECIDED]** Seamlessness is the first value. Nothing jumps, cuts off, flashes or loads in pieces.
+- **PHILOSOPHY-02 [DECIDED]** White space is the main design element, not what is left over.
+- **PHILOSOPHY-03 [DECIDED]** Keep it simple even when the technique behind it is not. Add one small touch, then stop.
+- **PHILOSOPHY-04 [DECIDED]** Be consistent. Few sizes, few weights, one behaviour for each kind of thing.
+- **PHILOSOPHY-05 [DECIDED]** If a picture or a movement can say it, remove the words.
+- **PHILOSOPHY-06 [DECIDED]** Hold it to the standard of an Apple launch.
+- **PHILOSOPHY-07 [DECIDED]** Use judgement. References show a direction, they are not to be copied piece by piece.
+- **PHILOSOPHY-08 [DECIDED]** When changing something finished, change only what was asked.
+
+### Visual direction
+The references behind the brand agree on a few things.
+
+- **PHILOSOPHY-09 [DECIDED]** Small sans serif text in a large quiet space, set on a Swiss grid.
+- **PHILOSOPHY-10 [PROPOSED]** One strong idea per screen, with everything else held back.
+- **PHILOSOPHY-11 [PROPOSED]** Colour arrives through light and gradient, not through coloured boxes.
+- **PHILOSOPHY-12 [PROPOSED]** Softness and grain sit beside very sharp type. The contrast is the point.
+
+### The test
+Before anything goes out, ask four questions.
+
+1. Can I remove something?
+2. Is there one clear thing to look at?
+3. Would it still look right next to an Apple product page?
+4. Does anything jump, crowd, or cut off?
+
+## Audience and message
+> Who we speak to, and the one thing they should remember.
+
+### Who it is for
+- **MESSAGE-01 [DECIDED]** Large companies: conglomerates and multinationals that need their own AI infrastructure.
+- **MESSAGE-02 [DECIDED]** Speak of clients in the plural.
+- **MESSAGE-03 [PROPOSED]** The reader is a senior person in operations, finance, technology or security. They are careful, busy and experienced.
+
+### What we say
+- **MESSAGE-04 [BUILT]** Main line: Private AI for large organisations, built where your data already lives.
+- **MESSAGE-05 [DECIDED]** The main line stays about three ideas: private AI, large organisations, and data that stays where it is.
+- **MESSAGE-06 [BUILT]** What we build: private AI platforms, connected systems, AI agents.
+- **MESSAGE-07 [BUILT]** How we work: we find one costly problem and measure it. We build a small system and test it. We expand what works and train your people to run it.
+- **MESSAGE-08 [BUILT]** What the client keeps: control of their data, their access rules and their approvals.
+- **MESSAGE-09 [BUILT]** Write the name as Opalink, one word, capital O.
+
+### What we never claim
+- **MESSAGE-10 [DECIDED]** No invented facts. Anything unnecessary comes out.
+- **MESSAGE-11 [PROPOSED]** No client logos, results, quotes, numbers or certifications unless they are real and we have permission.
+
+### Contact details
+| Where | Detail |
+|---|---|
+| Website | www.opalink.ai |
+| Email | contact@opalink.ai |
+| Instagram | @opalinkai |
+| LinkedIn | company/opalinkai |
+| X | @opalinkai |
+
+## Voice and copy
+> Clear enough for a busy person to understand on the first read.
+
+### Rules
+- **VOICE-01 [DECIDED]** Write as if Apple wrote it: intentional and clear.
+- **VOICE-02 [DECIDED]** Understandable beats clever. Do not squeeze a sentence until it turns into a slogan.
+- **VOICE-03 [DECIDED]** Remove all fluff.
+- **VOICE-04 [DECIDED]** No em dashes. Use a full stop or a comma.
+- **VOICE-05 [DECIDED]** Say what is included. Never point at what is not.
+- **VOICE-06 [DECIDED]** Do not promise anything vague or out of reach.
+- **VOICE-07 [DECIDED]** Keep matching items the same length, so a row of cards stays level.
+- **VOICE-08 [DECIDED]** Make observations. Do not answer for the reader or lecture them.
+- **VOICE-09 [DECIDED]** Do not repeat the same line across channels. Say the same idea another way.
+- **VOICE-10 [BUILT]** Australian English: organisation, colour, licence. Sentence case for every heading and button.
+- **VOICE-11 [PROPOSED]** Short sentences, mostly under 16 words. Verbs before adjectives.
+- **VOICE-12 [PROPOSED]** Say "we" for Opalink and "you" for the client.
+
+### Words
+| Use | Avoid |
+|---|---|
+| Private AI | AI solutions, AI-powered |
+| Build, run, connect, measure | Leverage, unlock, empower, supercharge |
+| Your people, your team | Users, human resources |
+| Where your data already lives | Data lake, single pane of glass |
+| Stays under your control | Military grade, bulletproof, 100% secure |
+
+This table is proposed. The left column comes from the live website.
+
+### Emphasis
+Emphasis is a tool for one or two words. It tells the eye what the sentence is about.
+
+- **VOICE-13 [DECIDED]** Highlight one to three key words in a line. Choose quality over quantity.
+- **VOICE-14 [DECIDED]** In a headline, highlight one word or one short phrase.
+- **VOICE-15 [DECIDED]** Highlight the strength, such as "Private AI".
+- **VOICE-16 [DECIDED]** The highlight is the Bloom gradient and nothing else. See Gradients.
+- **VOICE-17 [PROPOSED]** Never use bold, italics, capitals, underlines or exclamation marks to add weight inside a sentence.
+
+Example, right: **Private AI** highlighted in "Private AI for large organisations". Example, wrong: "your data" highlighted in "Built where your data already lives".
+
+### Sentences to copy the feel of
+These are live on the website.
+
+- AI models that run where your security team can control them.
+- Software that reads, checks and prepares work for your people to decide.
+- We expand what works and train your people to run it.
+
+## Logo
+> The word Opalink, set in Inter SemiBold with tight spacing.
+
+Files: `logo/opalink-logo-ink.svg` and `logo/opalink-logo-white.svg`.
+
+### Wordmark
+- **LOGO-01 [DECIDED]** Inter SemiBold 600, letter spacing -0.07em. In Canva that is -70.
+- **LOGO-02 [DECIDED]** White on dark and on gradient. Near black purple on white.
+- **LOGO-03 [BUILT]** The wordmark changes to white by itself as dark areas pass under it on the website.
+- **LOGO-04 [PROPOSED]** Use the SVG files, not typed text, whenever the tool can place an image. The letters are already spaced.
+- **LOGO-05 [PROPOSED]** Clear space on every side is at least the height of the letter O.
+- **LOGO-06 [PROPOSED]** Smallest size: 14 px high text on screen, 8 mm wide in print.
+- **LOGO-07 [PROPOSED]** Never add a symbol, tagline, outline, shadow, gradient or tilt to the wordmark.
+
+### Placement
+- **LOGO-08 [DECIDED]** On the website it sits top left and stays locked there while the page scrolls.
+- **LOGO-09 [DECIDED]** On a banner, "top right" means tucked into the corner, not floating near it.
+- **LOGO-10 [BUILT]** LinkedIn personal banner: text size 40, 48 px from the top and right edges, on a 1584 by 396 canvas.
+- **LOGO-11 [PROPOSED]** On social posts it sits top left at the margin. The name appears once.
+
+### Favicon and profile symbol
+- **LOGO-12 [DECIDED]** The favicon is Horizon: a small purple circle with a line of light through it.
+- **LOGO-13 [DECIDED]** Always the circle, never the square version.
+- **LOGO-14 [OPEN]** The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.
+
+Files: `logo/horizon-512.png`, `horizon-48.png`, `horizon-32.png`, `horizon-16.png`.
+
+### App icon
+- **LOGO-15 [DECIDED]** A symbol with no text, a bar of light, a fine grainy gradient, and an Apple finish.
+- **LOGO-16 [OPEN]** The final drawing. The current draft is a glass circle with the light passing through it. It is not final.
+
+## Colour
+> White, near black purple, and the purples in between.
+
+White `#FFFFFF` page. Ink `#170A20` text. Grey `#6A6470` small sentences. Panel `#F4F2F5` cards. Night `#241A2A` dark panel. Night text `#DED7E4`. Deep `#0B050F` darkest end.
+
+### How to use it
+- **COLOUR-01 [DECIDED]** The page is pure white, not grey or cream.
+- **COLOUR-02 [BUILT]** Text is Ink `#170A20`, a purple so dark it reads as black. Never use pure black for text.
+- **COLOUR-03 [BUILT]** Small sentences are grey, one step quieter than headings.
+- **COLOUR-04 [BUILT]** The gradient family is six purples in a fixed order. Keep that order.
+- **COLOUR-05 [DECIDED]** Never put black text on purple. Use white, or wait until the purple has passed.
+- **COLOUR-06 [PROPOSED]** Balance: about 85% white, 10% gradient or dark, 5% ink and grey.
+- **COLOUR-07 [PROPOSED]** No other hues. Success, warning and error colours exist only inside the app. See App design.
+
+### Contrast
+| Text | On | Ratio | Use for |
+|---|---|---|---|
+| Ink | White | 19.1 to 1 | Everything |
+| Grey | White | 5.7 to 1 | Small sentences |
+| Grey | Panel | 5.1 to 1 | Card sentences |
+| White | Night panel | 16.7 to 1 | Headings on dark |
+| Night text | Night panel | 11.9 to 1 | Sentences on dark |
+
+Body text needs at least 4.5. Every pair above passes.
+
+## Gradients
+> Light moving through purple, with fine grain. This is the signature of the brand.
+
+The gradient is drawn by code, live, at the full resolution of the screen. Pictures are exports of the same code. Load `opalink-gradient.js` and place `<canvas data-opalink="night"></canvas>` in any box.
+
+| Name in the code | Look | Use |
+|---|---|---|
+| rise | Pale at the top, purple rising from below | Cards, news |
+| night | White at the top, through purple, to near black, with a strip of light at the right | Closing screens, banners |
+| air | White, with colour lifting from the bottom edge | First screens |
+| panel | Dark, lit softly from above | The dark panel |
+| bloom | Rolling lilac, orchid and violet | Inside highlighted words only |
+
+### Rules
+- **GRADIENTS-01 [DECIDED]** Draw gradients with code, so they stay smooth and sharp at any size.
+- **GRADIENTS-02 [DECIDED]** The grain is small, slightly visible, and high definition.
+- **GRADIENTS-03 [DECIDED]** The grain moves gently, so the surface feels alive. The pattern itself stays the same.
+- **GRADIENTS-04 [DECIDED]** A thin strip of split light, the RGB line, runs through Night. Keep it to the right. Do not change it.
+- **GRADIENTS-05 [DECIDED]** Night falls from white through purple to near black, and most of it is dark.
+- **GRADIENTS-06 [DECIDED]** On the first screen, mostly white. The colour rises from the bottom edge and a little at the sides.
+- **GRADIENTS-07 [DECIDED]** The gradient behind the three cards is the signature one. Use it when one gradient has to stand for the brand.
+- **GRADIENTS-08 [DECIDED]** A little movement when still, a gentle bend while scrolling, then it settles. Never exaggerate.
+- **GRADIENTS-09 [DECIDED]** The gradient responds to the mouse.
+
+### Bloom, for words only
+- **GRADIENTS-10 [DECIDED]** Bloom is the only gradient used inside text. It has no black side.
+- **GRADIENTS-11 [DECIDED]** It rolls slowly, like a wave.
+- **GRADIENTS-12 [DECIDED]** The strip of light never appears on words.
+
+### Values
+| Stop | Colour |
+|---|---|
+| 1 Mist | `#E0DBE2` |
+| 2 Haze | `#A79BB0` |
+| 3 Violet | `#5B3F74` |
+| 4 Plum | `#2B1238` |
+| 5 Dusk | `#55405F` |
+| 6 Glow | `#CFC3D4` |
+
+Bloom runs from `#9C85D2` and `#8B71CC`, through a crest of `#B07AC8`, down to `#6A4DB5` and `#503091`.
+
+When a tool cannot run the code, use an exported picture. When it cannot use a picture either, use this flat version and add fine noise at about 6%.
+
+```css
+background: linear-gradient(#fff, #e0dbe2 8%, #9484d0 17%, #241a2a 34%, #110817 60%, #0b050f);
+```
+
+## Typography
+> Inter, in two weights. A code font for code.
+
+| Style | Desktop size/line | Phone size/line | Weight | Letter spacing |
+|---|---|---|---|---|
+| Headline | 28/32 | 32/36 | 600 | -0.07em |
+| Heading | 28/34 | 32/37 | 600 | -0.07em |
+| Logo | 18/20 | 18/22 | 600 | -0.07em |
+| Label | 14/20 | 15/22 | 600 | -0.035em |
+| Sentence | 12/18 | 13/20 | 400 | 0 |
+
+### Rules
+- **TYPE-01 [DECIDED]** Inter everywhere. One family across the website, the logo and everything after them.
+- **TYPE-02 [BUILT]** Two weights: SemiBold 600 for the logo, headings, card titles and buttons. Regular 400 for sentences.
+- **TYPE-03 [DECIDED]** Small text with clear contrast in weight.
+- **TYPE-04 [BUILT]** Headings are set tight: letter spacing -0.07em, word spacing 0.05em. Labels are -0.035em. Sentences are 0.
+- **TYPE-05 [DECIDED]** Keep the sizes consistent from top to bottom.
+- **TYPE-06 [DECIDED]** On desktop, smaller than you first think.
+- **TYPE-07 [DECIDED]** On phones, do not shrink it too far.
+- **TYPE-08 [BUILT]** The largest text on the website is 28 px on desktop and 32 px on phones.
+- **TYPE-09 [PROPOSED]** Break headlines by meaning, so no line ends on a single stray word.
+- **TYPE-10 [DECIDED]** No tiny label above a heading.
+- **TYPE-11 [DECIDED]** No lone line of small text floating between two sections.
+- **TYPE-12 [DECIDED]** Code sits in a monospace font, inside a dark code block. It is never used for headings, labels or normal text.
+- **TYPE-13 [BUILT]** The code font is Geist Mono, Regular 400, 12.5 px.
+
+### When Inter is not available
+- **TYPE-14 [PROPOSED]** In Google Docs, Slides and Canva, Inter is in the font list. In email, fall back to Arial. Do not swap in another display font.
+
+### Other uses of the scale
+- **TYPE-15 [PROPOSED]** For slides, posts and print, keep the ratio and scale all sizes together. On a 1080 px wide post the headline is 72 px, the sentence 30 px and the logo 40 px.
+
+## Layout and spacing
+> One centred grid. A lot of air. No lines.
+
+### White space
+- **LAYOUT-01 [DECIDED]** Leave more space than feels necessary, most of all on desktop.
+- **LAYOUT-02 [DECIDED]** Space has to be balanced. A whole empty screen between two sections is a mistake.
+- **LAYOUT-03 [DECIDED]** If a section needs more words, it needs fewer ideas.
+- **LAYOUT-04 [DECIDED]** Prefer empty space to small extra details.
+
+### No lines
+- **LAYOUT-05 [DECIDED]** Never separate things with horizontal lines. Use position, space and size.
+- **LAYOUT-06 [PROPOSED]** The same goes for borders around boxes, table rules, and lines between list items.
+
+### Grid
+- **LAYOUT-07 [BUILT]** One centred column, 960 px wide, split into three. The gap is 20 px on desktop and 16 px on phones.
+- **LAYOUT-08 [BUILT]** Page margin is 40 px on desktop and 24 px on phones, and grows to clear the notch.
+- **LAYOUT-09 [BUILT]** Space between sections is 192 px on desktop and 136 px on phones.
+- **LAYOUT-10 [BUILT]** Space from a heading to its content is 48 px on desktop and 40 px on phones.
+- **LAYOUT-11 [BUILT]** The layout changes at 768 px.
+- **LAYOUT-12 [BUILT]** Text, headings and buttons are centred on the page. The logo is at the left edge and the social icons at the right.
+- **LAYOUT-13 [DECIDED]** Follow best practice for margins everywhere, not only where it was pointed out.
+- **LAYOUT-14 [DECIDED]** Balance by eye. A centred heading can sit slightly high if it feels better.
+
+### Spacing steps
+Use only these steps: 8, 16, 20, 24, 32, 48, 80, 128, 136, 192. If a gap is not one of these, it needs a reason.
+
+## Shape and edges
+> Corners like an Apple device. Edges you feel more than see.
+
+### Corners
+- **SHAPE-01 [DECIDED]** Every rounded corner is a continuous curve. The bend eases in and out, with no point where the straight edge suddenly turns.
+- **SHAPE-02 [BUILT]** Cards: 20 px on desktop, 24 px on phones, drawn as a superellipse. In CSS that is `corner-shape: superellipse(1.7)` with the radius multiplied by 1.528.
+- **SHAPE-03 [BUILT]** Buttons: full pill, with the same eased curve at the ends.
+- **SHAPE-04 [DECIDED]** Icon backgrounds use the Apple app icon shape, never a circle. The icon sits exactly in the centre.
+- **SHAPE-05 [DECIDED]** Nested corners line up: outer radius equals inner radius plus padding.
+- **SHAPE-06 [DECIDED]** The same element has the same radius everywhere.
+
+### Card edges
+- **SHAPE-07 [DECIDED]** A thin highlight along the top and a thin soft shadow along the bottom.
+- **SHAPE-08 [DECIDED]** At rest, a card looks as if it has no outline.
+- **SHAPE-09 [DECIDED]** Under the mouse, a faint coloured light follows along the edge.
+
+### Values
+```css
+/* light card */
+box-shadow: 0 1px 1px rgba(40,12,60,.05), 0 2px 5px -1px rgba(40,12,60,.09),
+            inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(40,12,60,.08);
+/* night panel */
+box-shadow: 0 1px 1px rgba(23,10,32,.16), 0 4px 8px -3px rgba(40,12,60,.22), 0 18px 30px -18px rgba(52,0,76,.5),
+            inset 0 1px 0 rgba(255,255,255,.26), inset 0 -1px 0 rgba(8,2,14,.4);
+```
+
+## Motion and hover
+> Smooth, slow to stop, and never showing off.
+
+### Character
+- **MOTION-01 [DECIDED]** Scrolling is smooth.
+- **MOTION-02 [DECIDED]** A button never throws the page to the bottom. The view fades out and in instead.
+- **MOTION-03 [BUILT]** One easing curve for almost everything: `cubic-bezier(.22, 1, .36, 1)`. Quick start, long soft landing.
+- **MOTION-04 [BUILT]** Short feedback takes 0.4 to 0.5 seconds. A card takes 0.8. The first screen comes into focus over 1.4.
+- **MOTION-05 [PROPOSED]** One thing moves at a time. If two things move, one of them is probably not needed.
+
+### Cards
+- **MOTION-06 [DECIDED]** The gradient rises from the bottom of the card.
+- **MOTION-07 [DECIDED]** The card tilts towards the mouse, enough to feel. The light on the edge follows.
+- **MOTION-08 [BUILT]** Tilt is 6.5 degrees at most. The large dark panel tilts about 4 by 2.6 degrees.
+- **MOTION-09 [DECIDED]** Large surfaces tilt less than small ones.
+
+### Buttons
+- **MOTION-10 [DECIDED]** The two main buttons keep their own looks and behave the same way.
+- **MOTION-11 [DECIDED]** On click, light runs both ways around the inside edge until it meets.
+- **MOTION-12 [DECIDED]** All of that light stays inside the button.
+- **MOTION-13 [DECIDED]** On hover, the card colours travel along the outline with the mouse. The glass button never turns white.
+- **MOTION-14 [BUILT]** Hover grows a button to 1.03. Pressing shrinks it to 0.96.
+
+### Key words on scroll
+- **MOTION-15 [DECIDED]** Bloom sweeps across the key words from left to right, one phrase at a time.
+- **MOTION-16 [DECIDED]** Scrolling back up plays it from right to left.
+- **MOTION-17 [BUILT]** One sweep takes 0.9 seconds.
+
+### Respect
+- **MOTION-18 [BUILT]** When someone asks their device for less motion, everything holds still and nothing is lost.
+- **MOTION-19 [BUILT]** Movement stops when it is off screen, to save battery.
+
+## Website
+> One page. Few words. A light first screen and a dark ending.
+
+### Structure
+- **WEB-01 [DECIDED]** The company website is one page. Do not add pages, menus or forms.
+- **WEB-02 [DECIDED]** The first screen is a headline and one small button, centred. Nothing else.
+- **WEB-03 [DECIDED]** The logo is top left and the social icons are top right. Both stay in place while scrolling.
+- **WEB-04 [BUILT]** Order: first screen, what we build, how it works, you stay in control, contact.
+- **WEB-05 [DECIDED]** The dark panel holds its own heading, in white, inside the panel.
+- **WEB-06 [DECIDED]** The dark ending fills the last screen, with its words centred at the end of the scroll.
+- **WEB-07 [DECIDED]** No "back to top" link and no small text line at the bottom.
+
+### Icons
+- **WEB-08 [DECIDED]** Icons are SVG and come from one set, so their weight matches.
+- **WEB-09 [BUILT]** The set is Remix Icon, 20 px, tinted with the text colour.
+- **WEB-10 [DECIDED]** They sit close together.
+- **WEB-11 [DECIDED]** Social links open in a new tab on computers, and in the app on phones.
+
+### Quality
+- **WEB-12 [BUILT]** No trackers, no outside scripts, fonts served from our own domain.
+- **WEB-13 [PROPOSED]** The page reaches a usable first screen in under two seconds on a normal phone connection.
+- **WEB-14 [PROPOSED]** Any new page, such as a landing page for one client, uses the same five parts and the same order.
+
+## Mobile
+> Designed for the thumb, not shrunk from the desktop.
+
+### Rules
+- **MOBILE-01 [DECIDED]** Phones get the same quality of experience, with their own interactions.
+- **MOBILE-02 [DECIDED]** Every known best practice for mobile web applies, always.
+- **MOBILE-03 [DECIDED]** Colour runs edge to edge behind the status bar and the browser bars. Nothing is cut off.
+- **MOBILE-04 [DECIDED]** It should feel like a native app.
+- **MOBILE-05 [DECIDED]** Nothing shakes or lags while scrolling.
+- **MOBILE-06 [DECIDED]** No visible scroll bars.
+- **MOBILE-07 [DECIDED]** Dark text over purple fades in only after the purple has passed.
+- **MOBILE-08 [DECIDED]** The page holds still like an app: no pinch or double tap zoom, and no pull past the top or the end.
+
+### Cards on phones
+- **MOBILE-09 [DECIDED]** There is no hover on a phone, so the card in the middle of the screen lights up by itself.
+- **MOBILE-10 [BUILT]** Cards stack. The next one slides over the last while the heading stays in view.
+- **MOBILE-11 [DECIDED]** Leave generous space around the heading so the stack does not feel crowded.
+
+### Headline
+- **MOBILE-12 [BUILT]** Lines break by meaning: Private AI for / large organisations, / built where your / data already lives.
+- **MOBILE-13 [DECIDED]** Fix a bad break by moving the break, not by changing the size.
+
+### Building notes
+- **MOBILE-14 [BUILT]** Never move anything by script to follow scrolling. Let the phone do it with sticky positioning.
+- **MOBILE-15 [BUILT]** Tap areas are at least 44 px high.
+- **MOBILE-16 [BUILT]** Use `svh` and `lvh` units, so nothing jumps when the browser bar hides.
+- **MOBILE-17 [BUILT]** Fixed items stay clear of the screen edges. Safari paints a plain strip behind any that touch them.
+- **MOBILE-18 [BUILT]** Gradients draw at about 30 frames a second on phones.
+- **MOBILE-19 [PROPOSED]** Use vibration only where the device allows it. iPhone browsers do not let websites vibrate. In an app, use a light tap for confirmation.
+
+## Components
+> The parts that already exist. Reuse them before drawing a new one.
+
+Dark button: Ink fill, white label, 9 x 16 px padding on desktop and 12 x 22 on phones. Glass button: white at 14%, 1 px inner line at 16%, 14 px blur, 13 x 24 px padding on desktop and 16 x 28 on phones. Card: Panel fill, 24 px padding, 352 px high. Night panel: `#241A2A`, 440 px high, 24 px padding, heading centred and slightly high, three points along the bottom.
+
+### Which one to use
+| Part | Use it for | Do not use it for |
+|---|---|---|
+| Dark button | The one main action on a light screen | Two actions side by side |
+| Glass button | The one main action on a dark gradient | White backgrounds |
+| Card | One idea: a title and one sentence | Long text, lists, or a lone card |
+| Night panel | The one serious point on a page | More than once on a page |
+| Bloom word | One key phrase in a headline | Whole sentences or buttons |
+| Code block | Commands, code and prompts to copy | Quotes, headlines or decoration |
+| Icon link | Social profiles in the top corner | Decoration |
+
+### Rules
+- **COMPONENTS-01 [DECIDED]** Buttons are small.
+- **COMPONENTS-02 [BUILT]** One main button per screen.
+- **COMPONENTS-03 [BUILT]** Card titles are two to four words. The sentence is under 15 words.
+- **COMPONENTS-04 [PROPOSED]** A new component starts from these surfaces: white, Panel, Night, or Glass. No fifth surface.
+- **COMPONENTS-05 [PROPOSED]** Every new component gets a picture, a use and a limit in this table before it is used twice.
+
+### Still to design
+- **COMPONENTS-06 [OPEN]** Form fields, menus, tables, dialogs and notifications. Proposals for these are in App design.
+
+## App design
+> A starting point for the dashboard and any product screen. This section is a draft.
+
+### Carried over from the brand
+- **APP-01 [PROPOSED]** White page, Ink text, Inter in two weights, continuous corners, no lines.
+- **APP-02 [PROPOSED]** Gradient appears once per screen at most: behind the most important number or on an empty state. Never behind a table.
+- **APP-03 [PROPOSED]** Bloom marks one thing only: what the AI has just produced or changed.
+
+### Structure
+- **APP-04 [PROPOSED]** Left side: a slim navigation on white with the wordmark on top. Middle: the work. Right: details, only when asked for.
+- **APP-05 [PROPOSED]** Phone: a bottom bar with up to four places. Details open as a sheet from the bottom.
+- **APP-06 [PROPOSED]** Content grid of 12 columns, 20 px gaps, 24 px card padding, the same spacing steps as the website.
+
+### Density
+| Level | Row height | Text | Use for |
+|---|---|---|---|
+| Comfortable | 48 px | 14 px | Default |
+| Compact | 36 px | 13 px | Long tables on desktop |
+
+This table is proposed.
+
+### Status colours
+- **APP-07 [PROPOSED]** Approved `#2F7A5B`, Waiting `#8A5A12`, Stopped `#A3324A`, Working `#5B3F74`. Always with a word, never colour alone.
+
+### Behaviour
+- **APP-08 [PROPOSED]** Every AI action shows what it read, what it suggests, and who approves it. This follows the website's promise that approvals stay with the client.
+- **APP-09 [PROPOSED]** Approve and reject are never the same colour or next to each other without space.
+- **APP-10 [PROPOSED]** Loading shows the shape of the content with a slow Panel shimmer, not a spinner.
+- **APP-11 [PROPOSED]** Empty screens say what will appear and give one button.
+
+### Still open
+- **APP-12 [OPEN]** Whether the app is light only, or also has a dark version.
+- **APP-13 [OPEN]** What the first screen of the dashboard has to answer.
+- **APP-14 [OPEN]** The final app icon.
+
+## Social
+> Every post is one thought in a quiet frame.
+
+### Templates
+The four looks below are proposed. They use live website wording. Make your own in the post maker.
+
+Looks: White (a claim), Night (the serious point), Rise (news), Panel (steps). Examples are in `social/`.
+
+### Rules
+- **SOCIAL-01 [DECIDED]** Banners are extremely minimal: the gradient, and at most the logo.
+- **SOCIAL-02 [DECIDED]** Use the same gradient code as the website, strip of light included.
+- **SOCIAL-03 [DECIDED]** Check the exact size for each profile. Personal and company pages differ.
+- **SOCIAL-04 [DECIDED]** Each channel says it differently.
+- **SOCIAL-05 [PROPOSED]** One headline of up to 12 words per picture. No second paragraph. The caption carries the detail.
+- **SOCIAL-06 [PROPOSED]** One Bloom highlight per picture, on one to three words, and only on the pale looks. On dark, the headline stays white.
+- **SOCIAL-07 [PROPOSED]** Logo top left, once. No web address, icons, arrows, "swipe" labels or borders.
+- **SOCIAL-08 [PROPOSED]** Carousels: one idea per slide, up to six slides. The first slide is the claim and the last is the logo.
+- **SOCIAL-09 [PROPOSED]** Alternate White and Night so the profile grid stays balanced. Rise appears about once in six posts.
+
+### Sizes
+| Place | Pixels | Keep clear |
+|---|---|---|
+| Instagram post | 1080 x 1440 | The grid shows the same 3:4 shape |
+| Instagram story | 1080 x 1920 | 310 px top and bottom |
+| Reel or short cover | 1080 x 1920 | 480 px top and bottom |
+| LinkedIn post, tall | 1080 x 1350 | |
+| LinkedIn or link preview, wide | 1200 x 627 | |
+| LinkedIn personal banner | 1584 x 396 | Lower left, behind the photo |
+| LinkedIn company banner | 1128 x 191 | Lower left, behind the logo |
+| X post, wide | 1600 x 900 | |
+| X header | 1500 x 500 | Lower left, behind the photo |
+
+Checked in December 2026 against [Buffer's size guide](https://buffer.com/resources/social-media-image-sizes/), except the wide LinkedIn size, which is the common link preview shape. Platforms change these, so check before a large batch.
+
+### Captions
+- **SOCIAL-10 [PROPOSED]** First line says the point in under 12 words. Then two to four short sentences. End with one plain invitation.
+- **SOCIAL-11 [PROPOSED]** No hashtags in the text, at most three at the end. No emoji.
+
+```text
+[The point, in one sentence.]
+
+[What usually happens inside a large company, as an observation.]
+[What we do about it, in plain words.]
+
+[One invitation, or nothing.]
+```
+
+### What we post
+- **SOCIAL-12 [OPEN]** The regular themes. Suggested: how private AI works, one problem and how to measure it, a small build shown on screen, and control and approvals.
+- **SOCIAL-13 [OPEN]** How often, and which channel comes first.
+
+## Photography
+> A draft direction. The final style is still open.
+
+### Proposed direction
+The website uses no photos, and that is a strength. When a photo is needed, it should feel like a still from a quiet film.
+
+- **PHOTO-01 [PROPOSED]** Subject: real work in real large places. Control rooms, corridors at night, hands on paper, a person deciding. One person or none.
+- **PHOTO-02 [PROPOSED]** Light: one soft source, deep shadow, natural haze. Late or early in the day.
+- **PHOTO-03 [PROPOSED]** Colour: neutral, with shadows leaning to the brand purple. No strong second colour.
+- **PHOTO-04 [PROPOSED]** Frame: wide and still, subject small, at least half the frame empty.
+- **PHOTO-05 [PROPOSED]** Grain: fine, matching the gradients.
+- **PHOTO-06 [PROPOSED]** Never: robots, glowing brains, blue code, handshakes, headsets, pointing at screens, stock smiles.
+
+### Using photos
+- **PHOTO-07 [PROPOSED]** Text never sits on a busy part. If there is no quiet area, put the words beside the photo.
+- **PHOTO-08 [PROPOSED]** Corners are continuous when the photo sits on a page. No corner when it fills the frame.
+- **PHOTO-09 [PROPOSED]** Never use a client's site, people or screens without written permission.
+
+### Shot list
+| Shot | Use |
+|---|---|
+| A large building at first light, no signs | Header for articles |
+| Hands reviewing a printed report | Approval stories |
+| Server room or plant room, still and wide | Private AI stories |
+| Portrait, natural light | Personal profiles |
+
+### Prompt for generated images
+```text
+Cinematic still, 35 mm, [subject] in [real place of work], one soft light source,
+deep shadows with a faint purple cast, natural haze, fine film grain,
+wide static frame, subject small, large empty area on the [left/right],
+neutral colour. No text, no logos, no screens with readable content.
+```
+- **PHOTO-10 [PROPOSED]** Label generated images as generated wherever a person could mistake them for a real client or place.
+
+### Still open
+- **PHOTO-11 [OPEN]** Photos at all, or gradient only.
+- **PHOTO-12 [OPEN]** Colour, or black and white. Both suit the brand.
+- **PHOTO-13 [OPEN]** Five reference photos to set the direction.
+
+## Video
+> A draft direction. The final style is still open.
+
+### Proposed direction
+- **VIDEO-01 [PROPOSED]** Quiet, human and slightly dry. A real situation, then one plain line.
+- **VIDEO-02 [PROPOSED]** Cuts are slow. Camera is still, or moves once.
+- **VIDEO-03 [PROPOSED]** Open on the picture, not on the logo. The first two seconds have to work without sound.
+- **VIDEO-04 [PROPOSED]** End on two seconds of Night with the white wordmark. No other animation of the logo.
+
+### Formats
+| Format | Shape | Length | Shape of the story |
+|---|---|---|---|
+| Observation | 9:16 | 10 to 20 s | One scene, one line, wordmark |
+| Explainer | 9:16 or 4:5 | 30 to 45 s | Problem, what we built, what changed |
+| Screen demo | 16:9 or 4:5 | 20 to 40 s | One task from start to finish, real speed |
+| Launch film | 16:9 | 45 to 75 s | Three scenes, one idea |
+
+All four formats are proposed.
+
+### On screen text
+- **VIDEO-05 [PROPOSED]** Inter SemiBold, white, -0.07em, centred, two lines at most. Fades in over 0.4 seconds, no bounce, no typing effect.
+- **VIDEO-06 [PROPOSED]** Captions are always on: Inter Regular, white, on a soft dark fade and not in a box.
+- **VIDEO-07 [PROPOSED]** Keep text out of the top and bottom 480 px on a 1080 x 1920 video.
+
+### Sound
+- **VIDEO-08 [PROPOSED]** Room sound first. Music is low, slow and without a drop.
+- **VIDEO-09 [OPEN]** Whether there is a voice, and whose.
+
+### Script template
+```text
+Format:
+The one thought:
+Scene (place, person, what happens):
+Line on screen:
+Last line:
+Sound:
+What we must not show:
+```
+
+### Motion backgrounds
+- **VIDEO-10 [PROPOSED]** Use the live gradient at normal speed for 6 to 10 seconds and loop it with a slow crossfade. Never speed it up.
+
+### Still open
+- **VIDEO-11 [OPEN]** Who appears on camera.
+- **VIDEO-12 [OPEN]** Three reference videos.
+- **VIDEO-13 [OPEN]** The first format to make.
+
+## Documents and decks
+> Proposals, slides, one page summaries and email.
+
+### Rules
+- **DOCUMENTS-01 [DECIDED]** No fluff, and no slide that exists to fill a count.
+- **DOCUMENTS-02 [DECIDED]** No small label or accent text above titles.
+- **DOCUMENTS-03 [DECIDED]** Same system as the website: grids, Swiss layout, small text, white space.
+- **DOCUMENTS-04 [PROPOSED]** White slides, with one Night slide to open and one to close.
+- **DOCUMENTS-05 [PROPOSED]** One idea per slide. A title of up to 10 words, then one picture, one table or up to three short points.
+- **DOCUMENTS-06 [PROPOSED]** Workflows run left to right, boxes line up, and text starts on the same edge.
+- **DOCUMENTS-07 [PROPOSED]** No footers. A page number only when people will refer to it.
+- **DOCUMENTS-08 [BUILT]** Type is Inter.
+
+### Slide sizes at 1920 x 1080
+| Part | Value |
+|---|---|
+| Margin | 120 px |
+| Title | 64 px SemiBold, -0.07em |
+| Sentence | 28 px Regular |
+| Smallest text | 20 px |
+| Gap between columns | 40 px |
+
+This table is proposed.
+
+### Proposal outline
+1. The problem, in the client's own terms
+2. What it costs today, with the source of every number
+3. What we will build, as one picture
+4. What stays under their control
+5. Steps, and what we need from them
+6. Price and terms
+
+### Email signature
+```text
+[Name]
+[Role], Opalink
+www.opalink.ai
+```
+- **DOCUMENTS-09 [PROPOSED]** Plain text, no logo picture, no social icons, no quote.
+
+### Still open
+- **DOCUMENTS-10 [OPEN]** Whether to turn this into a Canva or PowerPoint template next.
+
+## Accessibility
+> Calm design is only good if everyone can use it.
+
+- **ACCESS-01 [PROPOSED]** Text contrast is at least 4.5 to 1, or 3 to 1 for text of 24 px and up. Measure it on the brightest part of a gradient.
+- **ACCESS-02 [BUILT]** Everything works with a keyboard, with a clear 2 px Violet outline on the selected item. On dark it is white.
+- **ACCESS-03 [BUILT]** Reduced motion is respected everywhere.
+- **ACCESS-04 [BUILT]** Tap areas are at least 44 px high.
+- **ACCESS-05 [PROPOSED]** Colour is never the only signal.
+- **ACCESS-06 [PROPOSED]** Every picture that carries meaning has a written description. Decorative gradients are hidden from screen readers.
+- **ACCESS-07 [PROPOSED]** Videos have captions and make sense without sound.
+- **ACCESS-08 [PROPOSED]** Small text stays at 12 px or larger on desktop and 13 px on phones.
+- **ACCESS-09 [PROPOSED]** Headlines are real text on web pages, never pictures of text.
+
+## Never do this
+> These do not belong in the brand. Give this list to any AI along with the brief.
+
+- **NEVER-01 [NEVER]** Horizontal lines and dividers.
+- **NEVER-02 [NEVER]** Underlines on hover.
+- **NEVER-03 [NEVER]** ASCII, grid and square textures.
+- **NEVER-04 [NEVER]** Pixelated, blocky or speckled gradients.
+- **NEVER-05 [NEVER]** A strip of coloured light across words.
+- **NEVER-06 [NEVER]** Black sides on highlighted words.
+- **NEVER-07 [NEVER]** Large areas of flat mid purple.
+- **NEVER-08 [NEVER]** Circles behind icons on hover.
+- **NEVER-09 [NEVER]** Light spilling outside a button.
+- **NEVER-10 [NEVER]** A glass button that turns white on hover.
+- **NEVER-11 [NEVER]** Fast automatic scrolling.
+- **NEVER-12 [NEVER]** Whole screens of empty white.
+- **NEVER-13 [NEVER]** Tiny labels above headings.
+- **NEVER-14 [NEVER]** One lone line of small text between sections.
+- **NEVER-15 [NEVER]** Extra pages, menus and forms on the company website.
+- **NEVER-16 [NEVER]** Logos floating away from their corner.
+- **NEVER-17 [NEVER]** Demos and toys with no purpose.
+- **NEVER-18 [NEVER]** Em dashes.
+- **NEVER-19 [NEVER]** Shaking backgrounds and bars that cut the colour off on phones.
+
+## Prompts
+> Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.
+
+### Social post
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. Rules marked Decided and Built are fixed.
+Make one [Instagram post, 1080 x 1440]. Look: [White / Night / Panel / Rise].
+The one thought: [thought].
+Write three headline options of up to 12 words and say which words get the Bloom highlight.
+Then write the caption in the format on the Social page.
+Use no facts, numbers or client names that I have not given you.
+```
+
+### Carousel
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. Plan a carousel of up to six slides about [topic].
+One idea per slide. Give me each slide's headline and its look.
+Slide one is the claim. The last slide is only the wordmark on Night.
+```
+
+### Web page
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. Use https://docs.opalink.ai/tokens.css and https://docs.opalink.ai/opalink-gradient.js.
+Build a page for [purpose]. Use one centred 960 px column, the spacing steps, and Inter in two weights.
+Draw gradients with that code. No lines, no labels above headings, no extra sections.
+Design the phone version separately, using the Mobile page. Then run the review prompt on your own work.
+```
+
+### App screen
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. The App section is a proposal, so point out where you rely on it.
+Design [screen] for [person] who needs to decide [decision].
+Show the state with data, the empty state and the loading state.
+```
+
+### Deck or proposal
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. Write [a proposal / a deck] for [audience] about [topic].
+Use the outline on the Documents page. One idea per slide. Give the source for every number.
+Where a fact is missing, write [needed: what] and do not fill it in.
+```
+
+### Logo use or a new icon
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. Place https://docs.opalink.ai/logo/opalink-logo-ink.svg (or opalink-logo-white.svg) on [surface]. Do not redraw it.
+For an icon: one symbol, no text, a bar of light, the fine grainy gradient, and the Apple icon shape.
+```
+
+### Photo or video brief
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and follow it. The Photography and Video sections are proposals.
+Write [three photo ideas / one 20 second script] for [thought], using the template on that page.
+```
+
+### Review
+```text
+Read https://docs.opalink.ai/opalink-brand.txt and check this work against it.
+List every break of a Decided or Built rule, with its rule code and the fix.
+Then check every item on the Never do this page.
+Then name one thing to remove. Do not suggest anything to add.
+```
+
+## Post maker
+> Type a headline, pick a look, save the picture.
+
+The post maker is a tool on the docs website. It makes pictures in the looks and sizes from the Social page. It has no rules of its own.
+
+## Still open
+> Choices that are not final yet.
+
+- **LOGO-14** (Logo) The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.
+- **LOGO-16** (Logo) The final drawing. The current draft is a glass circle with the light passing through it. It is not final.
+- **COMPONENTS-06** (Components) Form fields, menus, tables, dialogs and notifications. Proposals for these are in App design.
+- **APP-12** (App design) Whether the app is light only, or also has a dark version.
+- **APP-13** (App design) What the first screen of the dashboard has to answer.
+- **APP-14** (App design) The final app icon.
+- **SOCIAL-12** (Social) The regular themes. Suggested: how private AI works, one problem and how to measure it, a small build shown on screen, and control and approvals.
+- **SOCIAL-13** (Social) How often, and which channel comes first.
+- **PHOTO-11** (Photography) Photos at all, or gradient only.
+- **PHOTO-12** (Photography) Colour, or black and white. Both suit the brand.
+- **PHOTO-13** (Photography) Five reference photos to set the direction.
+- **VIDEO-09** (Video) Whether there is a voice, and whose.
+- **VIDEO-11** (Video) Who appears on camera.
+- **VIDEO-12** (Video) Three reference videos.
+- **VIDEO-13** (Video) The first format to make.
+- **DOCUMENTS-10** (Documents and decks) Whether to turn this into a Canva or PowerPoint template next.
+
+### How to change a rule
+1. Open `source/sections` in the repository and edit the page.
+2. A line that starts with [O] or [P] becomes [D] once it is decided.
+3. Run `python3 source/build.py`, then upload the changed files.
+
+## Design tokens
+
+```json
+{
+ "name": "Opalink",
+ "version": "0.1",
+ "updated": "2026-12-23",
+ "color": {
+  "white": {
+   "value": "#FFFFFF",
+   "status": "decided",
+   "use": "Page background"
+  },
+  "ink": {
+   "value": "#170A20",
+   "status": "built",
+   "use": "Text, dark buttons"
+  },
+  "grey": {
+   "value": "#6A6470",
+   "status": "built",
+   "use": "Small sentences on light"
+  },
+  "panel": {
+   "value": "#F4F2F5",
+   "status": "built",
+   "use": "Card background"
+  },
+  "night": {
+   "value": "#241A2A",
+   "status": "built",
+   "use": "Dark panel background"
+  },
+  "night-text": {
+   "value": "#DED7E4",
+   "status": "built",
+   "use": "Small sentences on dark"
+  },
+  "deep": {
+   "value": "#0B050F",
+   "status": "built",
+   "use": "The darkest end of the Night gradient"
+  }
+ },
+ "gradient": {
+  "mist": {
+   "value": "#E0DBE2",
+   "status": "decided",
+   "use": "Gradient stop 1"
+  },
+  "haze": {
+   "value": "#A79BB0",
+   "status": "decided",
+   "use": "Gradient stop 2"
+  },
+  "violet": {
+   "value": "#5B3F74",
+   "status": "decided",
+   "use": "Gradient stop 3, focus outline"
+  },
+  "plum": {
+   "value": "#2B1238",
+   "status": "decided",
+   "use": "Gradient stop 4"
+  },
+  "dusk": {
+   "value": "#55405F",
+   "status": "decided",
+   "use": "Gradient stop 5"
+  },
+  "glow": {
+   "value": "#CFC3D4",
+   "status": "decided",
+   "use": "Gradient stop 6"
+  }
+ },
+ "bloom": {
+  "bloom-light": {
+   "value": "#9C85D2",
+   "status": "decided",
+   "use": "Highlighted words, upper side"
+  },
+  "bloom-lilac": {
+   "value": "#8B71CC",
+   "status": "decided",
+   "use": "Highlighted words, upper side"
+  },
+  "bloom-crest": {
+   "value": "#B07AC8",
+   "status": "decided",
+   "use": "Highlighted words, the bright line"
+  },
+  "bloom-violet": {
+   "value": "#6A4DB5",
+   "status": "decided",
+   "use": "Highlighted words, lower side"
+  },
+  "bloom-deep": {
+   "value": "#503091",
+   "status": "decided",
+   "use": "Highlighted words, darkest part"
+  }
+ },
+ "type": {
+  "family": "Inter",
+  "weights": {
+   "regular": 400,
+   "semibold": 600
+  },
+  "styles": {
+   "headline": {
+    "desktop": "28/32",
+    "phone": "32/36",
+    "weight": 600,
+    "tracking": "-0.07em",
+    "wordSpacing": "0.05em",
+    "use": "The main line on the first screen"
+   },
+   "heading": {
+    "desktop": "28/34",
+    "phone": "32/37",
+    "weight": 600,
+    "tracking": "-0.07em",
+    "wordSpacing": "0.05em",
+    "use": "Section headings and the How it works lines"
+   },
+   "logo": {
+    "desktop": "18/20",
+    "phone": "18/22",
+    "weight": 600,
+    "tracking": "-0.07em",
+    "use": "The wordmark in the corner"
+   },
+   "label": {
+    "desktop": "14/20",
+    "phone": "15/22",
+    "weight": 600,
+    "tracking": "-0.035em",
+    "use": "Card titles and buttons"
+   },
+   "sentence": {
+    "desktop": "12/18",
+    "phone": "13/20",
+    "weight": 400,
+    "tracking": "0",
+    "use": "Sentences on cards"
+   }
+  }
+ },
+ "space": {
+  "steps": [
+   8,
+   16,
+   20,
+   24,
+   32,
+   48,
+   80,
+   128,
+   136,
+   192
+  ],
+  "column": 960,
+  "columns": 3,
+  "gap": {
+   "desktop": 20,
+   "phone": 16
+  },
+  "margin": {
+   "desktop": 40,
+   "phone": 24
+  },
+  "section": {
+   "desktop": 192,
+   "phone": 136
+  },
+  "headingToContent": {
+   "desktop": 48,
+   "phone": 40
+  },
+  "cardPadding": 24,
+  "breakpoint": 768
+ },
+ "radius": {
+  "card": {
+   "desktop": 20,
+   "phone": 24
+  },
+  "curve": "superellipse(1.7), radius multiplied by 1.528",
+  "button": "pill, superellipse(1.1)",
+  "icon": "Apple app icon shape"
+ },
+ "motion": {
+  "ease": "cubic-bezier(.22,1,.36,1)",
+  "fast": "0.4s",
+  "base": "0.5s",
+  "card": "0.8s",
+  "focusIn": "1.4s",
+  "tiltDegrees": 6.5,
+  "hoverScale": 1.03,
+  "pressScale": 0.96
+ },
+ "status": {
+  "note": "PROPOSED, app only",
+  "approved": "#2F7A5B",
+  "waiting": "#8A5A12",
+  "stopped": "#A3324A",
+  "working": "#5B3F74"
+ }
+}
+```

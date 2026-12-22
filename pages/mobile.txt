@@ -1,0 +1,29 @@
+# Mobile
+> Designed for the thumb, not shrunk from the desktop.
+
+## Rules
+- **MOBILE-01 [DECIDED]** Phones get the same quality of experience, with their own interactions.
+- **MOBILE-02 [DECIDED]** Every known best practice for mobile web applies, always.
+- **MOBILE-03 [DECIDED]** Colour runs edge to edge behind the status bar and the browser bars. Nothing is cut off.
+- **MOBILE-04 [DECIDED]** It should feel like a native app.
+- **MOBILE-05 [DECIDED]** Nothing shakes or lags while scrolling.
+- **MOBILE-06 [DECIDED]** No visible scroll bars.
+- **MOBILE-07 [DECIDED]** Dark text over purple fades in only after the purple has passed.
+- **MOBILE-08 [DECIDED]** The page holds still like an app: no pinch or double tap zoom, and no pull past the top or the end.
+
+## Cards on phones
+- **MOBILE-09 [DECIDED]** There is no hover on a phone, so the card in the middle of the screen lights up by itself.
+- **MOBILE-10 [BUILT]** Cards stack. The next one slides over the last while the heading stays in view.
+- **MOBILE-11 [DECIDED]** Leave generous space around the heading so the stack does not feel crowded.
+
+## Headline
+- **MOBILE-12 [BUILT]** Lines break by meaning: Private AI for / large organisations, / built where your / data already lives.
+- **MOBILE-13 [DECIDED]** Fix a bad break by moving the break, not by changing the size.
+
+## Building notes
+- **MOBILE-14 [BUILT]** Never move anything by script to follow scrolling. Let the phone do it with sticky positioning.
+- **MOBILE-15 [BUILT]** Tap areas are at least 44 px high.
+- **MOBILE-16 [BUILT]** Use `svh` and `lvh` units, so nothing jumps when the browser bar hides.
+- **MOBILE-17 [BUILT]** Fixed items stay clear of the screen edges. Safari paints a plain strip behind any that touch them.
+- **MOBILE-18 [BUILT]** Gradients draw at about 30 frames a second on phones.
+- **MOBILE-19 [PROPOSED]** Use vibration only where the device allows it. iPhone browsers do not let websites vibrate. In an app, use a light tap for confirmation.

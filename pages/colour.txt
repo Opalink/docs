@@ -1,0 +1,24 @@
+# Colour
+> White, near black purple, and the purples in between.
+
+White `#FFFFFF` page. Ink `#170A20` text. Grey `#6A6470` small sentences. Panel `#F4F2F5` cards. Night `#241A2A` dark panel. Night text `#DED7E4`. Deep `#0B050F` darkest end.
+
+## How to use it
+- **COLOUR-01 [DECIDED]** The page is pure white, not grey or cream.
+- **COLOUR-02 [BUILT]** Text is Ink `#170A20`, a purple so dark it reads as black. Never use pure black for text.
+- **COLOUR-03 [BUILT]** Small sentences are grey, one step quieter than headings.
+- **COLOUR-04 [BUILT]** The gradient family is six purples in a fixed order. Keep that order.
+- **COLOUR-05 [DECIDED]** Never put black text on purple. Use white, or wait until the purple has passed.
+- **COLOUR-06 [PROPOSED]** Balance: about 85% white, 10% gradient or dark, 5% ink and grey.
+- **COLOUR-07 [PROPOSED]** No other hues. Success, warning and error colours exist only inside the app. See [App design](#app).
+
+## Contrast
+| Text | On | Ratio | Use for |
+|---|---|---|---|
+| Ink | White | 19.1 to 1 | Everything |
+| Grey | White | 5.7 to 1 | Small sentences |
+| Grey | Panel | 5.1 to 1 | Card sentences |
+| White | Night panel | 16.7 to 1 | Headings on dark |
+| Night text | Night panel | 11.9 to 1 | Sentences on dark |
+
+Body text needs at least 4.5. Every pair above passes.

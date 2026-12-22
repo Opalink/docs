@@ -1,0 +1,45 @@
+# Voice and copy
+> Clear enough for a busy person to understand on the first read.
+
+## Rules
+- **VOICE-01 [DECIDED]** Write as if Apple wrote it: intentional and clear.
+- **VOICE-02 [DECIDED]** Understandable beats clever. Do not squeeze a sentence until it turns into a slogan.
+- **VOICE-03 [DECIDED]** Remove all fluff.
+- **VOICE-04 [DECIDED]** No em dashes. Use a full stop or a comma.
+- **VOICE-05 [DECIDED]** Say what is included. Never point at what is not.
+- **VOICE-06 [DECIDED]** Do not promise anything vague or out of reach.
+- **VOICE-07 [DECIDED]** Keep matching items the same length, so a row of cards stays level.
+- **VOICE-08 [DECIDED]** Make observations. Do not answer for the reader or lecture them.
+- **VOICE-09 [DECIDED]** Do not repeat the same line across channels. Say the same idea another way.
+- **VOICE-10 [BUILT]** Australian English: organisation, colour, licence. Sentence case for every heading and button.
+- **VOICE-11 [PROPOSED]** Short sentences, mostly under 16 words. Verbs before adjectives.
+- **VOICE-12 [PROPOSED]** Say "we" for Opalink and "you" for the client.
+
+## Words
+| Use | Avoid |
+|---|---|
+| Private AI | AI solutions, AI-powered |
+| Build, run, connect, measure | Leverage, unlock, empower, supercharge |
+| Your people, your team | Users, human resources |
+| Where your data already lives | Data lake, single pane of glass |
+| Stays under your control | Military grade, bulletproof, 100% secure |
+
+This table is proposed. The left column comes from the live website.
+
+## Emphasis
+Emphasis is a tool for one or two words. It tells the eye what the sentence is about.
+
+- **VOICE-13 [DECIDED]** Highlight one to three key words in a line. Choose quality over quantity.
+- **VOICE-14 [DECIDED]** In a headline, highlight one word or one short phrase.
+- **VOICE-15 [DECIDED]** Highlight the strength, such as "Private AI".
+- **VOICE-16 [DECIDED]** The highlight is the Bloom gradient and nothing else. See [Gradients](#gradients).
+- **VOICE-17 [PROPOSED]** Never use bold, italics, capitals, underlines or exclamation marks to add weight inside a sentence.
+
+Example, right: **Private AI** highlighted in "Private AI for large organisations". Example, wrong: "your data" highlighted in "Built where your data already lives".
+
+## Sentences to copy the feel of
+These are live on the website.
+
+- AI models that run where your security team can control them.
+- Software that reads, checks and prepares work for your people to decide.
+- We expand what works and train your people to run it.

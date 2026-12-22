@@ -1,0 +1,31 @@
+# Motion and hover
+> Smooth, slow to stop, and never showing off.
+
+## Character
+- **MOTION-01 [DECIDED]** Scrolling is smooth.
+- **MOTION-02 [DECIDED]** A button never throws the page to the bottom. The view fades out and in instead.
+- **MOTION-03 [BUILT]** One easing curve for almost everything: `cubic-bezier(.22, 1, .36, 1)`. Quick start, long soft landing.
+- **MOTION-04 [BUILT]** Short feedback takes 0.4 to 0.5 seconds. A card takes 0.8. The first screen comes into focus over 1.4.
+- **MOTION-05 [PROPOSED]** One thing moves at a time. If two things move, one of them is probably not needed.
+
+## Cards
+- **MOTION-06 [DECIDED]** The gradient rises from the bottom of the card.
+- **MOTION-07 [DECIDED]** The card tilts towards the mouse, enough to feel. The light on the edge follows.
+- **MOTION-08 [BUILT]** Tilt is 6.5 degrees at most. The large dark panel tilts about 4 by 2.6 degrees.
+- **MOTION-09 [DECIDED]** Large surfaces tilt less than small ones.
+
+## Buttons
+- **MOTION-10 [DECIDED]** The two main buttons keep their own looks and behave the same way.
+- **MOTION-11 [DECIDED]** On click, light runs both ways around the inside edge until it meets.
+- **MOTION-12 [DECIDED]** All of that light stays inside the button.
+- **MOTION-13 [DECIDED]** On hover, the card colours travel along the outline with the mouse. The glass button never turns white.
+- **MOTION-14 [BUILT]** Hover grows a button to 1.03. Pressing shrinks it to 0.96.
+
+## Key words on scroll
+- **MOTION-15 [DECIDED]** Bloom sweeps across the key words from left to right, one phrase at a time.
+- **MOTION-16 [DECIDED]** Scrolling back up plays it from right to left.
+- **MOTION-17 [BUILT]** One sweep takes 0.9 seconds.
+
+## Respect
+- **MOTION-18 [BUILT]** When someone asks their device for less motion, everything holds still and nothing is lost.
+- **MOTION-19 [BUILT]** Movement stops when it is off screen, to save battery.

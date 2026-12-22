@@ -1,0 +1,578 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+<meta charset="utf-8">
+<title>Opalink brand system</title>
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; style-src-attr 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="How Opalink looks, moves and sounds.">
+<link rel="icon" type="image/png" sizes="32x32" href="logo/horizon-32.png">
+<link rel="alternate" type="text/plain" title="Whole brand system in one file" href="opalink-brand.txt">
+<link rel="stylesheet" href="tokens.css">
+<link rel="stylesheet" href="docs.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><a href="#start" aria-label="Opalink brand system, start"><img src="logo/opalink-logo-ink.svg" alt="Opalink"></a><button id="menu" type="button" aria-expanded="false" aria-controls="nav">Menu</button></header>
+<nav id="nav" aria-label="Brand system"><ul><li><a href="#start">Start here</a></li><li><a href="#setup">Setup</a></li></ul><h2>Foundation</h2><ul><li><a href="#philosophy">Philosophy</a></li><li><a href="#message">Audience and message</a></li><li><a href="#voice">Voice and copy</a></li></ul><h2>Identity</h2><ul><li><a href="#logo">Logo</a></li><li><a href="#colour">Colour</a></li><li><a href="#gradients">Gradients</a></li><li><a href="#type">Typography</a></li><li><a href="#layout">Layout and spacing</a></li><li><a href="#shape">Shape and edges</a></li><li><a href="#motion">Motion and hover</a></li></ul><h2>Digital</h2><ul><li><a href="#web">Website</a></li><li><a href="#mobile">Mobile</a></li><li><a href="#components">Components</a></li><li><a href="#app">App design</a></li></ul><h2>Content</h2><ul><li><a href="#social">Social</a></li><li><a href="#photo">Photography</a></li><li><a href="#video">Video</a></li><li><a href="#documents">Documents and decks</a></li></ul><h2>Use</h2><ul><li><a href="#access">Accessibility</a></li><li><a href="#never">Never do this</a></li><li><a href="#prompts">Prompts</a></li><li><a href="#maker">Post maker</a></li><li><a href="#open">Still open</a></li></ul></nav>
+<main id="main" tabindex="-1"><article id="start"><header class="ph"><h1>Start here</h1><p>One place for how Opalink looks, moves and sounds. People read the pages. AI tools read the files.</p></header><div class="stage light tall"><canvas data-opalink="air" class="" aria-hidden="true"></canvas><div class="mid"><p class="big">The <b class="glow">Opalink</b> brand system</p></div></div><h2>How to read a rule</h2>
+<p>Every rule carries one of five marks, so nobody mistakes an idea for a decision.</p>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Mark</th>
+<th>Meaning</th>
+<th>What to do</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Decided</td>
+<td>A fixed brand rule.</td>
+<td>Follow it.</td>
+</tr>
+<tr>
+<td>Built</td>
+<td>It is live on opalink.ai, measured from the real page.</td>
+<td>Follow it.</td>
+</tr>
+<tr>
+<td>Proposed</td>
+<td>A suggestion that fits the decided rules. It is not final.</td>
+<td>Use it for drafts and say it is a proposal.</td>
+</tr>
+<tr>
+<td>Open</td>
+<td>Not decided yet.</td>
+<td>Ask Opalink. Do not guess.</td>
+</tr>
+<tr>
+<td>Never</td>
+<td>It does not belong in the brand.</td>
+<td>Leave it out.</td>
+</tr>
+</tbody>
+</table></div>
+<p>When two rules disagree, the newer decision wins. When a page and a file disagree, the file <code>tokens.json</code> wins for numbers.</p>
+<h2>Use it with any AI</h2>
+<p>The <a href="#setup">Setup</a> page has everything ready to copy: a prompt for any AI chat, one command for a project, and a page to start from. The <a href="#prompts">Prompts</a> page has one for each kind of work.</p><ul class="grid files"><li><a class="card" href="opalink-brand.txt" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>The whole system in one file</h3><p>Give this to any AI</p><code>opalink-brand.txt</code></a></li><li><a class="card" href="opalink-brand-short.txt" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>One page version</h3><p>For small instruction boxes</p><code>opalink-brand-short.txt</code></a></li><li><a class="card" href="tokens.json" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Every value</h3><p>For design tools and code</p><code>tokens.json</code></a></li><li><a class="card" href="tokens.css" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>The same values as CSS</h3><p>For websites and apps</p><code>tokens.css</code></a></li><li><a class="card" href="opalink-gradient.js" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>The live gradients</h3><p>One file, no setup</p><code>opalink-gradient.js</code></a></li><li><a class="card" href="llms.txt" target="_blank" rel="noopener"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Index for AI tools</h3><p>Points to every page</p><code>llms.txt</code></a></li></ul><h2>The five rules that matter most</h2>
+<ol>
+<li>White space first. When in doubt, remove something.</li>
+<li>One typeface, Inter, in two weights, at a small number of sizes.</li>
+<li>White, near black purple, and one family of grainy purple gradients.</li>
+<li>Separate things with space and layout, never with lines.</li>
+<li>Every corner is a continuous curve, and every movement is quiet and smooth.</li>
+</ol><a class="next" href="#setup">Next: Setup</a></article><article id="setup" hidden><header class="ph"><h1>Setup</h1><p>Copy a block, paste it, and start making things in the brand.</p></header>
+<h2>Any AI chat</h2>
+<p>Paste this as your first message. To keep it for good, save it in the instructions of a project or a custom assistant.</p><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it for everything you make for Opalink.
+Decided and Built rules are fixed. Say when you use a Proposed rule. Ask me about anything marked Open.
+Do not invent facts, numbers, clients or logos.
+
+Make: <b>[what you need]</b></code></pre></figure><p>If your tool cannot open links, download <a href="opalink-brand.txt">opalink-brand.txt</a>, attach it, and change the first line to "Read the attached file".</p>
+<h2>Add the brand to a project</h2>
+<p>Run this in the project folder. It saves the rules, values, gradients, fonts and logos in a folder called <code>opalink</code>. Run it again at any time to update them.</p><figure class="term sh"><figcaption>Terminal</figcaption><button class="copy" type="button" aria-label="Copy Terminal">Copy</button><pre tabindex="0"><code><span class="cmd">curl -fsSL --create-dirs "https://docs.opalink.ai/{opalink-brand.txt,tokens.css,tokens.json,opalink-gradient.js,fonts/inter-regular.woff2,fonts/inter-semibold.woff2,logo/opalink-logo-ink.svg,logo/opalink-logo-white.svg,logo/horizon-32.png}" -o "opalink/#1"</span></code></pre></figure><h2>AI coding tools</h2>
+<p>Many coding tools read a file called <code>AGENTS.md</code> before they start. After the step above, run this in the same folder.</p><figure class="term sh"><figcaption>Terminal</figcaption><button class="copy" type="button" aria-label="Copy Terminal">Copy</button><pre tabindex="0"><code><span class="cmd">echo "Read opalink/opalink-brand.txt before any design or copy work, and follow it. Use opalink/tokens.css for values and opalink/opalink-gradient.js for gradients." &gt;&gt; AGENTS.md</span></code></pre></figure><p>If your tool reads a different file, put the same sentence there.</p>
+<h2>A page to start from</h2>
+<p>Save this as <code>index.html</code> next to the <code>opalink</code> folder, then open it.</p><figure class="term html"><figcaption>index.html</figcaption><button class="copy" type="button" aria-label="Copy index.html">Copy</button><pre tabindex="0"><code>&lt;!<b>doctype</b> html&gt;
+&lt;<b>html</b> lang="en-AU"&gt;
+&lt;<b>head</b>&gt;
+  &lt;<b>meta</b> charset="utf-8"&gt;
+  &lt;<b>meta</b> name="viewport" content="width=device-width, initial-scale=1"&gt;
+  &lt;<b>title</b>&gt;Opalink&lt;/<b>title</b>&gt;
+  &lt;<b>link</b> rel="icon" href="opalink/logo/horizon-32.png"&gt;
+  &lt;<b>link</b> rel="stylesheet" href="opalink/tokens.css"&gt;
+  &lt;<b>style</b>&gt;
+    body { margin: 0; color: var(--op-ink); font: var(--op-sentence); }
+    .first {
+      position: relative; height: 100svh; text-align: center;
+      display: grid; place-content: center; justify-items: center; gap: 24px;
+    }
+    .first canvas { position: absolute; inset: 0; width: 100%; height: 100%; z-index: -1; }
+    .logo { position: absolute; top: 32px; left: var(--op-margin); height: 17px; }
+    h1 {
+      margin: 0; max-width: 12em; text-wrap: balance; word-spacing: .05em;
+      font: var(--op-headline); letter-spacing: var(--op-headline-tracking);
+    }
+    .button {
+      padding: 10px 18px; border-radius: 99px; text-decoration: none;
+      background: var(--op-ink); color: #fff;
+      font: var(--op-label); letter-spacing: var(--op-label-tracking);
+    }
+  &lt;/<b>style</b>&gt;
+&lt;/<b>head</b>&gt;
+&lt;<b>body</b>&gt;
+  &lt;<b>main</b> class="first"&gt;
+    &lt;<b>canvas</b> data-opalink="air"&gt;&lt;/<b>canvas</b>&gt;
+    &lt;<b>img</b> class="logo" src="opalink/logo/opalink-logo-ink.svg" alt="Opalink"&gt;
+    &lt;<b>h1</b>&gt;Your headline goes here&lt;/<b>h1</b>&gt;
+    &lt;<b>a</b> class="button" href="mailto:contact@opalink.ai"&gt;Talk to us&lt;/<b>a</b>&gt;
+  &lt;/<b>main</b>&gt;
+  &lt;<b>script</b> src="opalink/opalink-gradient.js"&gt;&lt;/<b>script</b>&gt;
+&lt;/<b>body</b>&gt;
+&lt;/<b>html</b>&gt;</code></pre></figure><h2>Any gradient</h2>
+<p>Put the canvas in a box that has a size and <code>position: relative</code>. Load the script once per page. For a first screen with dark text use <code>air</code>, which stays white behind the words. The names are <code>rise</code>, <code>panel</code>, <code>night</code>, <code>air</code> and <code>bloom</code>.</p><figure class="term html"><figcaption>HTML</figcaption><button class="copy" type="button" aria-label="Copy HTML">Copy</button><pre tabindex="0"><code>&lt;<b>div</b> style="position: relative; height: 360px; overflow: hidden" class="op-corner"&gt;
+  &lt;<b>canvas</b> data-opalink="night"
+    style="position: absolute; inset: 0; width: 100%; height: 100%"&gt;&lt;/<b>canvas</b>&gt;
+&lt;/<b>div</b>&gt;
+&lt;<b>script</b> src="opalink/opalink-gradient.js"&gt;&lt;/<b>script</b>&gt;</code></pre></figure><h2>Check the work</h2>
+<p>Paste this when something is finished.</p><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and check this work against it.
+List every break of a Decided or Built rule, with its rule code and the fix.</code></pre></figure><a class="next" href="#philosophy">Next: Philosophy</a></article><article id="philosophy" hidden><header class="ph"><h1>Philosophy</h1><p>Seamless, simple and quietly technical.</p></header>
+<p>Opalink builds systems that sit inside serious companies. The brand should feel the same way: calm on the surface, exact underneath. The page is mostly empty. The one or two things on it are made extremely well.</p>
+<h2>Principles</h2><ul class="rules"><li class="rule D" id="PHILOSOPHY-01"><span class="mark">Decided</span><div><p>Seamlessness is the first value. Nothing jumps, cuts off, flashes or loads in pieces.</p></div><span class="code">PHILOSOPHY-01</span></li><li class="rule D" id="PHILOSOPHY-02"><span class="mark">Decided</span><div><p>White space is the main design element, not what is left over.</p></div><span class="code">PHILOSOPHY-02</span></li><li class="rule D" id="PHILOSOPHY-03"><span class="mark">Decided</span><div><p>Keep it simple even when the technique behind it is not. Add one small touch, then stop.</p></div><span class="code">PHILOSOPHY-03</span></li><li class="rule D" id="PHILOSOPHY-04"><span class="mark">Decided</span><div><p>Be consistent. Few sizes, few weights, one behaviour for each kind of thing.</p></div><span class="code">PHILOSOPHY-04</span></li><li class="rule D" id="PHILOSOPHY-05"><span class="mark">Decided</span><div><p>If a picture or a movement can say it, remove the words.</p></div><span class="code">PHILOSOPHY-05</span></li><li class="rule D" id="PHILOSOPHY-06"><span class="mark">Decided</span><div><p>Hold it to the standard of an Apple launch.</p></div><span class="code">PHILOSOPHY-06</span></li><li class="rule D" id="PHILOSOPHY-07"><span class="mark">Decided</span><div><p>Use judgement. References show a direction, they are not to be copied piece by piece.</p></div><span class="code">PHILOSOPHY-07</span></li><li class="rule D" id="PHILOSOPHY-08"><span class="mark">Decided</span><div><p>When changing something finished, change only what was asked.</p></div><span class="code">PHILOSOPHY-08</span></li></ul><h2>Visual direction</h2>
+<p>The references behind the brand agree on a few things.</p><ul class="rules"><li class="rule D" id="PHILOSOPHY-09"><span class="mark">Decided</span><div><p>Small sans serif text in a large quiet space, set on a Swiss grid.</p></div><span class="code">PHILOSOPHY-09</span></li><li class="rule P" id="PHILOSOPHY-10"><span class="mark">Proposed</span><div><p>One strong idea per screen, with everything else held back.</p></div><span class="code">PHILOSOPHY-10</span></li><li class="rule P" id="PHILOSOPHY-11"><span class="mark">Proposed</span><div><p>Colour arrives through light and gradient, not through coloured boxes.</p></div><span class="code">PHILOSOPHY-11</span></li><li class="rule P" id="PHILOSOPHY-12"><span class="mark">Proposed</span><div><p>Softness and grain sit beside very sharp type. The contrast is the point.</p></div><span class="code">PHILOSOPHY-12</span></li></ul><h2>The test</h2>
+<p>Before anything goes out, ask four questions.</p>
+<ol>
+<li>Can I remove something?</li>
+<li>Is there one clear thing to look at?</li>
+<li>Would it still look right next to an Apple product page?</li>
+<li>Does anything jump, crowd, or cut off?</li>
+</ol><a class="next" href="#message">Next: Audience and message</a></article><article id="message" hidden><header class="ph"><h1>Audience and message</h1><p>Who we speak to, and the one thing they should remember.</p></header>
+<h2>Who it is for</h2><ul class="rules"><li class="rule D" id="MESSAGE-01"><span class="mark">Decided</span><div><p>Large companies: conglomerates and multinationals that need their own AI infrastructure.</p></div><span class="code">MESSAGE-01</span></li><li class="rule D" id="MESSAGE-02"><span class="mark">Decided</span><div><p>Speak of clients in the plural.</p></div><span class="code">MESSAGE-02</span></li><li class="rule P" id="MESSAGE-03"><span class="mark">Proposed</span><div><p>The reader is a senior person in operations, finance, technology or security. They are careful, busy and experienced.</p></div><span class="code">MESSAGE-03</span></li></ul><h2>What we say</h2><ul class="rules"><li class="rule B" id="MESSAGE-04"><span class="mark">Built</span><div><p>Main line: Private AI for large organisations, built where your data already lives.</p></div><span class="code">MESSAGE-04</span></li><li class="rule D" id="MESSAGE-05"><span class="mark">Decided</span><div><p>The main line stays about three ideas: private AI, large organisations, and data that stays where it is.</p></div><span class="code">MESSAGE-05</span></li><li class="rule B" id="MESSAGE-06"><span class="mark">Built</span><div><p>What we build: private AI platforms, connected systems, AI agents.</p></div><span class="code">MESSAGE-06</span></li><li class="rule B" id="MESSAGE-07"><span class="mark">Built</span><div><p>How we work: we find one costly problem and measure it. We build a small system and test it. We expand what works and train your people to run it.</p></div><span class="code">MESSAGE-07</span></li><li class="rule B" id="MESSAGE-08"><span class="mark">Built</span><div><p>What the client keeps: control of their data, their access rules and their approvals.</p></div><span class="code">MESSAGE-08</span></li><li class="rule B" id="MESSAGE-09"><span class="mark">Built</span><div><p>Write the name as Opalink, one word, capital O.</p></div><span class="code">MESSAGE-09</span></li></ul><h2>What we never claim</h2><ul class="rules"><li class="rule D" id="MESSAGE-10"><span class="mark">Decided</span><div><p>No invented facts. Anything unnecessary comes out.</p></div><span class="code">MESSAGE-10</span></li><li class="rule P" id="MESSAGE-11"><span class="mark">Proposed</span><div><p>No client logos, results, quotes, numbers or certifications unless they are real and we have permission.</p></div><span class="code">MESSAGE-11</span></li></ul><h2>Contact details</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Where</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Website</td>
+<td>www.opalink.ai</td>
+</tr>
+<tr>
+<td>Email</td>
+<td>contact@opalink.ai</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>@opalinkai</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>company/opalinkai</td>
+</tr>
+<tr>
+<td>X</td>
+<td>@opalinkai</td>
+</tr>
+</tbody>
+</table></div><a class="next" href="#voice">Next: Voice and copy</a></article><article id="voice" hidden><header class="ph"><h1>Voice and copy</h1><p>Clear enough for a busy person to understand on the first read.</p></header>
+<h2>Rules</h2><ul class="rules"><li class="rule D" id="VOICE-01"><span class="mark">Decided</span><div><p>Write as if Apple wrote it: intentional and clear.</p></div><span class="code">VOICE-01</span></li><li class="rule D" id="VOICE-02"><span class="mark">Decided</span><div><p>Understandable beats clever. Do not squeeze a sentence until it turns into a slogan.</p></div><span class="code">VOICE-02</span></li><li class="rule D" id="VOICE-03"><span class="mark">Decided</span><div><p>Remove all fluff.</p></div><span class="code">VOICE-03</span></li><li class="rule D" id="VOICE-04"><span class="mark">Decided</span><div><p>No em dashes. Use a full stop or a comma.</p></div><span class="code">VOICE-04</span></li><li class="rule D" id="VOICE-05"><span class="mark">Decided</span><div><p>Say what is included. Never point at what is not.</p></div><span class="code">VOICE-05</span></li><li class="rule D" id="VOICE-06"><span class="mark">Decided</span><div><p>Do not promise anything vague or out of reach.</p></div><span class="code">VOICE-06</span></li><li class="rule D" id="VOICE-07"><span class="mark">Decided</span><div><p>Keep matching items the same length, so a row of cards stays level.</p></div><span class="code">VOICE-07</span></li><li class="rule D" id="VOICE-08"><span class="mark">Decided</span><div><p>Make observations. Do not answer for the reader or lecture them.</p></div><span class="code">VOICE-08</span></li><li class="rule D" id="VOICE-09"><span class="mark">Decided</span><div><p>Do not repeat the same line across channels. Say the same idea another way.</p></div><span class="code">VOICE-09</span></li><li class="rule B" id="VOICE-10"><span class="mark">Built</span><div><p>Australian English: organisation, colour, licence. Sentence case for every heading and button.</p></div><span class="code">VOICE-10</span></li><li class="rule P" id="VOICE-11"><span class="mark">Proposed</span><div><p>Short sentences, mostly under 16 words. Verbs before adjectives.</p></div><span class="code">VOICE-11</span></li><li class="rule P" id="VOICE-12"><span class="mark">Proposed</span><div><p>Say "we" for Opalink and "you" for the client.</p></div><span class="code">VOICE-12</span></li></ul><h2>Words</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Use</th>
+<th>Avoid</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Private AI</td>
+<td>AI solutions, AI-powered</td>
+</tr>
+<tr>
+<td>Build, run, connect, measure</td>
+<td>Leverage, unlock, empower, supercharge</td>
+</tr>
+<tr>
+<td>Your people, your team</td>
+<td>Users, human resources</td>
+</tr>
+<tr>
+<td>Where your data already lives</td>
+<td>Data lake, single pane of glass</td>
+</tr>
+<tr>
+<td>Stays under your control</td>
+<td>Military grade, bulletproof, 100% secure</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is proposed. The left column comes from the live website.</p>
+<h2>Emphasis</h2>
+<p>Emphasis is a tool for one or two words. It tells the eye what the sentence is about.</p><ul class="rules"><li class="rule D" id="VOICE-13"><span class="mark">Decided</span><div><p>Highlight one to three key words in a line. Choose quality over quantity.</p></div><span class="code">VOICE-13</span></li><li class="rule D" id="VOICE-14"><span class="mark">Decided</span><div><p>In a headline, highlight one word or one short phrase.</p></div><span class="code">VOICE-14</span></li><li class="rule D" id="VOICE-15"><span class="mark">Decided</span><div><p>Highlight the strength, such as "Private AI".</p></div><span class="code">VOICE-15</span></li><li class="rule D" id="VOICE-16"><span class="mark">Decided</span><div><p>The highlight is the Bloom gradient and nothing else. See <a href="#gradients">Gradients</a>.</p></div><span class="code">VOICE-16</span></li><li class="rule P" id="VOICE-17"><span class="mark">Proposed</span><div><p>Never use bold, italics, capitals, underlines or exclamation marks to add weight inside a sentence.</p></div><span class="code">VOICE-17</span></li></ul><div class="grid two"><figure class="fig plate"><p class="big"><b class="glow">Private AI</b> for large organisations</p><figcaption>Yes. One strong phrase.</figcaption></figure><figure class="fig plate"><p class="big">Built where <b class="glow">your data</b> already lives</p><figcaption>No. The highlight belongs on the strength.</figcaption></figure></div><h2>Sentences to copy the feel of</h2>
+<p>These are live on the website.</p>
+<ul>
+<li>AI models that run where your security team can control them.</li>
+<li>Software that reads, checks and prepares work for your people to decide.</li>
+<li>We expand what works and train your people to run it.</li>
+</ul><a class="next" href="#logo">Next: Logo</a></article><article id="logo" hidden><header class="ph"><h1>Logo</h1><p>The word Opalink, set in Inter SemiBold with tight spacing.</p></header><div class="grid two"><figure class="fig plate"><img class="wm xl" src="logo/opalink-logo-ink.svg" alt="Opalink"><figcaption>Ink on white</figcaption></figure><figure class="fig plate dark"><canvas data-opalink="night" class="" aria-hidden="true"></canvas><img class="wm xl" src="logo/opalink-logo-white.svg" alt="Opalink"><figcaption>White on Night</figcaption></figure></div><p class="dl"><a class="cta" href="logo/opalink-logo-ink.svg" target="_blank" rel="noopener">Ink SVG</a> <a class="cta" href="logo/opalink-logo-white.svg" target="_blank" rel="noopener">White SVG</a></p><h2>Wordmark</h2><ul class="rules"><li class="rule D" id="LOGO-01"><span class="mark">Decided</span><div><p>Inter SemiBold 600, letter spacing -0.07em. In Canva that is -70.</p></div><span class="code">LOGO-01</span></li><li class="rule D" id="LOGO-02"><span class="mark">Decided</span><div><p>White on dark and on gradient. Near black purple on white.</p></div><span class="code">LOGO-02</span></li><li class="rule B" id="LOGO-03"><span class="mark">Built</span><div><p>The wordmark changes to white by itself as dark areas pass under it on the website.</p></div><span class="code">LOGO-03</span></li><li class="rule P" id="LOGO-04"><span class="mark">Proposed</span><div><p>Use the SVG files, not typed text, whenever the tool can place an image. The letters are already spaced.</p></div><span class="code">LOGO-04</span></li><li class="rule P" id="LOGO-05"><span class="mark">Proposed</span><div><p>Clear space on every side is at least the height of the letter O.</p></div><span class="code">LOGO-05</span></li><li class="rule P" id="LOGO-06"><span class="mark">Proposed</span><div><p>Smallest size: 14 px high text on screen, 8 mm wide in print.</p></div><span class="code">LOGO-06</span></li><li class="rule P" id="LOGO-07"><span class="mark">Proposed</span><div><p>Never add a symbol, tagline, outline, shadow, gradient or tilt to the wordmark.</p></div><span class="code">LOGO-07</span></li></ul><h2>Placement</h2><ul class="rules"><li class="rule D" id="LOGO-08"><span class="mark">Decided</span><div><p>On the website it sits top left and stays locked there while the page scrolls.</p></div><span class="code">LOGO-08</span></li><li class="rule D" id="LOGO-09"><span class="mark">Decided</span><div><p>On a banner, "top right" means tucked into the corner, not floating near it.</p></div><span class="code">LOGO-09</span></li><li class="rule B" id="LOGO-10"><span class="mark">Built</span><div><p>LinkedIn personal banner: text size 40, 48 px from the top and right edges, on a 1584 by 396 canvas.</p></div><span class="code">LOGO-10</span></li><li class="rule P" id="LOGO-11"><span class="mark">Proposed</span><div><p>On social posts it sits top left at the margin. The name appears once.</p></div><span class="code">LOGO-11</span></li></ul><h2>Favicon and profile symbol</h2><ul class="rules"><li class="rule D" id="LOGO-12"><span class="mark">Decided</span><div><p>The favicon is Horizon: a small purple circle with a line of light through it.</p></div><span class="code">LOGO-12</span></li><li class="rule D" id="LOGO-13"><span class="mark">Decided</span><div><p>Always the circle, never the square version.</p></div><span class="code">LOGO-13</span></li><li class="rule O" id="LOGO-14"><span class="mark">Open</span><div><p>The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.</p></div><span class="code">LOGO-14</span></li></ul><div class="grid two"><figure class="fig plate"><img src="logo/horizon-512.png" width="120" height="120" alt="Horizon symbol"><figcaption>Horizon, large</figcaption></figure><figure class="fig plate rowed"><img src="logo/horizon-48.png" width="48" height="48" alt=""><img src="logo/horizon-32.png" width="32" height="32" alt=""><img src="logo/horizon-16.png" width="16" height="16" alt=""><figcaption>Horizon at 48, 32 and 16 px. These sizes are drawn separately.</figcaption></figure></div><h2>App icon</h2><ul class="rules"><li class="rule D" id="LOGO-15"><span class="mark">Decided</span><div><p>A symbol with no text, a bar of light, a fine grainy gradient, and an Apple finish.</p></div><span class="code">LOGO-15</span></li><li class="rule O" id="LOGO-16"><span class="mark">Open</span><div><p>The final drawing. The current draft is a glass circle with the light passing through it. It is not final.</p></div><span class="code">LOGO-16</span></li></ul><a class="next" href="#colour">Next: Colour</a></article><article id="colour" hidden><header class="ph"><h1>Colour</h1><p>White, near black purple, and the purples in between.</p></header><h3 class="sub">Surfaces and text</h3><ul class="sw"><li><button type="button" data-copy="#FFFFFF" aria-label="Copy white #FFFFFF"><i style="background:#FFFFFF"></i><b>White</b><code>#FFFFFF</code><span>Page background</span></button></li><li><button type="button" data-copy="#170A20" aria-label="Copy ink #170A20"><i style="background:#170A20"></i><b>Ink</b><code>#170A20</code><span>Text, dark buttons</span></button></li><li><button type="button" data-copy="#6A6470" aria-label="Copy grey #6A6470"><i style="background:#6A6470"></i><b>Grey</b><code>#6A6470</code><span>Small sentences on light</span></button></li><li><button type="button" data-copy="#F4F2F5" aria-label="Copy panel #F4F2F5"><i style="background:#F4F2F5"></i><b>Panel</b><code>#F4F2F5</code><span>Card background</span></button></li><li><button type="button" data-copy="#241A2A" aria-label="Copy night #241A2A"><i style="background:#241A2A"></i><b>Night</b><code>#241A2A</code><span>Dark panel background</span></button></li><li><button type="button" data-copy="#DED7E4" aria-label="Copy night-text #DED7E4"><i style="background:#DED7E4"></i><b>Night text</b><code>#DED7E4</code><span>Small sentences on dark</span></button></li><li><button type="button" data-copy="#0B050F" aria-label="Copy deep #0B050F"><i style="background:#0B050F"></i><b>Deep</b><code>#0B050F</code><span>The darkest end of the Night gradient</span></button></li></ul><h3 class="sub">Gradient family</h3><ul class="sw"><li><button type="button" data-copy="#E0DBE2" aria-label="Copy mist #E0DBE2"><i style="background:#E0DBE2"></i><b>Mist</b><code>#E0DBE2</code><span>Gradient stop 1</span></button></li><li><button type="button" data-copy="#A79BB0" aria-label="Copy haze #A79BB0"><i style="background:#A79BB0"></i><b>Haze</b><code>#A79BB0</code><span>Gradient stop 2</span></button></li><li><button type="button" data-copy="#5B3F74" aria-label="Copy violet #5B3F74"><i style="background:#5B3F74"></i><b>Violet</b><code>#5B3F74</code><span>Gradient stop 3, focus outline</span></button></li><li><button type="button" data-copy="#2B1238" aria-label="Copy plum #2B1238"><i style="background:#2B1238"></i><b>Plum</b><code>#2B1238</code><span>Gradient stop 4</span></button></li><li><button type="button" data-copy="#55405F" aria-label="Copy dusk #55405F"><i style="background:#55405F"></i><b>Dusk</b><code>#55405F</code><span>Gradient stop 5</span></button></li><li><button type="button" data-copy="#CFC3D4" aria-label="Copy glow #CFC3D4"><i style="background:#CFC3D4"></i><b>Glow</b><code>#CFC3D4</code><span>Gradient stop 6</span></button></li></ul><h3 class="sub">Bloom, for highlighted words</h3><ul class="sw"><li><button type="button" data-copy="#9C85D2" aria-label="Copy bloom-light #9C85D2"><i style="background:#9C85D2"></i><b>Bloom light</b><code>#9C85D2</code><span>Highlighted words, upper side</span></button></li><li><button type="button" data-copy="#8B71CC" aria-label="Copy bloom-lilac #8B71CC"><i style="background:#8B71CC"></i><b>Bloom lilac</b><code>#8B71CC</code><span>Highlighted words, upper side</span></button></li><li><button type="button" data-copy="#B07AC8" aria-label="Copy bloom-crest #B07AC8"><i style="background:#B07AC8"></i><b>Bloom crest</b><code>#B07AC8</code><span>Highlighted words, the bright line</span></button></li><li><button type="button" data-copy="#6A4DB5" aria-label="Copy bloom-violet #6A4DB5"><i style="background:#6A4DB5"></i><b>Bloom violet</b><code>#6A4DB5</code><span>Highlighted words, lower side</span></button></li><li><button type="button" data-copy="#503091" aria-label="Copy bloom-deep #503091"><i style="background:#503091"></i><b>Bloom deep</b><code>#503091</code><span>Highlighted words, darkest part</span></button></li></ul><h2>How to use it</h2><ul class="rules"><li class="rule D" id="COLOUR-01"><span class="mark">Decided</span><div><p>The page is pure white, not grey or cream.</p></div><span class="code">COLOUR-01</span></li><li class="rule B" id="COLOUR-02"><span class="mark">Built</span><div><p>Text is Ink <code>#170A20</code>, a purple so dark it reads as black. Never use pure black for text.</p></div><span class="code">COLOUR-02</span></li><li class="rule B" id="COLOUR-03"><span class="mark">Built</span><div><p>Small sentences are grey, one step quieter than headings.</p></div><span class="code">COLOUR-03</span></li><li class="rule B" id="COLOUR-04"><span class="mark">Built</span><div><p>The gradient family is six purples in a fixed order. Keep that order.</p></div><span class="code">COLOUR-04</span></li><li class="rule D" id="COLOUR-05"><span class="mark">Decided</span><div><p>Never put black text on purple. Use white, or wait until the purple has passed.</p></div><span class="code">COLOUR-05</span></li><li class="rule P" id="COLOUR-06"><span class="mark">Proposed</span><div><p>Balance: about 85% white, 10% gradient or dark, 5% ink and grey.</p></div><span class="code">COLOUR-06</span></li><li class="rule P" id="COLOUR-07"><span class="mark">Proposed</span><div><p>No other hues. Success, warning and error colours exist only inside the app. See <a href="#app">App design</a>.</p></div><span class="code">COLOUR-07</span></li></ul><h2>Contrast</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Text</th>
+<th>On</th>
+<th>Ratio</th>
+<th>Use for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ink</td>
+<td>White</td>
+<td>19.1 to 1</td>
+<td>Everything</td>
+</tr>
+<tr>
+<td>Grey</td>
+<td>White</td>
+<td>5.7 to 1</td>
+<td>Small sentences</td>
+</tr>
+<tr>
+<td>Grey</td>
+<td>Panel</td>
+<td>5.1 to 1</td>
+<td>Card sentences</td>
+</tr>
+<tr>
+<td>White</td>
+<td>Night panel</td>
+<td>16.7 to 1</td>
+<td>Headings on dark</td>
+</tr>
+<tr>
+<td>Night text</td>
+<td>Night panel</td>
+<td>11.9 to 1</td>
+<td>Sentences on dark</td>
+</tr>
+</tbody>
+</table></div>
+<p>Body text needs at least 4.5. Every pair above passes.</p><a class="next" href="#gradients">Next: Gradients</a></article><article id="gradients" hidden><header class="ph"><h1>Gradients</h1><p>Light moving through purple, with fine grain. This is the signature of the brand.</p></header>
+<p>The gradient is drawn by code, live, at the full resolution of the screen. Pictures are exports of the same code. Load <code>opalink-gradient.js</code> and place <code>&lt;canvas data-opalink="night"&gt;&lt;/canvas&gt;</code> in any box.</p><div class="grid two"><figure class="fig plate "><canvas data-opalink="rise" class="" aria-hidden="true"></canvas><figcaption><b>Rise.</b> Behind cards. The signature gradient.</figcaption></figure><figure class="fig plate dark"><canvas data-opalink="night" class="" aria-hidden="true"></canvas><figcaption><b>Night.</b> The dark ending, with the strip of light.</figcaption></figure><figure class="fig plate "><canvas data-opalink="air" class="" aria-hidden="true"></canvas><figcaption><b>Air.</b> The first screen. Mostly white.</figcaption></figure><figure class="fig plate dark"><canvas data-opalink="panel" class="" aria-hidden="true"></canvas><figcaption><b>Panel light.</b> Inside the dark panel.</figcaption></figure></div><figure class="fig plate"><p class="huge"><b class="glow">Private AI</b></p><figcaption><b>Bloom.</b> Words only.</figcaption></figure><h2>Rules</h2><ul class="rules"><li class="rule D" id="GRADIENTS-01"><span class="mark">Decided</span><div><p>Draw gradients with code, so they stay smooth and sharp at any size.</p></div><span class="code">GRADIENTS-01</span></li><li class="rule D" id="GRADIENTS-02"><span class="mark">Decided</span><div><p>The grain is small, slightly visible, and high definition.</p></div><span class="code">GRADIENTS-02</span></li><li class="rule D" id="GRADIENTS-03"><span class="mark">Decided</span><div><p>The grain moves gently, so the surface feels alive. The pattern itself stays the same.</p></div><span class="code">GRADIENTS-03</span></li><li class="rule D" id="GRADIENTS-04"><span class="mark">Decided</span><div><p>A thin strip of split light, the RGB line, runs through Night. Keep it to the right. Do not change it.</p></div><span class="code">GRADIENTS-04</span></li><li class="rule D" id="GRADIENTS-05"><span class="mark">Decided</span><div><p>Night falls from white through purple to near black, and most of it is dark.</p></div><span class="code">GRADIENTS-05</span></li><li class="rule D" id="GRADIENTS-06"><span class="mark">Decided</span><div><p>On the first screen, mostly white. The colour rises from the bottom edge and a little at the sides.</p></div><span class="code">GRADIENTS-06</span></li><li class="rule D" id="GRADIENTS-07"><span class="mark">Decided</span><div><p>The gradient behind the three cards is the signature one. Use it when one gradient has to stand for the brand.</p></div><span class="code">GRADIENTS-07</span></li><li class="rule D" id="GRADIENTS-08"><span class="mark">Decided</span><div><p>A little movement when still, a gentle bend while scrolling, then it settles. Never exaggerate.</p></div><span class="code">GRADIENTS-08</span></li><li class="rule D" id="GRADIENTS-09"><span class="mark">Decided</span><div><p>The gradient responds to the mouse.</p></div><span class="code">GRADIENTS-09</span></li></ul><h2>Bloom, for words only</h2><ul class="rules"><li class="rule D" id="GRADIENTS-10"><span class="mark">Decided</span><div><p>Bloom is the only gradient used inside text. It has no black side.</p></div><span class="code">GRADIENTS-10</span></li><li class="rule D" id="GRADIENTS-11"><span class="mark">Decided</span><div><p>It rolls slowly, like a wave.</p></div><span class="code">GRADIENTS-11</span></li><li class="rule D" id="GRADIENTS-12"><span class="mark">Decided</span><div><p>The strip of light never appears on words.</p></div><span class="code">GRADIENTS-12</span></li></ul><h2>Values</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Stop</th>
+<th>Colour</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1 Mist</td>
+<td><code>#E0DBE2</code></td>
+</tr>
+<tr>
+<td>2 Haze</td>
+<td><code>#A79BB0</code></td>
+</tr>
+<tr>
+<td>3 Violet</td>
+<td><code>#5B3F74</code></td>
+</tr>
+<tr>
+<td>4 Plum</td>
+<td><code>#2B1238</code></td>
+</tr>
+<tr>
+<td>5 Dusk</td>
+<td><code>#55405F</code></td>
+</tr>
+<tr>
+<td>6 Glow</td>
+<td><code>#CFC3D4</code></td>
+</tr>
+</tbody>
+</table></div>
+<p>Bloom runs from <code>#9C85D2</code> and <code>#8B71CC</code>, through a crest of <code>#B07AC8</code>, down to <code>#6A4DB5</code> and <code>#503091</code>.</p>
+<p>When a tool cannot run the code, use an exported picture. When it cannot use a picture either, use this flat version and add fine noise at about 6%.</p><figure class="term css"><figcaption>CSS</figcaption><button class="copy" type="button" aria-label="Copy CSS">Copy</button><pre tabindex="0"><code>background: linear-gradient(#fff, #e0dbe2 8%, #9484d0 17%, #241a2a 34%, #110817 60%, #0b050f);</code></pre></figure><a class="next" href="#type">Next: Typography</a></article><article id="type" hidden><header class="ph"><h1>Typography</h1><p>Inter, in two weights. A code font for code.</p></header><div class="spec"><div><p class="t-headline">Private AI for large organisations</p><small>Headline. 28/32 on desktop, 32/36 on phones, 600, -0.07em</small></div><div><p class="t-heading">What we build</p><small>Heading. 28/34 on desktop, 32/37 on phones, 600, -0.07em</small></div><div><p class="t-logo">Opalink</p><small>Logo. 18/20 on desktop, 18/22 on phones, 600, -0.07em</small></div><div><p class="t-label">Connected systems</p><small>Label. 14/20 on desktop, 15/22 on phones, 600, -0.035em</small></div><div><p class="t-sentence">Software that reads, checks and prepares work for your people to decide.</p><small>Sentence. 12/18 on desktop, 13/20 on phones, 400, 0</small></div></div><h2>Rules</h2><ul class="rules"><li class="rule D" id="TYPE-01"><span class="mark">Decided</span><div><p>Inter everywhere. One family across the website, the logo and everything after them.</p></div><span class="code">TYPE-01</span></li><li class="rule B" id="TYPE-02"><span class="mark">Built</span><div><p>Two weights: SemiBold 600 for the logo, headings, card titles and buttons. Regular 400 for sentences.</p></div><span class="code">TYPE-02</span></li><li class="rule D" id="TYPE-03"><span class="mark">Decided</span><div><p>Small text with clear contrast in weight.</p></div><span class="code">TYPE-03</span></li><li class="rule B" id="TYPE-04"><span class="mark">Built</span><div><p>Headings are set tight: letter spacing -0.07em, word spacing 0.05em. Labels are -0.035em. Sentences are 0.</p></div><span class="code">TYPE-04</span></li><li class="rule D" id="TYPE-05"><span class="mark">Decided</span><div><p>Keep the sizes consistent from top to bottom.</p></div><span class="code">TYPE-05</span></li><li class="rule D" id="TYPE-06"><span class="mark">Decided</span><div><p>On desktop, smaller than you first think.</p></div><span class="code">TYPE-06</span></li><li class="rule D" id="TYPE-07"><span class="mark">Decided</span><div><p>On phones, do not shrink it too far.</p></div><span class="code">TYPE-07</span></li><li class="rule B" id="TYPE-08"><span class="mark">Built</span><div><p>The largest text on the website is 28 px on desktop and 32 px on phones.</p></div><span class="code">TYPE-08</span></li><li class="rule P" id="TYPE-09"><span class="mark">Proposed</span><div><p>Break headlines by meaning, so no line ends on a single stray word.</p></div><span class="code">TYPE-09</span></li><li class="rule D" id="TYPE-10"><span class="mark">Decided</span><div><p>No tiny label above a heading.</p></div><span class="code">TYPE-10</span></li><li class="rule D" id="TYPE-11"><span class="mark">Decided</span><div><p>No lone line of small text floating between two sections.</p></div><span class="code">TYPE-11</span></li><li class="rule D" id="TYPE-12"><span class="mark">Decided</span><div><p>Code sits in a monospace font, inside a dark code block. It is never used for headings, labels or normal text.</p></div><span class="code">TYPE-12</span></li><li class="rule B" id="TYPE-13"><span class="mark">Built</span><div><p>The code font is Geist Mono, Regular 400, 12.5 px.</p></div><span class="code">TYPE-13</span></li></ul><h2>When Inter is not available</h2><ul class="rules"><li class="rule P" id="TYPE-14"><span class="mark">Proposed</span><div><p>In Google Docs, Slides and Canva, Inter is in the font list. In email, fall back to Arial. Do not swap in another display font.</p></div><span class="code">TYPE-14</span></li></ul><h2>Other uses of the scale</h2><ul class="rules"><li class="rule P" id="TYPE-15"><span class="mark">Proposed</span><div><p>For slides, posts and print, keep the ratio and scale all sizes together. On a 1080 px wide post the headline is 72 px, the sentence 30 px and the logo 40 px.</p></div><span class="code">TYPE-15</span></li></ul><a class="next" href="#layout">Next: Layout and spacing</a></article><article id="layout" hidden><header class="ph"><h1>Layout and spacing</h1><p>One centred grid. A lot of air. No lines.</p></header><div class="sp"><div><i style="width:8px"></i><span>8</span></div><div><i style="width:16px"></i><span>16</span></div><div><i style="width:20px"></i><span>20</span></div><div><i style="width:24px"></i><span>24</span></div><div><i style="width:32px"></i><span>32</span></div><div><i style="width:48px"></i><span>48</span></div><div><i style="width:80px"></i><span>80</span></div><div><i style="width:128px"></i><span>128</span></div><div><i style="width:136px"></i><span>136</span></div><div><i style="width:192px"></i><span>192</span></div></div><h2>White space</h2><ul class="rules"><li class="rule D" id="LAYOUT-01"><span class="mark">Decided</span><div><p>Leave more space than feels necessary, most of all on desktop.</p></div><span class="code">LAYOUT-01</span></li><li class="rule D" id="LAYOUT-02"><span class="mark">Decided</span><div><p>Space has to be balanced. A whole empty screen between two sections is a mistake.</p></div><span class="code">LAYOUT-02</span></li><li class="rule D" id="LAYOUT-03"><span class="mark">Decided</span><div><p>If a section needs more words, it needs fewer ideas.</p></div><span class="code">LAYOUT-03</span></li><li class="rule D" id="LAYOUT-04"><span class="mark">Decided</span><div><p>Prefer empty space to small extra details.</p></div><span class="code">LAYOUT-04</span></li></ul><h2>No lines</h2><ul class="rules"><li class="rule D" id="LAYOUT-05"><span class="mark">Decided</span><div><p>Never separate things with horizontal lines. Use position, space and size.</p></div><span class="code">LAYOUT-05</span></li><li class="rule P" id="LAYOUT-06"><span class="mark">Proposed</span><div><p>The same goes for borders around boxes, table rules, and lines between list items.</p></div><span class="code">LAYOUT-06</span></li></ul><h2>Grid</h2><ul class="rules"><li class="rule B" id="LAYOUT-07"><span class="mark">Built</span><div><p>One centred column, 960 px wide, split into three. The gap is 20 px on desktop and 16 px on phones.</p></div><span class="code">LAYOUT-07</span></li><li class="rule B" id="LAYOUT-08"><span class="mark">Built</span><div><p>Page margin is 40 px on desktop and 24 px on phones, and grows to clear the notch.</p></div><span class="code">LAYOUT-08</span></li><li class="rule B" id="LAYOUT-09"><span class="mark">Built</span><div><p>Space between sections is 192 px on desktop and 136 px on phones.</p></div><span class="code">LAYOUT-09</span></li><li class="rule B" id="LAYOUT-10"><span class="mark">Built</span><div><p>Space from a heading to its content is 48 px on desktop and 40 px on phones.</p></div><span class="code">LAYOUT-10</span></li><li class="rule B" id="LAYOUT-11"><span class="mark">Built</span><div><p>The layout changes at 768 px.</p></div><span class="code">LAYOUT-11</span></li><li class="rule B" id="LAYOUT-12"><span class="mark">Built</span><div><p>Text, headings and buttons are centred on the page. The logo is at the left edge and the social icons at the right.</p></div><span class="code">LAYOUT-12</span></li><li class="rule D" id="LAYOUT-13"><span class="mark">Decided</span><div><p>Follow best practice for margins everywhere, not only where it was pointed out.</p></div><span class="code">LAYOUT-13</span></li><li class="rule D" id="LAYOUT-14"><span class="mark">Decided</span><div><p>Balance by eye. A centred heading can sit slightly high if it feels better.</p></div><span class="code">LAYOUT-14</span></li></ul><h2>Spacing steps</h2>
+<p>Use only these steps: 8, 16, 20, 24, 32, 48, 80, 128, 136, 192. If a gap is not one of these, it needs a reason.</p><a class="next" href="#shape">Next: Shape and edges</a></article><article id="shape" hidden><header class="ph"><h1>Shape and edges</h1><p>Corners like an Apple device. Edges you feel more than see.</p></header><div class="grid two"><figure class="fig plate flush"><svg viewBox="0 0 390 240" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Continuous corner"><path transform="translate(150 60)" d="M0 300 L0.0 213.9 0.1 184.7 0.4 169.2 0.9 156.6 1.6 145.6 2.5 135.7 3.7 126.5 5.0 118.0 6.5 110.1 8.2 102.6 10.2 95.5 12.3 88.7 14.7 82.3 17.2 76.2 20.0 70.4 23.0 64.9 26.2 59.7 29.6 54.7 33.2 49.9 37.0 45.4 41.1 41.1 45.4 37.0 49.9 33.2 54.7 29.6 59.7 26.2 64.9 23.0 70.4 20.0 76.2 17.2 82.3 14.7 88.7 12.3 95.5 10.2 102.6 8.2 110.1 6.5 118.0 5.0 126.5 3.7 135.7 2.5 145.6 1.6 156.6 0.9 169.2 0.4 184.7 0.1 213.9 0.0 L300 0 L300 300Z" fill="#241A2A"/></svg><figcaption>Continuous. The bend eases in. Use this.</figcaption></figure><figure class="fig plate flush"><svg viewBox="0 0 390 240" preserveAspectRatio="xMaxYMax slice" role="img" aria-label="Plain round corner"><path transform="translate(150 60)" d="M0 300V140A140 140 0 0 1 140 0H300V300Z" fill="#A79BB0"/></svg><figcaption>Plain radius. The bend starts suddenly. Do not use.</figcaption></figure></div><h2>Corners</h2><ul class="rules"><li class="rule D" id="SHAPE-01"><span class="mark">Decided</span><div><p>Every rounded corner is a continuous curve. The bend eases in and out, with no point where the straight edge suddenly turns.</p></div><span class="code">SHAPE-01</span></li><li class="rule B" id="SHAPE-02"><span class="mark">Built</span><div><p>Cards: 20 px on desktop, 24 px on phones, drawn as a superellipse. In CSS that is <code>corner-shape: superellipse(1.7)</code> with the radius multiplied by 1.528.</p></div><span class="code">SHAPE-02</span></li><li class="rule B" id="SHAPE-03"><span class="mark">Built</span><div><p>Buttons: full pill, with the same eased curve at the ends.</p></div><span class="code">SHAPE-03</span></li><li class="rule D" id="SHAPE-04"><span class="mark">Decided</span><div><p>Icon backgrounds use the Apple app icon shape, never a circle. The icon sits exactly in the centre.</p></div><span class="code">SHAPE-04</span></li><li class="rule D" id="SHAPE-05"><span class="mark">Decided</span><div><p>Nested corners line up: outer radius equals inner radius plus padding.</p></div><span class="code">SHAPE-05</span></li><li class="rule D" id="SHAPE-06"><span class="mark">Decided</span><div><p>The same element has the same radius everywhere.</p></div><span class="code">SHAPE-06</span></li></ul><ul class="grid three"><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Private AI platforms</h3><p>AI models that run where your security team can control them.</p></div></li><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Connected systems</h3><p>Secure links to the finance, operations and customer systems you already use.</p></div></li><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>AI agents</h3><p>Software that reads, checks and prepares work for your people to decide.</p></div></li></ul><p class="note">Hover, tap or tab to a card to see the gradient rise.</p><h2>Card edges</h2><ul class="rules"><li class="rule D" id="SHAPE-07"><span class="mark">Decided</span><div><p>A thin highlight along the top and a thin soft shadow along the bottom.</p></div><span class="code">SHAPE-07</span></li><li class="rule D" id="SHAPE-08"><span class="mark">Decided</span><div><p>At rest, a card looks as if it has no outline.</p></div><span class="code">SHAPE-08</span></li><li class="rule D" id="SHAPE-09"><span class="mark">Decided</span><div><p>Under the mouse, a faint coloured light follows along the edge.</p></div><span class="code">SHAPE-09</span></li></ul><h2>Values</h2><figure class="term css"><figcaption>CSS</figcaption><button class="copy" type="button" aria-label="Copy CSS">Copy</button><pre tabindex="0"><code><i>/* light card */</i>
+box-shadow: 0 1px 1px rgba(40,12,60,.05), 0 2px 5px -1px rgba(40,12,60,.09),
+            inset 0 1px 0 rgba(255,255,255,.95), inset 0 -1px 0 rgba(40,12,60,.08);
+<i>/* night panel */</i>
+box-shadow: 0 1px 1px rgba(23,10,32,.16), 0 4px 8px -3px rgba(40,12,60,.22), 0 18px 30px -18px rgba(52,0,76,.5),
+            inset 0 1px 0 rgba(255,255,255,.26), inset 0 -1px 0 rgba(8,2,14,.4);</code></pre></figure><a class="next" href="#motion">Next: Motion and hover</a></article><article id="motion" hidden><header class="ph"><h1>Motion and hover</h1><p>Smooth, slow to stop, and never showing off.</p></header>
+<h2>Character</h2><ul class="rules"><li class="rule D" id="MOTION-01"><span class="mark">Decided</span><div><p>Scrolling is smooth.</p></div><span class="code">MOTION-01</span></li><li class="rule D" id="MOTION-02"><span class="mark">Decided</span><div><p>A button never throws the page to the bottom. The view fades out and in instead.</p></div><span class="code">MOTION-02</span></li><li class="rule B" id="MOTION-03"><span class="mark">Built</span><div><p>One easing curve for almost everything: <code>cubic-bezier(.22, 1, .36, 1)</code>. Quick start, long soft landing.</p></div><span class="code">MOTION-03</span></li><li class="rule B" id="MOTION-04"><span class="mark">Built</span><div><p>Short feedback takes 0.4 to 0.5 seconds. A card takes 0.8. The first screen comes into focus over 1.4.</p></div><span class="code">MOTION-04</span></li><li class="rule P" id="MOTION-05"><span class="mark">Proposed</span><div><p>One thing moves at a time. If two things move, one of them is probably not needed.</p></div><span class="code">MOTION-05</span></li></ul><h2>Cards</h2><ul class="rules"><li class="rule D" id="MOTION-06"><span class="mark">Decided</span><div><p>The gradient rises from the bottom of the card.</p></div><span class="code">MOTION-06</span></li><li class="rule D" id="MOTION-07"><span class="mark">Decided</span><div><p>The card tilts towards the mouse, enough to feel. The light on the edge follows.</p></div><span class="code">MOTION-07</span></li><li class="rule B" id="MOTION-08"><span class="mark">Built</span><div><p>Tilt is 6.5 degrees at most. The large dark panel tilts about 4 by 2.6 degrees.</p></div><span class="code">MOTION-08</span></li><li class="rule D" id="MOTION-09"><span class="mark">Decided</span><div><p>Large surfaces tilt less than small ones.</p></div><span class="code">MOTION-09</span></li></ul><h2>Buttons</h2><ul class="rules"><li class="rule D" id="MOTION-10"><span class="mark">Decided</span><div><p>The two main buttons keep their own looks and behave the same way.</p></div><span class="code">MOTION-10</span></li><li class="rule D" id="MOTION-11"><span class="mark">Decided</span><div><p>On click, light runs both ways around the inside edge until it meets.</p></div><span class="code">MOTION-11</span></li><li class="rule D" id="MOTION-12"><span class="mark">Decided</span><div><p>All of that light stays inside the button.</p></div><span class="code">MOTION-12</span></li><li class="rule D" id="MOTION-13"><span class="mark">Decided</span><div><p>On hover, the card colours travel along the outline with the mouse. The glass button never turns white.</p></div><span class="code">MOTION-13</span></li><li class="rule B" id="MOTION-14"><span class="mark">Built</span><div><p>Hover grows a button to 1.03. Pressing shrinks it to 0.96.</p></div><span class="code">MOTION-14</span></li></ul><h2>Key words on scroll</h2><ul class="rules"><li class="rule D" id="MOTION-15"><span class="mark">Decided</span><div><p>Bloom sweeps across the key words from left to right, one phrase at a time.</p></div><span class="code">MOTION-15</span></li><li class="rule D" id="MOTION-16"><span class="mark">Decided</span><div><p>Scrolling back up plays it from right to left.</p></div><span class="code">MOTION-16</span></li><li class="rule B" id="MOTION-17"><span class="mark">Built</span><div><p>One sweep takes 0.9 seconds.</p></div><span class="code">MOTION-17</span></li></ul><h2>Respect</h2><ul class="rules"><li class="rule B" id="MOTION-18"><span class="mark">Built</span><div><p>When someone asks their device for less motion, everything holds still and nothing is lost.</p></div><span class="code">MOTION-18</span></li><li class="rule B" id="MOTION-19"><span class="mark">Built</span><div><p>Movement stops when it is off screen, to save battery.</p></div><span class="code">MOTION-19</span></li></ul><a class="next" href="#web">Next: Website</a></article><article id="web" hidden><header class="ph"><h1>Website</h1><p>One page. Few words. A light first screen and a dark ending.</p></header><div class="grid two"><figure class="fig bare"><div class="mini"><canvas data-opalink="air" class="" aria-hidden="true"></canvas><img class="wm " src="logo/opalink-logo-ink.svg" alt="Opalink"><div class="mid"><p><b class="glow flat">Private AI</b> for large organisations, built where your data already lives</p><span>Talk to us</span></div></div><figcaption>First screen. Headline and one button.</figcaption></figure><figure class="fig bare"><div class="mini dark"><canvas data-opalink="night" class="" aria-hidden="true"></canvas><img class="wm " src="logo/opalink-logo-white.svg" alt="Opalink"><div class="mid"><p>Tell us what you are trying to solve</p><span class="gl">contact@opalink.ai</span></div></div><figcaption>Last screen. Night, and one way to reach us.</figcaption></figure></div><h2>Structure</h2><ul class="rules"><li class="rule D" id="WEB-01"><span class="mark">Decided</span><div><p>The company website is one page. Do not add pages, menus or forms.</p></div><span class="code">WEB-01</span></li><li class="rule D" id="WEB-02"><span class="mark">Decided</span><div><p>The first screen is a headline and one small button, centred. Nothing else.</p></div><span class="code">WEB-02</span></li><li class="rule D" id="WEB-03"><span class="mark">Decided</span><div><p>The logo is top left and the social icons are top right. Both stay in place while scrolling.</p></div><span class="code">WEB-03</span></li><li class="rule B" id="WEB-04"><span class="mark">Built</span><div><p>Order: first screen, what we build, how it works, you stay in control, contact.</p></div><span class="code">WEB-04</span></li><li class="rule D" id="WEB-05"><span class="mark">Decided</span><div><p>The dark panel holds its own heading, in white, inside the panel.</p></div><span class="code">WEB-05</span></li><li class="rule D" id="WEB-06"><span class="mark">Decided</span><div><p>The dark ending fills the last screen, with its words centred at the end of the scroll.</p></div><span class="code">WEB-06</span></li><li class="rule D" id="WEB-07"><span class="mark">Decided</span><div><p>No "back to top" link and no small text line at the bottom.</p></div><span class="code">WEB-07</span></li></ul><h2>Icons</h2><ul class="rules"><li class="rule D" id="WEB-08"><span class="mark">Decided</span><div><p>Icons are SVG and come from one set, so their weight matches.</p></div><span class="code">WEB-08</span></li><li class="rule B" id="WEB-09"><span class="mark">Built</span><div><p>The set is Remix Icon, 20 px, tinted with the text colour.</p></div><span class="code">WEB-09</span></li><li class="rule D" id="WEB-10"><span class="mark">Decided</span><div><p>They sit close together.</p></div><span class="code">WEB-10</span></li><li class="rule D" id="WEB-11"><span class="mark">Decided</span><div><p>Social links open in a new tab on computers, and in the app on phones.</p></div><span class="code">WEB-11</span></li></ul><h2>Quality</h2><ul class="rules"><li class="rule B" id="WEB-12"><span class="mark">Built</span><div><p>No trackers, no outside scripts, fonts served from our own domain.</p></div><span class="code">WEB-12</span></li><li class="rule P" id="WEB-13"><span class="mark">Proposed</span><div><p>The page reaches a usable first screen in under two seconds on a normal phone connection.</p></div><span class="code">WEB-13</span></li><li class="rule P" id="WEB-14"><span class="mark">Proposed</span><div><p>Any new page, such as a landing page for one client, uses the same five parts and the same order.</p></div><span class="code">WEB-14</span></li></ul><a class="next" href="#mobile">Next: Mobile</a></article><article id="mobile" hidden><header class="ph"><h1>Mobile</h1><p>Designed for the thumb, not shrunk from the desktop.</p></header><div class="phones"><figure class="fig bare"><div class="phone "><canvas data-opalink="air" class="" aria-hidden="true"></canvas><img class="wm " src="logo/opalink-logo-ink.svg" alt="Opalink"><div class="mid"><p><b class="glow flat">Private AI</b> for<br>large organisations,<br>built where your<br>data already lives</p><span>Talk to us</span></div></div></figure><figure class="fig bare"><div class="phone "><img class="wm " src="logo/opalink-logo-ink.svg" alt="Opalink"><div class="mid hi"><p>What we build</p></div><div class="pc"><canvas data-opalink="rise" class="" aria-hidden="true"></canvas><h3>Connected systems</h3></div></div></figure><figure class="fig bare"><div class="phone dark"><canvas data-opalink="night" class="" aria-hidden="true"></canvas><img class="wm " src="logo/opalink-logo-white.svg" alt="Opalink"><div class="mid"><p>Tell us what<br>you are trying<br>to solve</p><span class="gl">contact@opalink.ai</span></div></div></figure></div><h2>Rules</h2><ul class="rules"><li class="rule D" id="MOBILE-01"><span class="mark">Decided</span><div><p>Phones get the same quality of experience, with their own interactions.</p></div><span class="code">MOBILE-01</span></li><li class="rule D" id="MOBILE-02"><span class="mark">Decided</span><div><p>Every known best practice for mobile web applies, always.</p></div><span class="code">MOBILE-02</span></li><li class="rule D" id="MOBILE-03"><span class="mark">Decided</span><div><p>Colour runs edge to edge behind the status bar and the browser bars. Nothing is cut off.</p></div><span class="code">MOBILE-03</span></li><li class="rule D" id="MOBILE-04"><span class="mark">Decided</span><div><p>It should feel like a native app.</p></div><span class="code">MOBILE-04</span></li><li class="rule D" id="MOBILE-05"><span class="mark">Decided</span><div><p>Nothing shakes or lags while scrolling.</p></div><span class="code">MOBILE-05</span></li><li class="rule D" id="MOBILE-06"><span class="mark">Decided</span><div><p>No visible scroll bars.</p></div><span class="code">MOBILE-06</span></li><li class="rule D" id="MOBILE-07"><span class="mark">Decided</span><div><p>Dark text over purple fades in only after the purple has passed.</p></div><span class="code">MOBILE-07</span></li><li class="rule D" id="MOBILE-08"><span class="mark">Decided</span><div><p>The page holds still like an app: no pinch or double tap zoom, and no pull past the top or the end.</p></div><span class="code">MOBILE-08</span></li></ul><h2>Cards on phones</h2><ul class="rules"><li class="rule D" id="MOBILE-09"><span class="mark">Decided</span><div><p>There is no hover on a phone, so the card in the middle of the screen lights up by itself.</p></div><span class="code">MOBILE-09</span></li><li class="rule B" id="MOBILE-10"><span class="mark">Built</span><div><p>Cards stack. The next one slides over the last while the heading stays in view.</p></div><span class="code">MOBILE-10</span></li><li class="rule D" id="MOBILE-11"><span class="mark">Decided</span><div><p>Leave generous space around the heading so the stack does not feel crowded.</p></div><span class="code">MOBILE-11</span></li></ul><h2>Headline</h2><ul class="rules"><li class="rule B" id="MOBILE-12"><span class="mark">Built</span><div><p>Lines break by meaning: Private AI for / large organisations, / built where your / data already lives.</p></div><span class="code">MOBILE-12</span></li><li class="rule D" id="MOBILE-13"><span class="mark">Decided</span><div><p>Fix a bad break by moving the break, not by changing the size.</p></div><span class="code">MOBILE-13</span></li></ul><h2>Building notes</h2><ul class="rules"><li class="rule B" id="MOBILE-14"><span class="mark">Built</span><div><p>Never move anything by script to follow scrolling. Let the phone do it with sticky positioning.</p></div><span class="code">MOBILE-14</span></li><li class="rule B" id="MOBILE-15"><span class="mark">Built</span><div><p>Tap areas are at least 44 px high.</p></div><span class="code">MOBILE-15</span></li><li class="rule B" id="MOBILE-16"><span class="mark">Built</span><div><p>Use <code>svh</code> and <code>lvh</code> units, so nothing jumps when the browser bar hides.</p></div><span class="code">MOBILE-16</span></li><li class="rule B" id="MOBILE-17"><span class="mark">Built</span><div><p>Fixed items stay clear of the screen edges. Safari paints a plain strip behind any that touch them.</p></div><span class="code">MOBILE-17</span></li><li class="rule B" id="MOBILE-18"><span class="mark">Built</span><div><p>Gradients draw at about 30 frames a second on phones.</p></div><span class="code">MOBILE-18</span></li><li class="rule P" id="MOBILE-19"><span class="mark">Proposed</span><div><p>Use vibration only where the device allows it. iPhone browsers do not let websites vibrate. In an app, use a light tap for confirmation.</p></div><span class="code">MOBILE-19</span></li></ul><a class="next" href="#components">Next: Components</a></article><article id="components" hidden><header class="ph"><h1>Components</h1><p>The parts that already exist. Reuse them before drawing a new one.</p></header><div class="grid two"><figure class="fig plate"><button class="cta" type="button">Talk to us</button><figcaption>Dark button</figcaption></figure><figure class="fig plate dark"><canvas data-opalink="night" class="" aria-hidden="true"></canvas><button class="pill" type="button">contact@opalink.ai</button><figcaption>Glass button</figcaption></figure></div><ul class="grid three"><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Private AI platforms</h3><p>AI models that run where your security team can control them.</p></div></li><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>Connected systems</h3><p>Secure links to the finance, operations and customer systems you already use.</p></div></li><li><div class="card tallc" tabindex="0"><canvas data-opalink="rise" data-on=hover class="" aria-hidden="true"></canvas><h3>AI agents</h3><p>Software that reads, checks and prepares work for your people to decide.</p></div></li></ul><p class="note">Hover, tap or tab to a card to see the gradient rise.</p><div class="ask"><canvas data-opalink="panel" class="" aria-hidden="true"></canvas><h3>You stay in control</h3><ul><li><b>Your data</b><p>Stays in the environment you choose</p></li><li><b>Your access rules</b><p>Still apply to everything the AI can see</p></li><li><b>Your approvals</b><p>Needed where you say, and recorded</p></li></ul></div><p class="note">The Night panel.</p><h2>Which one to use</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Use it for</th>
+<th>Do not use it for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dark button</td>
+<td>The one main action on a light screen</td>
+<td>Two actions side by side</td>
+</tr>
+<tr>
+<td>Glass button</td>
+<td>The one main action on a dark gradient</td>
+<td>White backgrounds</td>
+</tr>
+<tr>
+<td>Card</td>
+<td>One idea: a title and one sentence</td>
+<td>Long text, lists, or a lone card</td>
+</tr>
+<tr>
+<td>Night panel</td>
+<td>The one serious point on a page</td>
+<td>More than once on a page</td>
+</tr>
+<tr>
+<td>Bloom word</td>
+<td>One key phrase in a headline</td>
+<td>Whole sentences or buttons</td>
+</tr>
+<tr>
+<td>Code block</td>
+<td>Commands, code and prompts to copy</td>
+<td>Quotes, headlines or decoration</td>
+</tr>
+<tr>
+<td>Icon link</td>
+<td>Social profiles in the top corner</td>
+<td>Decoration</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Rules</h2><ul class="rules"><li class="rule D" id="COMPONENTS-01"><span class="mark">Decided</span><div><p>Buttons are small.</p></div><span class="code">COMPONENTS-01</span></li><li class="rule B" id="COMPONENTS-02"><span class="mark">Built</span><div><p>One main button per screen.</p></div><span class="code">COMPONENTS-02</span></li><li class="rule B" id="COMPONENTS-03"><span class="mark">Built</span><div><p>Card titles are two to four words. The sentence is under 15 words.</p></div><span class="code">COMPONENTS-03</span></li><li class="rule P" id="COMPONENTS-04"><span class="mark">Proposed</span><div><p>A new component starts from these surfaces: white, Panel, Night, or Glass. No fifth surface.</p></div><span class="code">COMPONENTS-04</span></li><li class="rule P" id="COMPONENTS-05"><span class="mark">Proposed</span><div><p>Every new component gets a picture, a use and a limit in this table before it is used twice.</p></div><span class="code">COMPONENTS-05</span></li></ul><h2>Still to design</h2><ul class="rules"><li class="rule O" id="COMPONENTS-06"><span class="mark">Open</span><div><p>Form fields, menus, tables, dialogs and notifications. Proposals for these are in <a href="#app">App design</a>.</p></div><span class="code">COMPONENTS-06</span></li></ul><a class="next" href="#app">Next: App design</a></article><article id="app" hidden><header class="ph"><h1>App design</h1><p>A starting point for the dashboard and any product screen. This section is a draft.</p></header><figure class="fig bare"><div class="appx"><nav><img class="wm " src="logo/opalink-logo-ink.svg" alt="Opalink"><b>Today</b><span>Agents</span><span>Approvals</span><span>Sources</span></nav><div><div class="num"><canvas data-opalink="panel" class="" aria-hidden="true"></canvas><strong>4</strong><p>pieces of work need your people today</p></div><ul><li><b>Supplier statement check</b><span style="color:#8A5A12">Waiting</span></li><li><b>Monthly report draft</b><span style="color:#2F7A5B">Approved</span></li><li><b>Contract summary</b><span style="color:#5B3F74">Working</span></li><li><b>Payment file</b><span style="color:#A3324A">Stopped</span></li></ul></div></div><figcaption>A sketch of the dashboard with example content, to show the rules in use. Proposed.</figcaption></figure><h2>Carried over from the brand</h2><ul class="rules"><li class="rule P" id="APP-01"><span class="mark">Proposed</span><div><p>White page, Ink text, Inter in two weights, continuous corners, no lines.</p></div><span class="code">APP-01</span></li><li class="rule P" id="APP-02"><span class="mark">Proposed</span><div><p>Gradient appears once per screen at most: behind the most important number or on an empty state. Never behind a table.</p></div><span class="code">APP-02</span></li><li class="rule P" id="APP-03"><span class="mark">Proposed</span><div><p>Bloom marks one thing only: what the AI has just produced or changed.</p></div><span class="code">APP-03</span></li></ul><h2>Structure</h2><ul class="rules"><li class="rule P" id="APP-04"><span class="mark">Proposed</span><div><p>Left side: a slim navigation on white with the wordmark on top. Middle: the work. Right: details, only when asked for.</p></div><span class="code">APP-04</span></li><li class="rule P" id="APP-05"><span class="mark">Proposed</span><div><p>Phone: a bottom bar with up to four places. Details open as a sheet from the bottom.</p></div><span class="code">APP-05</span></li><li class="rule P" id="APP-06"><span class="mark">Proposed</span><div><p>Content grid of 12 columns, 20 px gaps, 24 px card padding, the same spacing steps as the website.</p></div><span class="code">APP-06</span></li></ul><h2>Density</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Level</th>
+<th>Row height</th>
+<th>Text</th>
+<th>Use for</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Comfortable</td>
+<td>48 px</td>
+<td>14 px</td>
+<td>Default</td>
+</tr>
+<tr>
+<td>Compact</td>
+<td>36 px</td>
+<td>13 px</td>
+<td>Long tables on desktop</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is proposed.</p>
+<h2>Status colours</h2><ul class="rules"><li class="rule P" id="APP-07"><span class="mark">Proposed</span><div><p>Approved <code>#2F7A5B</code>, Waiting <code>#8A5A12</code>, Stopped <code>#A3324A</code>, Working <code>#5B3F74</code>. Always with a word, never colour alone.</p></div><span class="code">APP-07</span></li></ul><h2>Behaviour</h2><ul class="rules"><li class="rule P" id="APP-08"><span class="mark">Proposed</span><div><p>Every AI action shows what it read, what it suggests, and who approves it. This follows the website's promise that approvals stay with the client.</p></div><span class="code">APP-08</span></li><li class="rule P" id="APP-09"><span class="mark">Proposed</span><div><p>Approve and reject are never the same colour or next to each other without space.</p></div><span class="code">APP-09</span></li><li class="rule P" id="APP-10"><span class="mark">Proposed</span><div><p>Loading shows the shape of the content with a slow Panel shimmer, not a spinner.</p></div><span class="code">APP-10</span></li><li class="rule P" id="APP-11"><span class="mark">Proposed</span><div><p>Empty screens say what will appear and give one button.</p></div><span class="code">APP-11</span></li></ul><h2>Still open</h2><ul class="rules"><li class="rule O" id="APP-12"><span class="mark">Open</span><div><p>Whether the app is light only, or also has a dark version.</p></div><span class="code">APP-12</span></li><li class="rule O" id="APP-13"><span class="mark">Open</span><div><p>What the first screen of the dashboard has to answer.</p></div><span class="code">APP-13</span></li><li class="rule O" id="APP-14"><span class="mark">Open</span><div><p>The final app icon.</p></div><span class="code">APP-14</span></li></ul><a class="next" href="#social">Next: Social</a></article><article id="social" hidden><header class="ph"><h1>Social</h1><p>Every post is one thought in a quiet frame.</p></header>
+<h2>Templates</h2>
+<p>The four looks below are proposed. They use live website wording. Make your own in the <a href="#maker">post maker</a>.</p><div class="posts"><figure><img src="social/white.jpg" alt="White post with a highlighted headline" loading="lazy"><figcaption><b>White.</b> For a claim or an idea.</figcaption></figure><figure><img src="social/night.jpg" alt="Dark gradient post" loading="lazy"><figcaption><b>Night.</b> For the serious point.</figcaption></figure><figure><img src="social/rise.jpg" alt="Purple rising gradient post" loading="lazy"><figcaption><b>Rise.</b> For news.</figcaption></figure><figure><img src="social/panel.jpg" alt="Dark panel post" loading="lazy"><figcaption><b>Panel.</b> For steps in a carousel.</figcaption></figure></div><figure class="fig bare"><img src="social/linkedin-personal.jpg" alt="Personal LinkedIn banner with the wordmark in the top right corner" loading="lazy"><figcaption>LinkedIn personal banner, 1584 x 396.</figcaption></figure><h2>Rules</h2><ul class="rules"><li class="rule D" id="SOCIAL-01"><span class="mark">Decided</span><div><p>Banners are extremely minimal: the gradient, and at most the logo.</p></div><span class="code">SOCIAL-01</span></li><li class="rule D" id="SOCIAL-02"><span class="mark">Decided</span><div><p>Use the same gradient code as the website, strip of light included.</p></div><span class="code">SOCIAL-02</span></li><li class="rule D" id="SOCIAL-03"><span class="mark">Decided</span><div><p>Check the exact size for each profile. Personal and company pages differ.</p></div><span class="code">SOCIAL-03</span></li><li class="rule D" id="SOCIAL-04"><span class="mark">Decided</span><div><p>Each channel says it differently.</p></div><span class="code">SOCIAL-04</span></li><li class="rule P" id="SOCIAL-05"><span class="mark">Proposed</span><div><p>One headline of up to 12 words per picture. No second paragraph. The caption carries the detail.</p></div><span class="code">SOCIAL-05</span></li><li class="rule P" id="SOCIAL-06"><span class="mark">Proposed</span><div><p>One Bloom highlight per picture, on one to three words, and only on the pale looks. On dark, the headline stays white.</p></div><span class="code">SOCIAL-06</span></li><li class="rule P" id="SOCIAL-07"><span class="mark">Proposed</span><div><p>Logo top left, once. No web address, icons, arrows, "swipe" labels or borders.</p></div><span class="code">SOCIAL-07</span></li><li class="rule P" id="SOCIAL-08"><span class="mark">Proposed</span><div><p>Carousels: one idea per slide, up to six slides. The first slide is the claim and the last is the logo.</p></div><span class="code">SOCIAL-08</span></li><li class="rule P" id="SOCIAL-09"><span class="mark">Proposed</span><div><p>Alternate White and Night so the profile grid stays balanced. Rise appears about once in six posts.</p></div><span class="code">SOCIAL-09</span></li></ul><h2>Sizes</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Place</th>
+<th>Pixels</th>
+<th>Keep clear</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Instagram post</td>
+<td>1080 x 1440</td>
+<td>The grid shows the same 3:4 shape</td>
+</tr>
+<tr>
+<td>Instagram story</td>
+<td>1080 x 1920</td>
+<td>310 px top and bottom</td>
+</tr>
+<tr>
+<td>Reel or short cover</td>
+<td>1080 x 1920</td>
+<td>480 px top and bottom</td>
+</tr>
+<tr>
+<td>LinkedIn post, tall</td>
+<td>1080 x 1350</td>
+<td></td>
+</tr>
+<tr>
+<td>LinkedIn or link preview, wide</td>
+<td>1200 x 627</td>
+<td></td>
+</tr>
+<tr>
+<td>LinkedIn personal banner</td>
+<td>1584 x 396</td>
+<td>Lower left, behind the photo</td>
+</tr>
+<tr>
+<td>LinkedIn company banner</td>
+<td>1128 x 191</td>
+<td>Lower left, behind the logo</td>
+</tr>
+<tr>
+<td>X post, wide</td>
+<td>1600 x 900</td>
+<td></td>
+</tr>
+<tr>
+<td>X header</td>
+<td>1500 x 500</td>
+<td>Lower left, behind the photo</td>
+</tr>
+</tbody>
+</table></div>
+<p>Checked in December 2026 against <a href="https://buffer.com/resources/social-media-image-sizes/">Buffer's size guide</a>, except the wide LinkedIn size, which is the common link preview shape. Platforms change these, so check before a large batch.</p>
+<h2>Captions</h2><ul class="rules"><li class="rule P" id="SOCIAL-10"><span class="mark">Proposed</span><div><p>First line says the point in under 12 words. Then two to four short sentences. End with one plain invitation.</p></div><span class="code">SOCIAL-10</span></li><li class="rule P" id="SOCIAL-11"><span class="mark">Proposed</span><div><p>No hashtags in the text, at most three at the end. No emoji.</p></div><span class="code">SOCIAL-11</span></li></ul><figure class="term text"><figcaption>Template</figcaption><button class="copy" type="button" aria-label="Copy Template">Copy</button><pre tabindex="0"><code><b>[The point, in one sentence.]</b>
+
+<b>[What usually happens inside a large company, as an observation.]</b>
+<b>[What we do about it, in plain words.]</b>
+
+<b>[One invitation, or nothing.]</b></code></pre></figure><h2>What we post</h2><ul class="rules"><li class="rule O" id="SOCIAL-12"><span class="mark">Open</span><div><p>The regular themes. Suggested: how private AI works, one problem and how to measure it, a small build shown on screen, and control and approvals.</p></div><span class="code">SOCIAL-12</span></li><li class="rule O" id="SOCIAL-13"><span class="mark">Open</span><div><p>How often, and which channel comes first.</p></div><span class="code">SOCIAL-13</span></li></ul><a class="next" href="#photo">Next: Photography</a></article><article id="photo" hidden><header class="ph"><h1>Photography</h1><p>A draft direction. The final style is still open.</p></header>
+<h2>Proposed direction</h2>
+<p>The website uses no photos, and that is a strength. When a photo is needed, it should feel like a still from a quiet film.</p><ul class="rules"><li class="rule P" id="PHOTO-01"><span class="mark">Proposed</span><div><p>Subject: real work in real large places. Control rooms, corridors at night, hands on paper, a person deciding. One person or none.</p></div><span class="code">PHOTO-01</span></li><li class="rule P" id="PHOTO-02"><span class="mark">Proposed</span><div><p>Light: one soft source, deep shadow, natural haze. Late or early in the day.</p></div><span class="code">PHOTO-02</span></li><li class="rule P" id="PHOTO-03"><span class="mark">Proposed</span><div><p>Colour: neutral, with shadows leaning to the brand purple. No strong second colour.</p></div><span class="code">PHOTO-03</span></li><li class="rule P" id="PHOTO-04"><span class="mark">Proposed</span><div><p>Frame: wide and still, subject small, at least half the frame empty.</p></div><span class="code">PHOTO-04</span></li><li class="rule P" id="PHOTO-05"><span class="mark">Proposed</span><div><p>Grain: fine, matching the gradients.</p></div><span class="code">PHOTO-05</span></li><li class="rule P" id="PHOTO-06"><span class="mark">Proposed</span><div><p>Never: robots, glowing brains, blue code, handshakes, headsets, pointing at screens, stock smiles.</p></div><span class="code">PHOTO-06</span></li></ul><h2>Using photos</h2><ul class="rules"><li class="rule P" id="PHOTO-07"><span class="mark">Proposed</span><div><p>Text never sits on a busy part. If there is no quiet area, put the words beside the photo.</p></div><span class="code">PHOTO-07</span></li><li class="rule P" id="PHOTO-08"><span class="mark">Proposed</span><div><p>Corners are continuous when the photo sits on a page. No corner when it fills the frame.</p></div><span class="code">PHOTO-08</span></li><li class="rule P" id="PHOTO-09"><span class="mark">Proposed</span><div><p>Never use a client's site, people or screens without written permission.</p></div><span class="code">PHOTO-09</span></li></ul><h2>Shot list</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Shot</th>
+<th>Use</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A large building at first light, no signs</td>
+<td>Header for articles</td>
+</tr>
+<tr>
+<td>Hands reviewing a printed report</td>
+<td>Approval stories</td>
+</tr>
+<tr>
+<td>Server room or plant room, still and wide</td>
+<td>Private AI stories</td>
+</tr>
+<tr>
+<td>Portrait, natural light</td>
+<td>Personal profiles</td>
+</tr>
+</tbody>
+</table></div>
+<h2>Prompt for generated images</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Cinematic still, 35 mm, <b>[subject]</b> in <b>[real place of work]</b>, one soft light source,
+deep shadows with a faint purple cast, natural haze, fine film grain,
+wide static frame, subject small, large empty area on the <b>[left/right]</b>,
+neutral colour. No text, no logos, no screens with readable content.</code></pre></figure><ul class="rules"><li class="rule P" id="PHOTO-10"><span class="mark">Proposed</span><div><p>Label generated images as generated wherever a person could mistake them for a real client or place.</p></div><span class="code">PHOTO-10</span></li></ul><h2>Still open</h2><ul class="rules"><li class="rule O" id="PHOTO-11"><span class="mark">Open</span><div><p>Photos at all, or gradient only.</p></div><span class="code">PHOTO-11</span></li><li class="rule O" id="PHOTO-12"><span class="mark">Open</span><div><p>Colour, or black and white. Both suit the brand.</p></div><span class="code">PHOTO-12</span></li><li class="rule O" id="PHOTO-13"><span class="mark">Open</span><div><p>Five reference photos to set the direction.</p></div><span class="code">PHOTO-13</span></li></ul><a class="next" href="#video">Next: Video</a></article><article id="video" hidden><header class="ph"><h1>Video</h1><p>A draft direction. The final style is still open.</p></header>
+<h2>Proposed direction</h2><ul class="rules"><li class="rule P" id="VIDEO-01"><span class="mark">Proposed</span><div><p>Quiet, human and slightly dry. A real situation, then one plain line.</p></div><span class="code">VIDEO-01</span></li><li class="rule P" id="VIDEO-02"><span class="mark">Proposed</span><div><p>Cuts are slow. Camera is still, or moves once.</p></div><span class="code">VIDEO-02</span></li><li class="rule P" id="VIDEO-03"><span class="mark">Proposed</span><div><p>Open on the picture, not on the logo. The first two seconds have to work without sound.</p></div><span class="code">VIDEO-03</span></li><li class="rule P" id="VIDEO-04"><span class="mark">Proposed</span><div><p>End on two seconds of Night with the white wordmark. No other animation of the logo.</p></div><span class="code">VIDEO-04</span></li></ul><h2>Formats</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Format</th>
+<th>Shape</th>
+<th>Length</th>
+<th>Shape of the story</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Observation</td>
+<td>9:16</td>
+<td>10 to 20 s</td>
+<td>One scene, one line, wordmark</td>
+</tr>
+<tr>
+<td>Explainer</td>
+<td>9:16 or 4:5</td>
+<td>30 to 45 s</td>
+<td>Problem, what we built, what changed</td>
+</tr>
+<tr>
+<td>Screen demo</td>
+<td>16:9 or 4:5</td>
+<td>20 to 40 s</td>
+<td>One task from start to finish, real speed</td>
+</tr>
+<tr>
+<td>Launch film</td>
+<td>16:9</td>
+<td>45 to 75 s</td>
+<td>Three scenes, one idea</td>
+</tr>
+</tbody>
+</table></div>
+<p>All four formats are proposed.</p>
+<h2>On screen text</h2><ul class="rules"><li class="rule P" id="VIDEO-05"><span class="mark">Proposed</span><div><p>Inter SemiBold, white, -0.07em, centred, two lines at most. Fades in over 0.4 seconds, no bounce, no typing effect.</p></div><span class="code">VIDEO-05</span></li><li class="rule P" id="VIDEO-06"><span class="mark">Proposed</span><div><p>Captions are always on: Inter Regular, white, on a soft dark fade and not in a box.</p></div><span class="code">VIDEO-06</span></li><li class="rule P" id="VIDEO-07"><span class="mark">Proposed</span><div><p>Keep text out of the top and bottom 480 px on a 1080 x 1920 video.</p></div><span class="code">VIDEO-07</span></li></ul><h2>Sound</h2><ul class="rules"><li class="rule P" id="VIDEO-08"><span class="mark">Proposed</span><div><p>Room sound first. Music is low, slow and without a drop.</p></div><span class="code">VIDEO-08</span></li><li class="rule O" id="VIDEO-09"><span class="mark">Open</span><div><p>Whether there is a voice, and whose.</p></div><span class="code">VIDEO-09</span></li></ul><h2>Script template</h2><figure class="term text"><figcaption>Template</figcaption><button class="copy" type="button" aria-label="Copy Template">Copy</button><pre tabindex="0"><code>Format:
+The one thought:
+Scene (place, person, what happens):
+Line on screen:
+Last line:
+Sound:
+What we must not show:</code></pre></figure><h2>Motion backgrounds</h2><ul class="rules"><li class="rule P" id="VIDEO-10"><span class="mark">Proposed</span><div><p>Use the live gradient at normal speed for 6 to 10 seconds and loop it with a slow crossfade. Never speed it up.</p></div><span class="code">VIDEO-10</span></li></ul><h2>Still open</h2><ul class="rules"><li class="rule O" id="VIDEO-11"><span class="mark">Open</span><div><p>Who appears on camera.</p></div><span class="code">VIDEO-11</span></li><li class="rule O" id="VIDEO-12"><span class="mark">Open</span><div><p>Three reference videos.</p></div><span class="code">VIDEO-12</span></li><li class="rule O" id="VIDEO-13"><span class="mark">Open</span><div><p>The first format to make.</p></div><span class="code">VIDEO-13</span></li></ul><a class="next" href="#documents">Next: Documents and decks</a></article><article id="documents" hidden><header class="ph"><h1>Documents and decks</h1><p>Proposals, slides, one page summaries and email.</p></header>
+<h2>Rules</h2><ul class="rules"><li class="rule D" id="DOCUMENTS-01"><span class="mark">Decided</span><div><p>No fluff, and no slide that exists to fill a count.</p></div><span class="code">DOCUMENTS-01</span></li><li class="rule D" id="DOCUMENTS-02"><span class="mark">Decided</span><div><p>No small label or accent text above titles.</p></div><span class="code">DOCUMENTS-02</span></li><li class="rule D" id="DOCUMENTS-03"><span class="mark">Decided</span><div><p>Same system as the website: grids, Swiss layout, small text, white space.</p></div><span class="code">DOCUMENTS-03</span></li><li class="rule P" id="DOCUMENTS-04"><span class="mark">Proposed</span><div><p>White slides, with one Night slide to open and one to close.</p></div><span class="code">DOCUMENTS-04</span></li><li class="rule P" id="DOCUMENTS-05"><span class="mark">Proposed</span><div><p>One idea per slide. A title of up to 10 words, then one picture, one table or up to three short points.</p></div><span class="code">DOCUMENTS-05</span></li><li class="rule P" id="DOCUMENTS-06"><span class="mark">Proposed</span><div><p>Workflows run left to right, boxes line up, and text starts on the same edge.</p></div><span class="code">DOCUMENTS-06</span></li><li class="rule P" id="DOCUMENTS-07"><span class="mark">Proposed</span><div><p>No footers. A page number only when people will refer to it.</p></div><span class="code">DOCUMENTS-07</span></li><li class="rule B" id="DOCUMENTS-08"><span class="mark">Built</span><div><p>Type is Inter.</p></div><span class="code">DOCUMENTS-08</span></li></ul><h2>Slide sizes at 1920 x 1080</h2>
+<div class="tw"><table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Margin</td>
+<td>120 px</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>64 px SemiBold, -0.07em</td>
+</tr>
+<tr>
+<td>Sentence</td>
+<td>28 px Regular</td>
+</tr>
+<tr>
+<td>Smallest text</td>
+<td>20 px</td>
+</tr>
+<tr>
+<td>Gap between columns</td>
+<td>40 px</td>
+</tr>
+</tbody>
+</table></div>
+<p>This table is proposed.</p>
+<h2>Proposal outline</h2>
+<ol>
+<li>The problem, in the client's own terms</li>
+<li>What it costs today, with the source of every number</li>
+<li>What we will build, as one picture</li>
+<li>What stays under their control</li>
+<li>Steps, and what we need from them</li>
+<li>Price and terms</li>
+</ol>
+<h2>Email signature</h2><figure class="term text"><figcaption>Template</figcaption><button class="copy" type="button" aria-label="Copy Template">Copy</button><pre tabindex="0"><code><b>[Name]</b>
+<b>[Role]</b>, Opalink
+www.opalink.ai</code></pre></figure><ul class="rules"><li class="rule P" id="DOCUMENTS-09"><span class="mark">Proposed</span><div><p>Plain text, no logo picture, no social icons, no quote.</p></div><span class="code">DOCUMENTS-09</span></li></ul><h2>Still open</h2><ul class="rules"><li class="rule O" id="DOCUMENTS-10"><span class="mark">Open</span><div><p>Whether to turn this into a Canva or PowerPoint template next.</p></div><span class="code">DOCUMENTS-10</span></li></ul><a class="next" href="#access">Next: Accessibility</a></article><article id="access" hidden><header class="ph"><h1>Accessibility</h1><p>Calm design is only good if everyone can use it.</p></header><ul class="rules"><li class="rule P" id="ACCESS-01"><span class="mark">Proposed</span><div><p>Text contrast is at least 4.5 to 1, or 3 to 1 for text of 24 px and up. Measure it on the brightest part of a gradient.</p></div><span class="code">ACCESS-01</span></li><li class="rule B" id="ACCESS-02"><span class="mark">Built</span><div><p>Everything works with a keyboard, with a clear 2 px Violet outline on the selected item. On dark it is white.</p></div><span class="code">ACCESS-02</span></li><li class="rule B" id="ACCESS-03"><span class="mark">Built</span><div><p>Reduced motion is respected everywhere.</p></div><span class="code">ACCESS-03</span></li><li class="rule B" id="ACCESS-04"><span class="mark">Built</span><div><p>Tap areas are at least 44 px high.</p></div><span class="code">ACCESS-04</span></li><li class="rule P" id="ACCESS-05"><span class="mark">Proposed</span><div><p>Colour is never the only signal.</p></div><span class="code">ACCESS-05</span></li><li class="rule P" id="ACCESS-06"><span class="mark">Proposed</span><div><p>Every picture that carries meaning has a written description. Decorative gradients are hidden from screen readers.</p></div><span class="code">ACCESS-06</span></li><li class="rule P" id="ACCESS-07"><span class="mark">Proposed</span><div><p>Videos have captions and make sense without sound.</p></div><span class="code">ACCESS-07</span></li><li class="rule P" id="ACCESS-08"><span class="mark">Proposed</span><div><p>Small text stays at 12 px or larger on desktop and 13 px on phones.</p></div><span class="code">ACCESS-08</span></li><li class="rule P" id="ACCESS-09"><span class="mark">Proposed</span><div><p>Headlines are real text on web pages, never pictures of text.</p></div><span class="code">ACCESS-09</span></li></ul><a class="next" href="#never">Next: Never do this</a></article><article id="never" hidden><header class="ph"><h1>Never do this</h1><p>These do not belong in the brand. Give this list to any AI along with the brief.</p></header><ul class="rules"><li class="rule X" id="NEVER-01"><span class="mark">Never</span><div><p>Horizontal lines and dividers.</p></div><span class="code">NEVER-01</span></li><li class="rule X" id="NEVER-02"><span class="mark">Never</span><div><p>Underlines on hover.</p></div><span class="code">NEVER-02</span></li><li class="rule X" id="NEVER-03"><span class="mark">Never</span><div><p>ASCII, grid and square textures.</p></div><span class="code">NEVER-03</span></li><li class="rule X" id="NEVER-04"><span class="mark">Never</span><div><p>Pixelated, blocky or speckled gradients.</p></div><span class="code">NEVER-04</span></li><li class="rule X" id="NEVER-05"><span class="mark">Never</span><div><p>A strip of coloured light across words.</p></div><span class="code">NEVER-05</span></li><li class="rule X" id="NEVER-06"><span class="mark">Never</span><div><p>Black sides on highlighted words.</p></div><span class="code">NEVER-06</span></li><li class="rule X" id="NEVER-07"><span class="mark">Never</span><div><p>Large areas of flat mid purple.</p></div><span class="code">NEVER-07</span></li><li class="rule X" id="NEVER-08"><span class="mark">Never</span><div><p>Circles behind icons on hover.</p></div><span class="code">NEVER-08</span></li><li class="rule X" id="NEVER-09"><span class="mark">Never</span><div><p>Light spilling outside a button.</p></div><span class="code">NEVER-09</span></li><li class="rule X" id="NEVER-10"><span class="mark">Never</span><div><p>A glass button that turns white on hover.</p></div><span class="code">NEVER-10</span></li><li class="rule X" id="NEVER-11"><span class="mark">Never</span><div><p>Fast automatic scrolling.</p></div><span class="code">NEVER-11</span></li><li class="rule X" id="NEVER-12"><span class="mark">Never</span><div><p>Whole screens of empty white.</p></div><span class="code">NEVER-12</span></li><li class="rule X" id="NEVER-13"><span class="mark">Never</span><div><p>Tiny labels above headings.</p></div><span class="code">NEVER-13</span></li><li class="rule X" id="NEVER-14"><span class="mark">Never</span><div><p>One lone line of small text between sections.</p></div><span class="code">NEVER-14</span></li><li class="rule X" id="NEVER-15"><span class="mark">Never</span><div><p>Extra pages, menus and forms on the company website.</p></div><span class="code">NEVER-15</span></li><li class="rule X" id="NEVER-16"><span class="mark">Never</span><div><p>Logos floating away from their corner.</p></div><span class="code">NEVER-16</span></li><li class="rule X" id="NEVER-17"><span class="mark">Never</span><div><p>Demos and toys with no purpose.</p></div><span class="code">NEVER-17</span></li><li class="rule X" id="NEVER-18"><span class="mark">Never</span><div><p>Em dashes.</p></div><span class="code">NEVER-18</span></li><li class="rule X" id="NEVER-19"><span class="mark">Never</span><div><p>Shaking backgrounds and bars that cut the colour off on phones.</p></div><span class="code">NEVER-19</span></li></ul><a class="next" href="#prompts">Next: Prompts</a></article><article id="prompts" hidden><header class="ph"><h1>Prompts</h1><p>Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.</p></header>
+<h2>Social post</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. Rules marked Decided and Built are fixed.
+Make one <b>[Instagram post, 1080 x 1440]</b>. Look: <b>[White / Night / Panel / Rise]</b>.
+The one thought: <b>[thought]</b>.
+Write three headline options of up to 12 words and say which words get the Bloom highlight.
+Then write the caption in the format on the Social page.
+Use no facts, numbers or client names that I have not given you.</code></pre></figure><h2>Carousel</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. Plan a carousel of up to six slides about <b>[topic]</b>.
+One idea per slide. Give me each slide's headline and its look.
+Slide one is the claim. The last slide is only the wordmark on Night.</code></pre></figure><h2>Web page</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. Use https://docs.opalink.ai/tokens.css and https://docs.opalink.ai/opalink-gradient.js.
+Build a page for <b>[purpose]</b>. Use one centred 960 px column, the spacing steps, and Inter in two weights.
+Draw gradients with that code. No lines, no labels above headings, no extra sections.
+Design the phone version separately, using the Mobile page. Then run the review prompt on your own work.</code></pre></figure><h2>App screen</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. The App section is a proposal, so point out where you rely on it.
+Design <b>[screen]</b> for <b>[person]</b> who needs to decide <b>[decision]</b>.
+Show the state with data, the empty state and the loading state.</code></pre></figure><h2>Deck or proposal</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. Write <b>[a proposal / a deck]</b> for <b>[audience]</b> about <b>[topic]</b>.
+Use the outline on the Documents page. One idea per slide. Give the source for every number.
+Where a fact is missing, write <b>[needed: what]</b> and do not fill it in.</code></pre></figure><h2>Logo use or a new icon</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. Place https://docs.opalink.ai/logo/opalink-logo-ink.svg (or opalink-logo-white.svg) on <b>[surface]</b>. Do not redraw it.
+For an icon: one symbol, no text, a bar of light, the fine grainy gradient, and the Apple icon shape.</code></pre></figure><h2>Photo or video brief</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and follow it. The Photography and Video sections are proposals.
+Write <b>[three photo ideas / one 20 second script]</b> for <b>[thought]</b>, using the template on that page.</code></pre></figure><h2>Review</h2><figure class="term text"><figcaption>Prompt</figcaption><button class="copy" type="button" aria-label="Copy Prompt">Copy</button><pre tabindex="0"><code>Read https://docs.opalink.ai/opalink-brand.txt and check this work against it.
+List every break of a Decided or Built rule, with its rule code and the fix.
+Then check every item on the Never do this page.
+Then name one thing to remove. Do not suggest anything to add.</code></pre></figure><a class="next" href="#maker">Next: Post maker</a></article><article id="maker" hidden><header class="ph"><h1>Post maker</h1><p>Type a headline, pick a look, save the picture.</p></header><form id="maker-form" class="maker"><div class="fields"><label class="f">Headline<textarea name="text" rows="3" maxlength="140">Private AI for large organisations</textarea></label><label class="f">Words to highlight<input name="mark" value="Private AI" maxlength="40"></label><fieldset><legend>Look</legend><div class="opts"><label><input type="radio" name="look" value="white" checked><span>White</span></label><label><input type="radio" name="look" value="night"><span>Night</span></label><label><input type="radio" name="look" value="rise"><span>Rise</span></label><label><input type="radio" name="look" value="panel"><span>Panel</span></label></div></fieldset><fieldset><legend>Size</legend><div class="opts"><label><input type="radio" name="size" value="1080x1440" checked><span>Instagram post</span></label><label><input type="radio" name="size" value="1080x1920"><span>Story</span></label><label><input type="radio" name="size" value="1080x1350"><span>LinkedIn post</span></label><label><input type="radio" name="size" value="1200x627"><span>Link preview</span></label><label><input type="radio" name="size" value="1600x900"><span>X post</span></label></div></fieldset><p class="say" role="status"></p><button class="cta" type="submit">Save picture</button> <button class="again" type="button">New gradient</button></div><div class="out"><canvas id="post" role="img" aria-label="Preview of the post"></canvas></div></form><a class="next" href="#open">Next: Still open</a></article><article id="open" hidden><header class="ph"><h1>Still open</h1><p>Choices that are not final yet.</p></header><ul class="rules"><li class="rule O"><span class="mark">Logo</span><div><p>The profile picture. The company pages now use the wordmark on pale lilac. Horizon at that size is the other option.</p></div><a class="code" href="#logo">LOGO-14</a></li><li class="rule O"><span class="mark">Logo</span><div><p>The final drawing. The current draft is a glass circle with the light passing through it. It is not final.</p></div><a class="code" href="#logo">LOGO-16</a></li><li class="rule O"><span class="mark">Components</span><div><p>Form fields, menus, tables, dialogs and notifications. Proposals for these are in <a href="#app">App design</a>.</p></div><a class="code" href="#components">COMPONENTS-06</a></li><li class="rule O"><span class="mark">App design</span><div><p>Whether the app is light only, or also has a dark version.</p></div><a class="code" href="#app">APP-12</a></li><li class="rule O"><span class="mark">App design</span><div><p>What the first screen of the dashboard has to answer.</p></div><a class="code" href="#app">APP-13</a></li><li class="rule O"><span class="mark">App design</span><div><p>The final app icon.</p></div><a class="code" href="#app">APP-14</a></li><li class="rule O"><span class="mark">Social</span><div><p>The regular themes. Suggested: how private AI works, one problem and how to measure it, a small build shown on screen, and control and approvals.</p></div><a class="code" href="#social">SOCIAL-12</a></li><li class="rule O"><span class="mark">Social</span><div><p>How often, and which channel comes first.</p></div><a class="code" href="#social">SOCIAL-13</a></li><li class="rule O"><span class="mark">Photography</span><div><p>Photos at all, or gradient only.</p></div><a class="code" href="#photo">PHOTO-11</a></li><li class="rule O"><span class="mark">Photography</span><div><p>Colour, or black and white. Both suit the brand.</p></div><a class="code" href="#photo">PHOTO-12</a></li><li class="rule O"><span class="mark">Photography</span><div><p>Five reference photos to set the direction.</p></div><a class="code" href="#photo">PHOTO-13</a></li><li class="rule O"><span class="mark">Video</span><div><p>Whether there is a voice, and whose.</p></div><a class="code" href="#video">VIDEO-09</a></li><li class="rule O"><span class="mark">Video</span><div><p>Who appears on camera.</p></div><a class="code" href="#video">VIDEO-11</a></li><li class="rule O"><span class="mark">Video</span><div><p>Three reference videos.</p></div><a class="code" href="#video">VIDEO-12</a></li><li class="rule O"><span class="mark">Video</span><div><p>The first format to make.</p></div><a class="code" href="#video">VIDEO-13</a></li><li class="rule O"><span class="mark">Documents and decks</span><div><p>Whether to turn this into a Canva or PowerPoint template next.</p></div><a class="code" href="#documents">DOCUMENTS-10</a></li></ul><h2>How to change a rule</h2>
+<ol>
+<li>Open <code>source/sections</code> in the repository and edit the page.</li>
+<li>A line that starts with [O] or [P] becomes [D] once it is decided.</li>
+<li>Run <code>python3 source/build.py</code>, then upload the changed files.</li>
+</ol></article></main>
+<script src="opalink-gradient.js"></script>
+<script src="maker.js"></script>
+<script src="docs.js"></script>
+</body>
+</html>

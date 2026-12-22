@@ -1,0 +1,28 @@
+# Audience and message
+> Who we speak to, and the one thing they should remember.
+
+## Who it is for
+- **MESSAGE-01 [DECIDED]** Large companies: conglomerates and multinationals that need their own AI infrastructure.
+- **MESSAGE-02 [DECIDED]** Speak of clients in the plural.
+- **MESSAGE-03 [PROPOSED]** The reader is a senior person in operations, finance, technology or security. They are careful, busy and experienced.
+
+## What we say
+- **MESSAGE-04 [BUILT]** Main line: Private AI for large organisations, built where your data already lives.
+- **MESSAGE-05 [DECIDED]** The main line stays about three ideas: private AI, large organisations, and data that stays where it is.
+- **MESSAGE-06 [BUILT]** What we build: private AI platforms, connected systems, AI agents.
+- **MESSAGE-07 [BUILT]** How we work: we find one costly problem and measure it. We build a small system and test it. We expand what works and train your people to run it.
+- **MESSAGE-08 [BUILT]** What the client keeps: control of their data, their access rules and their approvals.
+- **MESSAGE-09 [BUILT]** Write the name as Opalink, one word, capital O.
+
+## What we never claim
+- **MESSAGE-10 [DECIDED]** No invented facts. Anything unnecessary comes out.
+- **MESSAGE-11 [PROPOSED]** No client logos, results, quotes, numbers or certifications unless they are real and we have permission.
+
+## Contact details
+| Where | Detail |
+|---|---|
+| Website | www.opalink.ai |
+| Email | contact@opalink.ai |
+| Instagram | @opalinkai |
+| LinkedIn | company/opalinkai |
+| X | @opalinkai |

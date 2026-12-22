@@ -1,0 +1,30 @@
+# Philosophy
+> Seamless, simple and quietly technical.
+
+Opalink builds systems that sit inside serious companies. The brand should feel the same way: calm on the surface, exact underneath. The page is mostly empty. The one or two things on it are made extremely well.
+
+## Principles
+- **PHILOSOPHY-01 [DECIDED]** Seamlessness is the first value. Nothing jumps, cuts off, flashes or loads in pieces.
+- **PHILOSOPHY-02 [DECIDED]** White space is the main design element, not what is left over.
+- **PHILOSOPHY-03 [DECIDED]** Keep it simple even when the technique behind it is not. Add one small touch, then stop.
+- **PHILOSOPHY-04 [DECIDED]** Be consistent. Few sizes, few weights, one behaviour for each kind of thing.
+- **PHILOSOPHY-05 [DECIDED]** If a picture or a movement can say it, remove the words.
+- **PHILOSOPHY-06 [DECIDED]** Hold it to the standard of an Apple launch.
+- **PHILOSOPHY-07 [DECIDED]** Use judgement. References show a direction, they are not to be copied piece by piece.
+- **PHILOSOPHY-08 [DECIDED]** When changing something finished, change only what was asked.
+
+## Visual direction
+The references behind the brand agree on a few things.
+
+- **PHILOSOPHY-09 [DECIDED]** Small sans serif text in a large quiet space, set on a Swiss grid.
+- **PHILOSOPHY-10 [PROPOSED]** One strong idea per screen, with everything else held back.
+- **PHILOSOPHY-11 [PROPOSED]** Colour arrives through light and gradient, not through coloured boxes.
+- **PHILOSOPHY-12 [PROPOSED]** Softness and grain sit beside very sharp type. The contrast is the point.
+
+## The test
+Before anything goes out, ask four questions.
+
+1. Can I remove something?
+2. Is there one clear thing to look at?
+3. Would it still look right next to an Apple product page?
+4. Does anything jump, crowd, or cut off?
