@@ -75,10 +75,10 @@ def ht_page(p):
     first, *rest = re.split(r'(?=<h2>)', h)
     return first + ''.join('<section>' + re.sub(r'^(<h2>.*?</h2>)', r'\1<div class="body">', x, flags=re.S) + '</div></section>' for x in rest)
 GROUPS = [('', ['start', 'setup']), ('Foundation', ['philosophy', 'message', 'voice']), ('Identity', ['logo', 'signature', 'colour', 'gradients', 'type', 'layout', 'shape', 'motion']),
-  ('Digital', ['web', 'mobile', 'components', 'drawings', 'app']), ('Film', ['film', 'screenwords', 'explainers', 'sound', 'devices', 'filmwords', 'brief']), ('Content', ['content']), ('Use', ['access', 'never', 'prompts', 'maker', 'open'])]
+  ('Digital', ['web', 'mobile', 'components', 'drawings', 'app']), ('Film', ['film', 'screenwords', 'explainers', 'sound', 'devices', 'filmwords', 'brief']), ('Content', ['content', 'pieces', 'transitions']), ('Use', ['access', 'never', 'prompts', 'maker', 'open'])]
 used = sum((g for _, g in GROUPS), []); pages = [p for p in pages if p['id'] in used]
 by = {p['id']: p for p in pages}; assert sorted(sum((g for _, g in GROUPS), [])) == sorted(by)
-MENU = dict(content='Coming soon')
+MENU = {}
 nav = ''.join((f'<h2>{g}</h2>' if g else '') + '<ul>' + ''.join(f'<li><a href="#{i}">{MENU.get(i, by[i]["title"])}</a></li>' for i in ids) + '</ul>' for g, ids in GROUPS)
 order = sum((g for _, g in GROUPS), [])
 main = ''.join(f'<article id="{i}"{"" if i == "start" else " hidden"}>{ht_page(by[i])}' + (f'<a class="next" href="#{order[k+1]}">{blocks.cv("rise", True)}<b>Next: {by[order[k+1]]["title"]}</b><span>{by[order[k+1]]["lead"]}</span></a>' if k+1 < len(order) else '') + '</article>' for k, i in enumerate(order))
@@ -104,6 +104,6 @@ css += ['@font-face { font-family: Inter; font-weight: 400; font-display: swap; 
  '/* the continuous corner: add class op-corner to any box */', '.op-corner { border-radius: var(--op-radius); }', '@supports (corner-shape: superellipse(1.7)) { .op-corner { border-radius: calc(var(--op-radius) * 1.528); corner-shape: superellipse(1.7); } }']
 W('tokens.css', '/* Opalink design tokens. Made from tokens.json, do not edit by hand. */\n' + '\n'.join(css) + '\n')
 W('llms.txt', f"# Opalink brand system\n\n> Brand and design system for Opalink, which builds private AI infrastructure for large companies.\n\n{legend}\n\n## Start here\n\n- [Whole system in one file](https://docs.opalink.ai/opalink-brand.txt)\n- [One page version](https://docs.opalink.ai/opalink-brand-short.txt)\n- [Design tokens](https://docs.opalink.ai/tokens.json)\n- [Tokens as CSS](https://docs.opalink.ai/tokens.css)\n- [Gradient code](https://docs.opalink.ai/opalink-gradient.js)\n- [Explainer drawings, styles](https://docs.opalink.ai/figures.css)\n- [Explainer drawings, code](https://docs.opalink.ai/figures.js)\n\n## Pages\n\n" + ''.join(f"- [{by[i]['title']}](https://docs.opalink.ai/pages/{i}.txt): {by[i]['lead']}\n" for i in order))
-for a in ('opalink-gradient.js', 'docs.css', 'docs.js', 'maker.js', 'signature.js', 'figures.css', 'figures.js'): W(a, open(f'{R}/kit/{a}').read())
+for a in ('opalink-gradient.js', 'docs.css', 'docs.js', 'maker.js', 'signature.js', 'figures.css', 'figures.js', 'library.css', 'library.js'): W(a, open(f'{R}/kit/{a}').read())
 from collections import Counter
 print(len(pages), 'pages', dict(Counter(WORD[r['s']] for r in rules)))

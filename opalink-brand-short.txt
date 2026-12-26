@@ -26,7 +26,7 @@ Opalink builds private AI infrastructure for large companies. The brand is seaml
 - Circles behind icons, plain round corners, light outside a button, fast automatic scrolling, clutter.
 
 **Still open, so ask**
-- Social posts, photography, video, proposals and slides. These rules are coming soon.
+- Social posts, photography, proposals and slides. These rules are coming soon.
 - Dark version of the app.
 
 The full system is at https://docs.opalink.ai/opalink-brand.txt

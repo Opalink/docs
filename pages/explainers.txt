@@ -20,13 +20,25 @@
 - **EXPLAINERS-08 [PROPOSED]** Cut when the thought changes, on the beat of the voice.
 - **EXPLAINERS-09 [PROPOSED]** Explain a system with one drawing of three or four parts, built in the order they are said. See [Explainer drawings](#drawings).
 
+## Words
+- **EXPLAINERS-10 [PROPOSED]** Write the whole argument as one sentence before any picture: what people believe, the turn, what it costs them, the answer.
+- **EXPLAINERS-11 [PROPOSED]** Two to six everyday words on a screen. The turning word, such as "but" or "except", gets a frame of its own.
+- **EXPLAINERS-12 [PROPOSED]** Show the problem through its details, such as four places to look, so people recognise it in three seconds.
+- **EXPLAINERS-13 [PROPOSED]** The product is on screen by a third of the way in.
+
+## Holding it together
+- **EXPLAINERS-14 [PROPOSED]** See everything through one screen, with the same curve, edge and light, whatever is being shown.
+- **EXPLAINERS-15 [PROPOSED]** Choose one way to change shots and use it all the way through.
+- **EXPLAINERS-16 [PROPOSED]** Keep one thing still while the rest changes. A sentence can keep typing while the app around it swaps.
+- **EXPLAINERS-17 [PROPOSED]** Cut to an even beat, even without music. After a fast burst, hold one line for about a second.
+
 ## Earning trust
-- **EXPLAINERS-10 [PROPOSED]** Show where a person approves. For our clients that is the point, not a detail.
-- **EXPLAINERS-11 [PROPOSED]** Real proof only: a result we measured, or a client who agreed to be named. With neither, show the product working.
+- **EXPLAINERS-18 [PROPOSED]** Show where a person approves. For our clients that is the point, not a detail.
+- **EXPLAINERS-19 [PROPOSED]** Real proof only: a result we measured, or a client who agreed to be named. With neither, show the product working.
 
 ## The ending
-- **EXPLAINERS-12 [PROPOSED]** Ask for one thing, in words that say what happens next.
-- **EXPLAINERS-13 [PROPOSED]** The last frame matches the first screen of the page it leads to.
+- **EXPLAINERS-20 [PROPOSED]** Ask for one thing, in words that say what happens next.
+- **EXPLAINERS-21 [PROPOSED]** The last frame matches the first screen of the page it leads to.
 
 ## The fluff test
 Watch it with the sound off, then listen without the picture. Each should still make sense. Then remove one scene. If nobody misses it, leave it out.

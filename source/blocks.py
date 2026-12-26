@@ -80,6 +80,53 @@ def working(T):
     import json
     P = [('Example: supplier statements', 'Reading 219 of 741'), ('Example: supplier statements', 'Checking against orders'), ('Example: supplier statements', '3 need a person')]
     return f'<figure class="show working" data-steps="{html.escape(json.dumps(P))}"><div class="tab"><div class="txt"><span>{P[0][0]}</span><b><i>{cv("bloom")}</i><em>{P[0][1]}</em></b></div></div><p>The working tab says what the AI is doing now, in words, and stops when a person is needed.</p></figure>'
+def lib():
+    import json, os
+    return json.load(open(os.path.dirname(os.path.abspath(__file__)) + '/library.json'))
+def groups(L):
+    g = {}
+    for i in L['items']: g.setdefault(i['group'], []).append(i)
+    return g
+def esc(s): return html.escape(s, quote=True)
+CUT = ('Transitions', 'More ways to cut')
+def card(i):
+    a = ''.join(f' data-{k}="{esc(str(i[k]))}"' for k in ('avoid', 'sound') if i.get(k)) + (' data-loud' if i.get('loud') else '') + (' data-flash' if i.get('flash') else '')
+    s = i['sh']
+    return f'<li><button type="button" data-id="{i["id"]}" data-p="{",".join(map(str, i["p"]))}" data-use="{esc(i["use"])}"{a}><i style="background:url(content/stills-{s[0]}.jpg?v={ver()}) {s[1] / max(1, s[3] - 1) * 100:.3f}% {s[2] / max(1, s[4] - 1) * 100:.3f}%/{s[3] * 100}% {s[4] * 100}%"></i><b>{esc(i["name"])}</b></button>' + (f'<p>{esc(i["use"])}</p>' if i['group'] == CUT[0] else '') + '</li>'
+def ver():
+    import hashlib, os
+    return hashlib.sha1(open(os.path.dirname(os.path.abspath(__file__)) + '/library.json', 'rb').read()).hexdigest()[:8]
+def wall(G, chips=True):
+    n = sum(map(len, G.values())); o = f'<div class="lib" data-v="{ver()}">'
+    if chips: o += f'<div class="picks tools"><button type="button" data-f="" aria-pressed="true">All {n}</button>' + ''.join(f'<button type="button" data-f="g{k}" aria-pressed="false">{g}</button>' for k, g in enumerate(G)) + '</div>'
+    o += '<div class="short" hidden><b></b><button type="button" class="act">Copy shortlist</button></div>'
+    for k, (g, I) in enumerate(G.items()):
+        o += f'<div class="fam{" cuts" if g == CUT[0] else ""}" data-g="g{k}">' + (f'<h3>{g}</h3>' if len(G) > 1 and g != CUT[0] else '')
+        for tall in (False, True):
+            S = [i for i in I if (i['h'] > i['w']) == tall]
+            if S: o += f'<ul class="{"tall" if tall else "wide"}">' + ''.join(map(card, S)) + '</ul>'
+        o += '</div>'
+    return o + '</div>'
+def pieces(T): return wall({g: I for g, I in groups(lib()).items() if g not in CUT})
+def cuts(T): return wall({g: I for g, I in groups(lib()).items() if g in CUT}, False)
+def films(T):
+    F = lib()['films']; out = ''
+    for tall in (False, True):
+        S = [f for f in F if (f['h'] > f['w']) == tall]
+        if S: out += f'<ul class="films {"tall" if tall else "wide"}">' + ''.join(f'<li><div class="scr"><video src="content/{f["id"]}.mp4" poster="content/{f["id"]}.jpg" preload="none" playsinline aria-label="{esc(f["name"])}"></video><button type="button" aria-label="Play {esc(f["name"])}">Play</button></div><b>{esc(f["name"])}</b><p>{esc(f["use"])}</p></li>' for f in S) + '</ul>'
+    return out
+def photos():
+    L = lib(); s = {}
+    for i in L['items'] + L['films']:
+        for p in i.get('photos', []): s[p['url']] = p
+    return sorted(s.values(), key=lambda p: p['who'].lower())
+def credits(T): return '<p>Photos are by the people below, used under <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a>. All of them have been changed. Animals in motion are by Eadweard Muybridge, and the horse race is by Théodore Géricault. Both are in the public domain.</p><p class="who">' + ' '.join(f'<a href="{esc(p["url"])}">{esc(p["who"])}</a>' for p in photos()) + '</p>'
+def pieces_text():
+    return '\n\n'.join(f'### {g}\n' + '\n'.join(f'- {i["id"]} {i["name"]} ({"vertical" if i["h"] > i["w"] else "horizontal"}): {i["use"]}' for i in I) for g, I in groups(lib()).items() if g not in CUT)
+def cuts_text():
+    return '\n\n'.join(f'### {g}\n' + '\n'.join(f'- {i["id"]} {i["name"]}: {i["use"]}' + (f' Keep in mind: {i["avoid"]}' if i.get('avoid') else '') + (f' Sound: {i["sound"]}' if i.get('sound') else '') for i in I) for g, I in groups(lib()).items() if g in CUT)
+def films_text(): return '\n'.join(f'- {f["name"]} ({"vertical" if f["h"] > f["w"] else "horizontal"}, {f["s"]:.0f} seconds): {f["use"]} https://docs.opalink.ai/content/{f["id"]}.mp4' for f in lib()['films'])
+def credits_text(): return 'Photos, CC BY 2.0, changed: ' + ', '.join(f'{p["who"]} {p["url"]}' for p in photos()) + '. Eadweard Muybridge and Théodore Géricault, public domain.'
 def signature(T):
     field = lambda n, label, hint, kind='text': f'<label class="f">{label}<input name="{n}" type="{kind}" placeholder="{hint}" maxlength="80" required autocomplete="off"></label>'
     return ('<form id="signature-form" class="maker"><div class="fields">' + field('person', 'Name', 'Your name') + field('role', 'Role', 'Role, Private AI infrastructure') + field('address', 'Email', 'you@opalink.ai', 'email')
@@ -92,13 +139,13 @@ def maker(T):
       '<fieldset><legend>Size</legend><div class="opts">' + opt('size', [('1080x1440', 'Instagram post'), ('1080x1920', 'Story'), ('1080x1350', 'LinkedIn post'), ('1200x627', 'Link preview'), ('1600x900', 'X post')]) + '</div></fieldset>'
       '<p class="say" role="status"></p><button class="cta" type="submit">Save picture</button> <button class="again" type="button">New gradient</button></div>'
       '<div class="out"><canvas id="post" role="img" aria-label="Preview of the post"></canvas></div></form>')
-HTML = dict(maker=maker, hero=hero, files=files, emphasis=emphasis, logos=logos, favicon=favicon, swatches=swatches, gradients=gradients, type=typ, spacing=spacing, corners=corners, cards=cards, web=web, mobile=mobile, components=components, app=app, signature=signature, content=lambda T: '', parts=parts, sits=sits, loop=loop, swap=swap, beats=beats, remove=remove, curve=curve, thirds=thirds, balance=balance, working=working, launch=launch, frames=frames, caption=caption, moves=moves, soundline=soundline)
+HTML = dict(maker=maker, hero=hero, files=files, emphasis=emphasis, logos=logos, favicon=favicon, swatches=swatches, gradients=gradients, type=typ, spacing=spacing, corners=corners, cards=cards, web=web, mobile=mobile, components=components, app=app, signature=signature, pieces=pieces, cuts=cuts, films=films, credits=credits, parts=parts, sits=sits, loop=loop, swap=swap, beats=beats, remove=remove, curve=curve, thirds=thirds, balance=balance, working=working, launch=launch, frames=frames, caption=caption, moves=moves, soundline=soundline)
 TEXT = dict(sits='Example of the Layers drawing, bottom to top: your data, private AI platform, AI agents, your people.',
  loop='Example of the Loop drawing. Middle: one costly problem. Around it: find it, build small, expand, hand over.',
  swap='| Vague | Clear |\n|---|---|\n| Leverage cutting-edge AI | AI that runs in your own systems |\n| Unlock your true potential | Start with one costly problem |\n| Seamless end-to-end solutions | Connect finance and operations |\n| Supercharge your workforce | Train your people to run it |',
  launch='\n'.join(f'{k + 1}. {n}: {d}' for k, (n, d) in enumerate(LAUNCH)),
  beats='\n'.join(f'{k + 1}. {n}: {d}' for k, (n, d) in enumerate(BEATS)),
- content='There are no rules yet for social posts, photography, video, proposals or slides. Ask Opalink before making them, and follow the Foundation and Identity pages.',
+ pieces=pieces_text(), cuts=cuts_text(), films=films_text(), credits=credits_text(),
  signature='The docs website has a form that fills in this signature and copies it ready to paste. The code is below.',
  maker='The post maker is a tool on the docs website. It makes pictures in four looks and the common post sizes. It has no rules of its own.',
  files='Files: `opalink-brand.txt` (everything), `opalink-brand-short.txt` (one page), `tokens.json`, `tokens.css`, `opalink-gradient.js`, `llms.txt`.',

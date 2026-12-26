@@ -1,0 +1,60 @@
+# Motion pieces
+> The pieces worth using. Each one has a picture, a drawing or a product in it. Open one to look closely, then step through the rest.
+
+### Pictures
+- F1 Printed dots (horizontal): Newspaper dots. The colours can flip on a beat.
+- M12 Old film (horizontal): Real footage from 1887, played at eight frames a second. Slower than life, so people look.
+- F7 Rings (horizontal): One set of circles draws the whole picture. Put the centre on what matters.
+- F6 Engraved (horizontal): Lines that thicken and thin, like a banknote.
+- F4 Pixels (horizontal): Small squares with the gradient’s colours caught on the edges.
+- F10 Two inks (horizontal): Violet and peach, printed slightly out of line.
+- PM5 The world changes behind it (horizontal): One thing that stays the same while everything round it changes.
+- M5 Twelve cameras (horizontal): Frames appear one by one, then only the one that matters is left.
+- CA15 Zoetrope (horizontal): The first moving pictures: a drum of frames, turning.
+- CA5 Echo print (horizontal): Every moment of a movement at once.
+- J3 Ring of pictures (horizontal): One picture is a stack. It opens to a ring, you walk along it, and it closes.
+- M2 Picture wall (horizontal): It falls back from one picture until you are inside all of them.
+- J15 Nine windows (horizontal): Nine small windows fill at different moments, then join into one picture.
+- J17 Pulled open (horizontal): A picture is picked up by its corners and pulled until it fills the frame.
+- CA13 Infinite zoom (horizontal): Every picture has the next one inside it.
+- M14 Built from squares (horizontal): The picture sharpens from large squares into the real shot.
+- ED3 Picture to letters (horizontal): A photograph turns into characters, left to right.
+- I1 Ribbed glass (horizontal): A shot behind ribbed glass, which then slides away.
+
+### Drawings
+- B5 Glass blocks (horizontal): What sits on what. Each block is set down as you name it.
+- B3 Layer behind layer (horizontal): One moment pulled apart into its frames.
+- B8 Mess to answer (horizontal): Three layers, each one simpler than the last.
+- B1 Moments in a record (horizontal): A question lights up the few places in a long history that hold the answer.
+- B4 Under the lens (horizontal): One thing seen closely, with three facts drawn out of it.
+- B9 Made readable (horizontal): A line passes, and noise turns into names you know.
+- Z1 Down the aisle (horizontal): Past everything written down, to the one page that matters.
+- Z2 From above (horizontal): Up close it is noise. From above it is an answer.
+- J26 Walk down a report (horizontal): The camera walks down one dark page and stops at each number.
+
+### Product
+- M16 Card, up close (horizontal): The same card in the dark, with the camera close and slightly turned.
+- M15 Card that answers (horizontal): A ring of light leaves the button. Every line changes as the light passes it.
+- Y1 Button opens (horizontal): Light runs round the rim to the pointer. One press, and the button becomes the page.
+- Y2 The card you mean (horizontal): Three quiet cards. The one you talk about lifts and fills with the gradient.
+- J28 Light on the edge (horizontal): A phone you can only see by the light running round it.
+- J27 The line that matters (horizontal): A long document. One sentence is marked and the camera moves in on it.
+- ED1 Real screenshot (horizontal): A true capture lands, the camera goes to the line that matters, and a marker runs over it.
+- SC1 Website tour (horizontal): A real page, scrolled the way a careful person would.
+
+### Light and glass
+- M7 Liquid glass (horizontal): A drop of glass with the gradient inside passes over the words and bends them.
+- RB6 Glass ball (horizontal): A ball of light with something alive inside.
+- RB2 Everything flows in (horizontal): Lines of light run to one point.
+- Z3 Into line (horizontal): Five loose rings turn until they agree.
+- M10 Line to dust (horizontal): A line draws itself and falls apart behind.
+- MO3 The name catches (horizontal): Opening or closing a film with the Opalink name.
+
+## How to use them
+Pick two or three for a film. More than that and nothing stands out. Add the ones you like to your shortlist, copy it, and paste it into the [brief](brief.txt).
+
+## Examples only
+Names, prices and numbers inside the pieces are made up.
+
+## Picture credits
+Photos, CC BY 2.0, changed: allispossible.org.uk https://www.flickr.com/photos/wheatfields/2110680492, Barney Moss https://www.flickr.com/photos/barneymoss/22067593508, Ben Sutherland https://www.flickr.com/photos/bensutherland/2367630358, Bibliotheek Kortrijk https://www.flickr.com/photos/bibliotheekkortrijk/6553176339, Brian Chow https://www.flickr.com/photos/free-stuff/14550034068, COD Newsroom https://www.flickr.com/photos/codnewsroom/12210595235, Dimitris https://www.flickr.com/photos/10376547@N02/1041404898, Gilberto Taccari https://www.flickr.com/photos/hummyhummy/2659815920, Giridhar Appaji Nag Y https://www.flickr.com/photos/appaji/2204965747, Graeae Eye https://www.flickr.com/photos/aesop168/12117386223, Jack Hope https://www.flickr.com/photos/jackshope/16221564501, Jakob Montrasio https://www.flickr.com/photos/yakobusan/3836763010, Massimo  Margagnoni https://www.flickr.com/photos/50335549@N05/7721281416, Mogox The Blue https://www.flickr.com/photos/mogox/14182887059, Paul Haahr https://www.flickr.com/photos/haahr/9378206442, Terry Whalebone https://www.flickr.com/photos/terry_wha/90814699, ume-y https://www.flickr.com/photos/ume-y/5695155887, watchsmart https://www.flickr.com/photos/watchsmart/1194794001, Wrote https://www.flickr.com/photos/wrote/2587195357, تركي الحربي https://www.flickr.com/photos/turki_alharbi/5477704236. Eadweard Muybridge and Théodore Géricault, public domain.

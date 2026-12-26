@@ -1,0 +1,1910 @@
+{
+ "items": [
+  {
+   "id": "TR1",
+   "name": "One card, every layout",
+   "use": "Showing that one story, product or answer works everywhere. The whole run is a short film by itself.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    },
+    {
+     "who": "Ben Sutherland",
+     "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+    },
+    {
+     "who": "Jack Hope",
+     "url": "https://www.flickr.com/photos/jackshope/16221564501"
+    }
+   ],
+   "avoid": "Needs at least four real pictures.",
+   "sound": "A soft pop as each card lands and a slide each time the layout changes.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 9.766667,
+   "p": [
+    0,
+    0,
+    271874
+   ],
+   "sh": [
+    0,
+    0,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR2",
+   "name": "Through the monitor",
+   "use": "The strongest change here. Going from the real world into software, or opening the main point.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "Jakob Montrasio",
+     "url": "https://www.flickr.com/photos/yakobusan/3836763010"
+    }
+   ],
+   "avoid": "Once a film. It is too rich to repeat.",
+   "sound": "A short flicker, then a long pull that peaks as the bars close.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    271874,
+    506307
+   ],
+   "sh": [
+    0,
+    1,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR7",
+   "name": "Punched hole",
+   "use": "Opening the main part of a film. The next picture is already behind the hole.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    }
+   ],
+   "avoid": "Needs a clear subject near the middle of the next picture.",
+   "sound": "A pass, a dull punch, then the opening.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    778181,
+    112419
+   ],
+   "sh": [
+    0,
+    2,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR11",
+   "name": "Torn in two",
+   "use": "Something ends or breaks: a plan, a contract, an old way of working.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "Massimo  Margagnoni",
+     "url": "https://www.flickr.com/photos/50335549@N05/7721281416"
+    }
+   ],
+   "avoid": "Never on a person’s face.",
+   "sound": "Paper, then a pass as the halves leave.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.7,
+   "p": [
+    0,
+    890600,
+    182565
+   ],
+   "sh": [
+    0,
+    3,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR12",
+   "name": "Thrown away",
+   "use": "Dropping an idea before showing the better one.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Brian Chow",
+     "url": "https://www.flickr.com/photos/free-stuff/14550034068"
+    },
+    {
+     "who": "Jack Hope",
+     "url": "https://www.flickr.com/photos/jackshope/16221564501"
+    }
+   ],
+   "avoid": "Never on a customer’s own work.",
+   "sound": "Paper twice, then a quick throw.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.6,
+   "p": [
+    0,
+    1073165,
+    128705
+   ],
+   "sh": [
+    0,
+    4,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR10",
+   "name": "Open shutter",
+   "use": "Time passing, or speed. Best from one city or road to another.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Jakob Montrasio",
+     "url": "https://www.flickr.com/photos/yakobusan/3836763010"
+    },
+    {
+     "who": "Graeae Eye",
+     "url": "https://www.flickr.com/photos/aesop168/12117386223"
+    }
+   ],
+   "avoid": "Weak on pale, empty pictures.",
+   "sound": "A long pull that peaks at the white frame.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.566667,
+   "p": [
+    0,
+    1201870,
+    214642
+   ],
+   "sh": [
+    0,
+    5,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR5",
+   "name": "Turned into print",
+   "use": "Real life becoming a story. Good going into old footage, or out of it.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    }
+   ],
+   "avoid": "Do not use it twice in a film.",
+   "sound": "A quick run of clicks, one for each plate.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.566667,
+   "p": [
+    0,
+    1416512,
+    461039
+   ],
+   "sh": [
+    0,
+    0,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR8",
+   "name": "End of the reel",
+   "use": "A new chapter, or a jump back in time.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    },
+    {
+     "who": "Ben Sutherland",
+     "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+    }
+   ],
+   "avoid": "Not between two shots of the same moment.",
+   "sound": "A film reel spinning, with a clack at each end.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.7,
+   "p": [
+    0,
+    1877551,
+    137509
+   ],
+   "sh": [
+    0,
+    1,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR9",
+   "name": "Light in the camera",
+   "use": "A quick lift between two shots of the same place or idea.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    }
+   ],
+   "avoid": "Keep it under a second, and never over words.",
+   "sound": "One short, bright flicker.",
+   "loud": true,
+   "flash": true,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.4,
+   "p": [
+    0,
+    2015060,
+    217181
+   ],
+   "sh": [
+    0,
+    2,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR4",
+   "name": "Folding panels",
+   "use": "A clean change between two calm shots, or into the Opalink name.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    },
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    }
+   ],
+   "avoid": "Weak when the picture is already symmetrical.",
+   "sound": "One soft pass that peaks at the fold.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.5,
+   "p": [
+    0,
+    2232241,
+    161014
+   ],
+   "sh": [
+    0,
+    3,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR3",
+   "name": "Lost signal",
+   "use": "Something is missing, late or misheard. Also good between two short lines of type.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    }
+   ],
+   "avoid": "Not under a caption.",
+   "sound": "One digital flicker.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.566667,
+   "p": [
+    0,
+    2393255,
+    216924
+   ],
+   "sh": [
+    0,
+    4,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR6",
+   "name": "Ink in a fold",
+   "use": "A turn in the story, when the mood changes.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    },
+    {
+     "who": "Jakob Montrasio",
+     "url": "https://www.flickr.com/photos/yakobusan/3836763010"
+    }
+   ],
+   "avoid": "Too strong for a plain change of topic.",
+   "sound": "One long, deep pass that peaks as the page opens.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.9,
+   "p": [
+    0,
+    2610179,
+    250905
+   ],
+   "sh": [
+    0,
+    5,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR13",
+   "name": "Across the sheet",
+   "use": "Three or more pictures that belong together: places, people, steps.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    }
+   ],
+   "avoid": "Not for one single cut.",
+   "sound": "Two slides, one for each move of the camera.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    2861084,
+    235458
+   ],
+   "sh": [
+    0,
+    0,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR14",
+   "name": "Painted over",
+   "use": "Covering something wrong with something right.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Brian Chow",
+     "url": "https://www.flickr.com/photos/free-stuff/14550034068"
+    },
+    {
+     "who": "Dimitris",
+     "url": "https://www.flickr.com/photos/10376547@N02/1041404898"
+    }
+   ],
+   "avoid": "Leave out of serious or legal topics.",
+   "sound": "Four short brush passes.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.7,
+   "p": [
+    0,
+    3096542,
+    106531
+   ],
+   "sh": [
+    0,
+    1,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR15",
+   "name": "Half discs",
+   "use": "A calm change of subject in an explainer, or before a number.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Giridhar Appaji Nag Y",
+     "url": "https://www.flickr.com/photos/appaji/2204965747"
+    },
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    }
+   ],
+   "avoid": "Not next to another round shape.",
+   "sound": "A pass in, then a soft opening.",
+   "loud": true,
+   "flash": false,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.7,
+   "p": [
+    0,
+    3203073,
+    111008
+   ],
+   "sh": [
+    0,
+    2,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "TR16",
+   "name": "Blink",
+   "use": "Right on a beat, when the film speeds up.",
+   "group": "Transitions",
+   "photos": [
+    {
+     "who": "Barney Moss",
+     "url": "https://www.flickr.com/photos/barneymoss/22067593508"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    }
+   ],
+   "avoid": "Once or twice a film. Flashing is hard on some eyes.",
+   "sound": "One short digital flicker.",
+   "loud": true,
+   "flash": true,
+   "ref": true,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.1,
+   "p": [
+    0,
+    3314081,
+    158931
+   ],
+   "sh": [
+    0,
+    3,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "F1",
+   "name": "Printed dots",
+   "use": "Newspaper dots. The colours can flip on a beat.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    3473012,
+    509542
+   ],
+   "sh": [
+    1,
+    0,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "M12",
+   "name": "Old film",
+   "use": "Real footage from 1887, played at eight frames a second. Slower than life, so people look.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    3982554,
+    492026
+   ],
+   "sh": [
+    1,
+    1,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "F7",
+   "name": "Rings",
+   "use": "One set of circles draws the whole picture. Put the centre on what matters.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    4474580,
+    639497
+   ],
+   "sh": [
+    1,
+    2,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "F6",
+   "name": "Engraved",
+   "use": "Lines that thicken and thin, like a banknote.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    5114077,
+    530796
+   ],
+   "sh": [
+    1,
+    3,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "F4",
+   "name": "Pixels",
+   "use": "Small squares with the gradient’s colours caught on the edges.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    5644873,
+    283798
+   ],
+   "sh": [
+    1,
+    4,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "F10",
+   "name": "Two inks",
+   "use": "Violet and peach, printed slightly out of line.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.766667,
+   "p": [
+    0,
+    5928671,
+    362738
+   ],
+   "sh": [
+    1,
+    5,
+    0,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "PM5",
+   "name": "The world changes behind it",
+   "use": "One thing that stays the same while everything round it changes.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "تركي الحربي",
+     "url": "https://www.flickr.com/photos/turki_alharbi/5477704236"
+    },
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Jakob Montrasio",
+     "url": "https://www.flickr.com/photos/yakobusan/3836763010"
+    }
+   ],
+   "avoid": null,
+   "sound": "Two soft passes.",
+   "loud": true,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.5,
+   "p": [
+    0,
+    6291409,
+    290217
+   ],
+   "sh": [
+    1,
+    0,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "M5",
+   "name": "Twelve cameras",
+   "use": "Frames appear one by one, then only the one that matters is left.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.233333,
+   "p": [
+    0,
+    6581626,
+    120999
+   ],
+   "sh": [
+    1,
+    1,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "CA15",
+   "name": "Zoetrope",
+   "use": "The first moving pictures: a drum of frames, turning.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.24,
+   "p": [
+    0,
+    6702625,
+    104768
+   ],
+   "sh": [
+    1,
+    2,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "CA5",
+   "name": "Echo print",
+   "use": "Every moment of a movement at once.",
+   "group": "Pictures",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.08,
+   "p": [
+    0,
+    6807393,
+    215269
+   ],
+   "sh": [
+    1,
+    3,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "J3",
+   "name": "Ring of pictures",
+   "use": "One picture is a stack. It opens to a ring, you walk along it, and it closes.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    },
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    },
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    },
+    {
+     "who": "Graeae Eye",
+     "url": "https://www.flickr.com/photos/aesop168/12117386223"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Ben Sutherland",
+     "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 4.0,
+   "p": [
+    0,
+    7022662,
+    269791
+   ],
+   "sh": [
+    1,
+    4,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "M2",
+   "name": "Picture wall",
+   "use": "It falls back from one picture until you are inside all of them.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "Barney Moss",
+     "url": "https://www.flickr.com/photos/barneymoss/22067593508"
+    },
+    {
+     "who": "Giridhar Appaji Nag Y",
+     "url": "https://www.flickr.com/photos/appaji/2204965747"
+    },
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    },
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    },
+    {
+     "who": "allispossible.org.uk",
+     "url": "https://www.flickr.com/photos/wheatfields/2110680492"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Ben Sutherland",
+     "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.233333,
+   "p": [
+    0,
+    7292453,
+    244534
+   ],
+   "sh": [
+    1,
+    5,
+    1,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "J15",
+   "name": "Nine windows",
+   "use": "Nine small windows fill at different moments, then join into one picture.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "Terry Whalebone",
+     "url": "https://www.flickr.com/photos/terry_wha/90814699"
+    },
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "تركي الحربي",
+     "url": "https://www.flickr.com/photos/turki_alharbi/5477704236"
+    },
+    {
+     "who": "Barney Moss",
+     "url": "https://www.flickr.com/photos/barneymoss/22067593508"
+    },
+    {
+     "who": "Giridhar Appaji Nag Y",
+     "url": "https://www.flickr.com/photos/appaji/2204965747"
+    },
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    },
+    {
+     "who": "Mogox The Blue",
+     "url": "https://www.flickr.com/photos/mogox/14182887059"
+    },
+    {
+     "who": "watchsmart",
+     "url": "https://www.flickr.com/photos/watchsmart/1194794001"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Ben Sutherland",
+     "url": "https://www.flickr.com/photos/bensutherland/2367630358"
+    },
+    {
+     "who": "Jakob Montrasio",
+     "url": "https://www.flickr.com/photos/yakobusan/3836763010"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    7536987,
+    151774
+   ],
+   "sh": [
+    1,
+    0,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "J17",
+   "name": "Pulled open",
+   "use": "A picture is picked up by its corners and pulled until it fills the frame.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "Dimitris",
+     "url": "https://www.flickr.com/photos/10376547@N02/1041404898"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 1.933333,
+   "p": [
+    0,
+    7688761,
+    54828
+   ],
+   "sh": [
+    1,
+    1,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "CA13",
+   "name": "Infinite zoom",
+   "use": "Every picture has the next one inside it.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    },
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "Barney Moss",
+     "url": "https://www.flickr.com/photos/barneymoss/22067593508"
+    },
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    },
+    {
+     "who": "Jack Hope",
+     "url": "https://www.flickr.com/photos/jackshope/16221564501"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.52,
+   "p": [
+    0,
+    7743589,
+    318708
+   ],
+   "sh": [
+    1,
+    2,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "M14",
+   "name": "Built from squares",
+   "use": "The picture sharpens from large squares into the real shot.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "Graeae Eye",
+     "url": "https://www.flickr.com/photos/aesop168/12117386223"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    8062297,
+    549134
+   ],
+   "sh": [
+    1,
+    3,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "ED3",
+   "name": "Picture to letters",
+   "use": "A photograph turns into characters, left to right.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "ume-y",
+     "url": "https://www.flickr.com/photos/ume-y/5695155887"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.08,
+   "p": [
+    0,
+    8611431,
+    527457
+   ],
+   "sh": [
+    1,
+    4,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "I1",
+   "name": "Ribbed glass",
+   "use": "A shot behind ribbed glass, which then slides away.",
+   "group": "Pictures",
+   "photos": [
+    {
+     "who": "Brian Chow",
+     "url": "https://www.flickr.com/photos/free-stuff/14550034068"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.08,
+   "p": [
+    0,
+    9138888,
+    73597
+   ],
+   "sh": [
+    1,
+    5,
+    2,
+    6,
+    3
+   ]
+  },
+  {
+   "id": "B5",
+   "name": "Glass blocks",
+   "use": "What sits on what. Each block is set down as you name it.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.366667,
+   "p": [
+    0,
+    9212485,
+    89768
+   ],
+   "sh": [
+    2,
+    0,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "B3",
+   "name": "Layer behind layer",
+   "use": "One moment pulled apart into its frames.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.366667,
+   "p": [
+    0,
+    9302253,
+    76825
+   ],
+   "sh": [
+    2,
+    1,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "B8",
+   "name": "Mess to answer",
+   "use": "Three layers, each one simpler than the last.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.533333,
+   "p": [
+    0,
+    9379078,
+    123107
+   ],
+   "sh": [
+    2,
+    2,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "B1",
+   "name": "Moments in a record",
+   "use": "A question lights up the few places in a long history that hold the answer.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.533333,
+   "p": [
+    0,
+    9502185,
+    74335
+   ],
+   "sh": [
+    2,
+    3,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "B4",
+   "name": "Under the lens",
+   "use": "One thing seen closely, with three facts drawn out of it.",
+   "group": "Drawings",
+   "photos": [
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    }
+   ],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.533333,
+   "p": [
+    0,
+    9576520,
+    86089
+   ],
+   "sh": [
+    2,
+    4,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "B9",
+   "name": "Made readable",
+   "use": "A line passes, and noise turns into names you know.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.533333,
+   "p": [
+    0,
+    9662609,
+    94363
+   ],
+   "sh": [
+    2,
+    5,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "Z1",
+   "name": "Down the aisle",
+   "use": "Past everything written down, to the one page that matters.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.8,
+   "p": [
+    0,
+    9756972,
+    125891
+   ],
+   "sh": [
+    2,
+    0,
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "Z2",
+   "name": "From above",
+   "use": "Up close it is noise. From above it is an answer.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.52,
+   "p": [
+    0,
+    9882863,
+    325053
+   ],
+   "sh": [
+    2,
+    1,
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "J26",
+   "name": "Walk down a report",
+   "use": "The camera walks down one dark page and stops at each number.",
+   "group": "Drawings",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 3.4,
+   "p": [
+    0,
+    10207916,
+    145748
+   ],
+   "sh": [
+    2,
+    2,
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "M16",
+   "name": "Card, up close",
+   "use": "The same card in the dark, with the camera close and slightly turned.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.666667,
+   "p": [
+    0,
+    10353664,
+    137777
+   ],
+   "sh": [
+    3,
+    0,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "M15",
+   "name": "Card that answers",
+   "use": "A ring of light leaves the button. Every line changes as the light passes it.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.533333,
+   "p": [
+    0,
+    10491441,
+    63376
+   ],
+   "sh": [
+    3,
+    1,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "Y1",
+   "name": "Button opens",
+   "use": "Light runs round the rim to the pointer. One press, and the button becomes the page.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.366667,
+   "p": [
+    0,
+    10554817,
+    60241
+   ],
+   "sh": [
+    3,
+    2,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "Y2",
+   "name": "The card you mean",
+   "use": "Three quiet cards. The one you talk about lifts and fills with the gradient.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.666667,
+   "p": [
+    0,
+    10615058,
+    82608
+   ],
+   "sh": [
+    3,
+    3,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "J28",
+   "name": "Light on the edge",
+   "use": "A phone you can only see by the light running round it.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.233333,
+   "p": [
+    0,
+    10697666,
+    42442
+   ],
+   "sh": [
+    3,
+    4,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "J27",
+   "name": "The line that matters",
+   "use": "A long document. One sentence is marked and the camera moves in on it.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    10740108,
+    144066
+   ],
+   "sh": [
+    3,
+    5,
+    0,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "ED1",
+   "name": "Real screenshot",
+   "use": "A true capture lands, the camera goes to the line that matters, and a marker runs over it.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.08,
+   "p": [
+    0,
+    10884174,
+    47016
+   ],
+   "sh": [
+    3,
+    0,
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "SC1",
+   "name": "Website tour",
+   "use": "A real page, scrolled the way a careful person would.",
+   "group": "Product",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 3.4,
+   "p": [
+    0,
+    10931190,
+    60696
+   ],
+   "sh": [
+    3,
+    1,
+    1,
+    6,
+    2
+   ]
+  },
+  {
+   "id": "M7",
+   "name": "Liquid glass",
+   "use": "A drop of glass with the gradient inside passes over the words and bends them.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.366667,
+   "p": [
+    0,
+    10991886,
+    84156
+   ],
+   "sh": [
+    4,
+    0,
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "id": "RB6",
+   "name": "Glass ball",
+   "use": "A ball of light with something alive inside.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 3.0,
+   "p": [
+    0,
+    11076042,
+    212163
+   ],
+   "sh": [
+    4,
+    1,
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "id": "RB2",
+   "name": "Everything flows in",
+   "use": "Lines of light run to one point.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 3.0,
+   "p": [
+    0,
+    11288205,
+    309479
+   ],
+   "sh": [
+    4,
+    2,
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "id": "Z3",
+   "name": "Into line",
+   "use": "Five loose rings turn until they agree.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.52,
+   "p": [
+    0,
+    11597684,
+    175361
+   ],
+   "sh": [
+    4,
+    3,
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "id": "M10",
+   "name": "Line to dust",
+   "use": "A line draws itself and falls apart behind.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.066667,
+   "p": [
+    0,
+    11773045,
+    116910
+   ],
+   "sh": [
+    4,
+    4,
+    0,
+    6,
+    1
+   ]
+  },
+  {
+   "id": "MO3",
+   "name": "The name catches",
+   "use": "Opening or closing a film with the Opalink name.",
+   "group": "Light and glass",
+   "photos": [],
+   "avoid": null,
+   "sound": "A flicker, then a soft opening as it turns sharp.",
+   "loud": true,
+   "flash": false,
+   "w": 960.0,
+   "h": 720.0,
+   "s": 2.666667,
+   "p": [
+    0,
+    11889955,
+    68987
+   ],
+   "sh": [
+    4,
+    5,
+    0,
+    6,
+    1
+   ]
+  }
+ ],
+ "films": [
+  {
+   "id": "SS1",
+   "name": "Except your business",
+   "use": "AI knows everything, except your business. One question typed on across six apps, then the answer with its source.",
+   "photos": [
+    {
+     "who": "Wrote",
+     "url": "https://www.flickr.com/photos/wrote/2587195357"
+    },
+    {
+     "who": "Gilberto Taccari",
+     "url": "https://www.flickr.com/photos/hummyhummy/2659815920"
+    },
+    {
+     "who": "Bibliotheek Kortrijk",
+     "url": "https://www.flickr.com/photos/bibliotheekkortrijk/6553176339"
+    },
+    {
+     "who": "Brian Chow",
+     "url": "https://www.flickr.com/photos/free-stuff/14550034068"
+    },
+    {
+     "who": "COD Newsroom",
+     "url": "https://www.flickr.com/photos/codnewsroom/12210595235"
+    },
+    {
+     "who": "Paul Haahr",
+     "url": "https://www.flickr.com/photos/haahr/9378206442"
+    }
+   ],
+   "w": 1440.0,
+   "h": 1080.0,
+   "s": 14.8
+  },
+  {
+   "id": "one-question-4x3",
+   "name": "One question",
+   "use": "A whole product film: a question, the work behind the answer, what comes back, and the name. About 19 seconds.",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 1200.0,
+   "h": 900.0,
+   "s": 18.0
+  },
+  {
+   "id": "one-move-4x3",
+   "name": "One unbroken move",
+   "use": "A whole film with no cut in it. Every object turns into the next one. About 8 seconds.",
+   "photos": [],
+   "avoid": null,
+   "sound": null,
+   "loud": false,
+   "flash": false,
+   "w": 1200.0,
+   "h": 900.0,
+   "s": 8.366667
+  }
+ ]
+}

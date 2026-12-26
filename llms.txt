@@ -41,7 +41,9 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Devices and interface](https://docs.opalink.ai/pages/devices.txt): Apple's real parts, in Opalink's light.
 - [Film words](https://docs.opalink.ai/pages/filmwords.txt): 128 words for a brief, in plain language.
 - [Writing a brief](https://docs.opalink.ai/pages/brief.txt): Seven lines that save a week.
-- [Content](https://docs.opalink.ai/pages/content.txt): Coming soon.
+- [Films](https://docs.opalink.ai/pages/content.txt): Three finished films.
+- [Motion pieces](https://docs.opalink.ai/pages/pieces.txt): The pieces worth using. Each one has a picture, a drawing or a product in it. Open one to look closely, then step through the rest.
+- [Transitions](https://docs.opalink.ai/pages/transitions.txt): How one shot becomes the next, and when to use each.
 - [Accessibility](https://docs.opalink.ai/pages/access.txt): Calm design is only good if everyone can use it.
 - [Never do this](https://docs.opalink.ai/pages/never.txt): These do not belong in the brand. Give this list to any AI along with the brief.
 - [Prompts](https://docs.opalink.ai/pages/prompts.txt): Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.
