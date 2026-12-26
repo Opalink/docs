@@ -11,6 +11,8 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Design tokens](https://docs.opalink.ai/tokens.json)
 - [Tokens as CSS](https://docs.opalink.ai/tokens.css)
 - [Gradient code](https://docs.opalink.ai/opalink-gradient.js)
+- [Explainer drawings, styles](https://docs.opalink.ai/figures.css)
+- [Explainer drawings, code](https://docs.opalink.ai/figures.js)
 
 ## Pages
 
@@ -20,6 +22,7 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Audience and message](https://docs.opalink.ai/pages/message.txt): Who we speak to, and the one thing they should remember.
 - [Voice and copy](https://docs.opalink.ai/pages/voice.txt): Clear enough for a busy person to understand on the first read.
 - [Logo](https://docs.opalink.ai/pages/logo.txt): The word Opalink, set in Inter SemiBold with tight spacing.
+- [Email signature](https://docs.opalink.ai/pages/signature.txt): A small gradient square and four short lines.
 - [Colour](https://docs.opalink.ai/pages/colour.txt): White, near black purple, and the purples in between.
 - [Gradients](https://docs.opalink.ai/pages/gradients.txt): Light moving through purple, with fine grain. This is the signature of the brand.
 - [Typography](https://docs.opalink.ai/pages/type.txt): Inter, in two weights. A code font for code.
@@ -29,11 +32,16 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Website](https://docs.opalink.ai/pages/web.txt): One page. Few words. A light first screen and a dark ending.
 - [Mobile](https://docs.opalink.ai/pages/mobile.txt): Designed for the thumb, not shrunk from the desktop.
 - [Components](https://docs.opalink.ai/pages/components.txt): The parts that already exist. Reuse them before drawing a new one.
+- [Explainer drawings](https://docs.opalink.ai/pages/drawings.txt): Four ways to show a system in one look.
 - [App design](https://docs.opalink.ai/pages/app.txt): A starting point for the dashboard and any product screen. This section is a draft.
-- [Social](https://docs.opalink.ai/pages/social.txt): Every post is one thought in a quiet frame.
-- [Photography](https://docs.opalink.ai/pages/photo.txt): A draft direction. The final style is still open.
-- [Video](https://docs.opalink.ai/pages/video.txt): A draft direction. The final style is still open.
-- [Documents and decks](https://docs.opalink.ai/pages/documents.txt): Proposals, slides, one page summaries and email.
+- [Film look](https://docs.opalink.ai/pages/film.txt): Expensive because of what was left out.
+- [Words on screen](https://docs.opalink.ai/pages/screenwords.txt): Say it, or show it. Rarely both.
+- [Explainers](https://docs.opalink.ai/pages/explainers.txt): Show one costly problem going away.
+- [Sound](https://docs.opalink.ai/pages/sound.txt): Mostly quiet, so one sound means something.
+- [Devices and interface](https://docs.opalink.ai/pages/devices.txt): Apple's real parts, in Opalink's light.
+- [Film words](https://docs.opalink.ai/pages/filmwords.txt): 128 words for a brief, in plain language.
+- [Writing a brief](https://docs.opalink.ai/pages/brief.txt): Seven lines that save a week.
+- [Content](https://docs.opalink.ai/pages/content.txt): Coming soon.
 - [Accessibility](https://docs.opalink.ai/pages/access.txt): Calm design is only good if everyone can use it.
 - [Never do this](https://docs.opalink.ai/pages/never.txt): These do not belong in the brand. Give this list to any AI along with the brief.
 - [Prompts](https://docs.opalink.ai/pages/prompts.txt): Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.

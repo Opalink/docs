@@ -26,6 +26,14 @@
 - **MOTION-16 [DECIDED]** Scrolling back up plays it from right to left.
 - **MOTION-17 [BUILT]** One sweep takes 0.9 seconds.
 
+## Directing a sequence
+- **MOTION-18 [PROPOSED]** Every movement answers one question: what should the reader look at now?
+- **MOTION-19 [PROPOSED]** Light one thing and leave the rest quiet. In a row, one card is lit and the others wait.
+- **MOTION-20 [PROPOSED]** Words come out of a soft blur and settle. They do not bounce, spin or type themselves out letter by letter.
+- **MOTION-21 [PROPOSED]** The next scene grows out of the last: a button becomes the panel, a word becomes the heading.
+- **MOTION-22 [PROPOSED]** Hold the finished frame long enough to read it twice.
+- **MOTION-23 [PROPOSED]** A reader can always take over. Once they touch it, it stops moving by itself.
+
 ## Respect
-- **MOTION-18 [BUILT]** When someone asks their device for less motion, everything holds still and nothing is lost.
-- **MOTION-19 [BUILT]** Movement stops when it is off screen, to save battery.
+- **MOTION-24 [BUILT]** When someone asks their device for less motion, everything holds still and nothing is lost.
+- **MOTION-25 [BUILT]** Movement stops when it is off screen, to save battery.

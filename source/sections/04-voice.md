@@ -1,6 +1,8 @@
 # Voice and copy
 > Clear enough for a busy person to understand on the first read.
 
+{{swap}}
+
 ## Rules
 [D] Write as if Apple wrote it: intentional and clear.
 [D] Understandable beats clever. Do not squeeze a sentence until it turns into a slogan.
@@ -14,6 +16,26 @@
 [B] Australian English: organisation, colour, licence. Sentence case for every heading and button.
 [P] Short sentences, mostly under 16 words. Verbs before adjectives.
 [P] Say "we" for Opalink and "you" for the client.
+
+## Cutting the fluff
+[P] If a rival could put their name on the line, it says nothing. Rewrite it.
+[P] Name the thing. "Reads supplier statements" is stronger than "automates workflows".
+[P] Start with what the reader gets, then say how it works.
+[P] One problem, one promise and one action on a page. A second message weakens the first.
+[P] Read it aloud once. Where you stumble, cut.
+
+## Show the claim
+A claim is weaker than a view of the thing happening.
+
+| If you want to say | Show |
+|---|---|
+| It is faster | The old way and the new way, side by side |
+| It is easy | Someone new using it |
+| It is accurate | The answer beside its source |
+| It saves time | The clock on screen |
+| It stays under your control | The moment a person approves |
+
+This table is proposed. Every example has to be real.
 
 ## Words
 | Use | Avoid |

@@ -1,6 +1,8 @@
 # Colour
 > White, near black purple, and the purples in between.
 
+{{balance}}
+
 {{swatches}}
 
 ## How to use it

@@ -25,10 +25,12 @@ This table is proposed.
 ## Behaviour
 - **APP-08 [PROPOSED]** Every AI action shows what it read, what it suggests, and who approves it. This follows the website's promise that approvals stay with the client.
 - **APP-09 [PROPOSED]** Approve and reject are never the same colour or next to each other without space.
-- **APP-10 [PROPOSED]** Loading shows the shape of the content with a slow Panel shimmer, not a spinner.
-- **APP-11 [PROPOSED]** Empty screens say what will appear and give one button.
+- **APP-10 [PROPOSED]** While the AI works, a small dark tab says what it is reading or checking now. It never shows a spinner on its own.
+- **APP-11 [PROPOSED]** When a person is needed, the tab says so and stops.
+- **APP-12 [PROPOSED]** Loading shows the shape of the content with a slow Panel shimmer, not a spinner.
+- **APP-13 [PROPOSED]** Empty screens say what will appear and give one button.
 
 ## Still open
-- **APP-12 [OPEN]** Whether the app is light only, or also has a dark version.
-- **APP-13 [OPEN]** What the first screen of the dashboard has to answer.
-- **APP-14 [OPEN]** The final app icon.
+- **APP-14 [OPEN]** Whether the app is light only, or also has a dark version.
+- **APP-15 [OPEN]** What the first screen of the dashboard has to answer.
+- **APP-16 [OPEN]** The final app icon.

@@ -1,6 +1,12 @@
 # Website
 > One page. Few words. A light first screen and a dark ending.
 
+1. Promise: What the reader gets, in one line, with one button.
+2. Offer: What we build, in three short cards.
+3. Method: How it works, step by step, as they scroll.
+4. Reassurance: What stays under their control. The answer to the question they are already asking.
+5. Action: The same promise again, and one way to reach us.
+
 ## Structure
 - **WEB-01 [DECIDED]** The company website is one page. Do not add pages, menus or forms.
 - **WEB-02 [DECIDED]** The first screen is a headline and one small button, centred. Nothing else.
@@ -10,13 +16,20 @@
 - **WEB-06 [DECIDED]** The dark ending fills the last screen, with its words centred at the end of the scroll.
 - **WEB-07 [DECIDED]** No "back to top" link and no small text line at the bottom.
 
+## Flow
+- **WEB-08 [PROPOSED]** The first line gives the outcome for the reader. It never opens with who we are.
+- **WEB-09 [PROPOSED]** Each part answers the question the last one raised. If two parts can swap places, the order is wrong.
+- **WEB-10 [PROPOSED]** Put the proof beside the claim, not in a section of its own.
+- **WEB-11 [PROPOSED]** One action for the whole page. The button says what happens next.
+- **WEB-12 [PROPOSED]** When a film, post or email leads here, its last frame matches our first screen, in words and in look.
+
 ## Icons
-- **WEB-08 [DECIDED]** Icons are SVG and come from one set, so their weight matches.
-- **WEB-09 [BUILT]** The set is Remix Icon, 20 px, tinted with the text colour.
-- **WEB-10 [DECIDED]** They sit close together.
-- **WEB-11 [DECIDED]** Social links open in a new tab on computers, and in the app on phones.
+- **WEB-13 [DECIDED]** Icons are SVG and come from one set, so their weight matches.
+- **WEB-14 [BUILT]** The set is Remix Icon, 20 px, tinted with the text colour.
+- **WEB-15 [DECIDED]** They sit close together.
+- **WEB-16 [DECIDED]** Social links open in a new tab on computers, and in the app on phones.
 
 ## Quality
-- **WEB-12 [BUILT]** No trackers, no outside scripts, fonts served from our own domain.
-- **WEB-13 [PROPOSED]** The page reaches a usable first screen in under two seconds on a normal phone connection.
-- **WEB-14 [PROPOSED]** Any new page, such as a landing page for one client, uses the same five parts and the same order.
+- **WEB-17 [BUILT]** No trackers, no outside scripts, fonts served from our own domain.
+- **WEB-18 [PROPOSED]** The page reaches a usable first screen in under two seconds on a normal phone connection.
+- **WEB-19 [PROPOSED]** Any new page, such as a landing page for one client, uses the same five parts and the same order.

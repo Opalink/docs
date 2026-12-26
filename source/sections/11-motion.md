@@ -1,6 +1,8 @@
 # Motion and hover
 > Smooth, slow to stop, and never showing off.
 
+{{curve}}
+
 ## Character
 [D] Scrolling is smooth.
 [D] A button never throws the page to the bottom. The view fades out and in instead.
@@ -25,6 +27,14 @@
 [D] Bloom sweeps across the key words from left to right, one phrase at a time.
 [D] Scrolling back up plays it from right to left.
 [B] One sweep takes 0.9 seconds.
+
+## Directing a sequence
+[P] Every movement answers one question: what should the reader look at now?
+[P] Light one thing and leave the rest quiet. In a row, one card is lit and the others wait.
+[P] Words come out of a soft blur and settle. They do not bounce, spin or type themselves out letter by letter.
+[P] The next scene grows out of the last: a button becomes the panel, a word becomes the heading.
+[P] Hold the finished frame long enough to read it twice.
+[P] A reader can always take over. Once they touch it, it stops moving by itself.
 
 ## Respect
 [B] When someone asks their device for less motion, everything holds still and nothing is lost.

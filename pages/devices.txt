@@ -1,0 +1,15 @@
+# Devices and interface
+> Apple's real parts, in Opalink's light.
+
+## Rules
+- **DEVICES-01 [DECIDED]** Use Apple's official device frames and interface parts where we can. Never draw an iPhone by hand.
+- **DEVICES-02 [DECIDED]** Use Apple emoji, not the Windows set.
+- **DEVICES-03 [DECIDED]** The result looks like Opalink and like Apple at the same time.
+- **DEVICES-04 [DECIDED]** A matte screen, a shine or a glimmer across the glass is the right kind of detail.
+- **DEVICES-05 [PROPOSED]** One device in a frame, straight on or turned a little. No floating crowd of phones.
+- **DEVICES-06 [PROPOSED]** Opalink's colours light the scene around the device. The frame keeps its real colour.
+- **DEVICES-07 [PROPOSED]** The screen shows one task, large enough to read.
+- **DEVICES-08 [PROPOSED]** Check Apple's current terms before a device goes into an advert.
+
+## Still open
+- **DEVICES-09 [OPEN]** Which device models and angles to keep as the standard set.

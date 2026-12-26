@@ -1,7 +1,7 @@
 # Layout and spacing
 > One centred grid. A lot of air. No lines.
 
-{{spacing}}
+{{thirds}}
 
 ## White space
 [D] Leave more space than feels necessary, most of all on desktop.
@@ -23,5 +23,16 @@
 [D] Follow best practice for margins everywhere, not only where it was pointed out.
 [D] Balance by eye. A centred heading can sit slightly high if it feels better.
 
+## Editorial pages
+For documents, long pages and this site.
+
+[P] Headings sit in the first third and the reading sits in the other two. The gap under a heading stays empty.
+[P] Each page opens with one large picture that shows its idea. The words come after.
+[P] Mark the exception, not the rule. If most items are the same kind, only the different one gets a label.
+[P] Use a big jump in scale once: a large picture beside small type, with nothing in between.
+[P] A page ends by opening the next one.
+
 ## Spacing steps
+{{spacing}}
+
 Use only these steps: 8, 16, 20, 24, 32, 48, 80, 128, 136, 192. If a gap is not one of these, it needs a reason.

@@ -1,0 +1,39 @@
+# Film look
+> Expensive because of what was left out.
+
+If someone notices the effect before the point, the effect is wrong.
+
+## Story
+- **FILM-01 [DECIDED]** Every film tells a story, horizontal ones most of all.
+- **FILM-02 [PROPOSED]** Write it as one sentence first: a problem, a turn and a last line. An effect stays only if it carries that sentence.
+- **FILM-03 [DECIDED]** It looks edited by a creative director, never over edited.
+
+## Two formats
+- **FILM-04 [DECIDED]** Horizontal is 4:3, filmed on a good camera. It is cinematic, with small captions.
+- **FILM-05 [DECIDED]** Horizontal framing follows thirds and the golden ratio.
+- **FILM-06 [DECIDED]** Vertical is filmed on a phone and feels real.
+- **FILM-07 [PROPOSED]** Vertical is 9:16. Horizontal is a little under half of what we post.
+
+## Style
+- **FILM-08 [DECIDED]** Take two or three effects for each film. The next film gets a different mix.
+- **FILM-09 [PROPOSED]** That means one finish, one way for words to move and one way for pictures to arrive.
+- **FILM-10 [DECIDED]** Old texture belongs beside modern layout: ink, paper, halftone dots or old film next to clean Inter and white space.
+- **FILM-11 [PROPOSED]** Textured footage can run at 6 to 10 pictures a second. Type, glass and light stay smooth.
+
+## One lens
+- **FILM-12 [DECIDED]** Every film shares one finish, so all of them feel related: soft bloom, colours that part slightly at the edges, and a trace of old film.
+- **FILM-13 [DECIDED]** Grain is barely visible and one pixel fine. Heavy grain falls apart when it is compressed.
+- **FILM-14 [PROPOSED]** The finish goes on last, over everything. If someone notices it, it is too strong.
+
+## Colour and light
+- **FILM-15 [DECIDED]** Film colours come from the website: midnight, plum, violet, dusty rose, warm peach and lilac grey.
+- **FILM-16 [DECIDED]** No candy pink, bright blue or cream.
+- **FILM-17 [DECIDED]** The gradient is already moving when it arrives, and it fills the screen.
+- **FILM-18 [DECIDED]** A film ends on the gradient with the Opalink name.
+- **FILM-19 [PROPOSED]** Keep the gradient off small things. Buttons, ticks and tiles in a film are plain ink.
+- **FILM-20 [DECIDED]** Glass is quiet. The coloured edge is very subtle.
+
+## Pace
+- **FILM-21 [DECIDED]** The pace is fast.
+- **FILM-22 [PROPOSED]** Speed comes from short sentences and clean cuts, not from extra animation.
+- **FILM-23 [PROPOSED]** After a loud moment, hold a still one.

@@ -1,6 +1,8 @@
 # Philosophy
 > Seamless, simple and quietly technical.
 
+{{remove}}
+
 Opalink builds systems that sit inside serious companies. The brand should feel the same way: calm on the surface, exact underneath. The page is mostly empty. The one or two things on it are made extremely well.
 
 ## Principles

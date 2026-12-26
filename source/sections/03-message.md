@@ -1,6 +1,8 @@
 # Audience and message
 > Who we speak to, and the one thing they should remember.
 
+{{loop}}
+
 ## Who it is for
 [D] Large companies: conglomerates and multinationals that need their own AI infrastructure.
 [D] Speak of clients in the plural.

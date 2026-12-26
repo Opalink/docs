@@ -1,6 +1,13 @@
 # Voice and copy
 > Clear enough for a busy person to understand on the first read.
 
+| Vague | Clear |
+|---|---|
+| Leverage cutting-edge AI | AI that runs in your own systems |
+| Unlock your true potential | Start with one costly problem |
+| Seamless end-to-end solutions | Connect finance and operations |
+| Supercharge your workforce | Train your people to run it |
+
 ## Rules
 - **VOICE-01 [DECIDED]** Write as if Apple wrote it: intentional and clear.
 - **VOICE-02 [DECIDED]** Understandable beats clever. Do not squeeze a sentence until it turns into a slogan.
@@ -14,6 +21,26 @@
 - **VOICE-10 [BUILT]** Australian English: organisation, colour, licence. Sentence case for every heading and button.
 - **VOICE-11 [PROPOSED]** Short sentences, mostly under 16 words. Verbs before adjectives.
 - **VOICE-12 [PROPOSED]** Say "we" for Opalink and "you" for the client.
+
+## Cutting the fluff
+- **VOICE-13 [PROPOSED]** If a rival could put their name on the line, it says nothing. Rewrite it.
+- **VOICE-14 [PROPOSED]** Name the thing. "Reads supplier statements" is stronger than "automates workflows".
+- **VOICE-15 [PROPOSED]** Start with what the reader gets, then say how it works.
+- **VOICE-16 [PROPOSED]** One problem, one promise and one action on a page. A second message weakens the first.
+- **VOICE-17 [PROPOSED]** Read it aloud once. Where you stumble, cut.
+
+## Show the claim
+A claim is weaker than a view of the thing happening.
+
+| If you want to say | Show |
+|---|---|
+| It is faster | The old way and the new way, side by side |
+| It is easy | Someone new using it |
+| It is accurate | The answer beside its source |
+| It saves time | The clock on screen |
+| It stays under your control | The moment a person approves |
+
+This table is proposed. Every example has to be real.
 
 ## Words
 | Use | Avoid |
@@ -29,11 +56,11 @@ This table is proposed. The left column comes from the live website.
 ## Emphasis
 Emphasis is a tool for one or two words. It tells the eye what the sentence is about.
 
-- **VOICE-13 [DECIDED]** Highlight one to three key words in a line. Choose quality over quantity.
-- **VOICE-14 [DECIDED]** In a headline, highlight one word or one short phrase.
-- **VOICE-15 [DECIDED]** Highlight the strength, such as "Private AI".
-- **VOICE-16 [DECIDED]** The highlight is the Bloom gradient and nothing else. See [Gradients](#gradients).
-- **VOICE-17 [PROPOSED]** Never use bold, italics, capitals, underlines or exclamation marks to add weight inside a sentence.
+- **VOICE-18 [DECIDED]** Highlight one to three key words in a line. Choose quality over quantity.
+- **VOICE-19 [DECIDED]** In a headline, highlight one word or one short phrase.
+- **VOICE-20 [DECIDED]** Highlight the strength, such as "Private AI".
+- **VOICE-21 [DECIDED]** The highlight is the Bloom gradient and nothing else. See [Gradients](#gradients).
+- **VOICE-22 [PROPOSED]** Never use bold, italics, capitals, underlines or exclamation marks to add weight inside a sentence.
 
 Example, right: **Private AI** highlighted in "Private AI for large organisations". Example, wrong: "your data" highlighted in "Built where your data already lives".
 

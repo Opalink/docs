@@ -3,7 +3,7 @@
 
 [X] Horizontal lines and dividers.
 [X] Underlines on hover.
-[X] ASCII, grid and square textures.
+[X] ASCII, grid and square textures on websites and apps.
 [X] Pixelated, blocky or speckled gradients.
 [X] A strip of coloured light across words.
 [X] Black sides on highlighted words.

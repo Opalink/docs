@@ -1,6 +1,8 @@
 # Audience and message
 > Who we speak to, and the one thing they should remember.
 
+Example of the Loop drawing. Middle: one costly problem. Around it: find it, build small, expand, hand over.
+
 ## Who it is for
 - **MESSAGE-01 [DECIDED]** Large companies: conglomerates and multinationals that need their own AI infrastructure.
 - **MESSAGE-02 [DECIDED]** Speak of clients in the plural.

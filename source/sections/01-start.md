@@ -3,8 +3,10 @@
 
 {{hero}}
 
+{{parts}}
+
 ## How to read a rule
-Every rule carries one of five marks, so nobody mistakes an idea for a decision.
+A rule with no word beside it is fixed. Two words tell you when it is not. The files for AI tools carry all five marks.
 
 | Mark | Meaning | What to do |
 |---|---|---|

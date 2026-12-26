@@ -17,6 +17,8 @@ Opalink builds private AI infrastructure for large companies. The brand is seaml
 - As clear as Apple. Understandable, not punchy. Australian English, sentence case.
 - Highlight one to three words. Highlight a strength, such as Private AI.
 - Say what is included, never what is not. No invented facts, clients, numbers or quotes.
+- Give the reader one problem, one promise and one action. Show a claim instead of stating it.
+- Films: 4:3 horizontal or phone vertical, fast cuts, two or three effects, barely visible grain, no music, and an ending on the gradient with the Opalink name.
 
 **Never**
 - Horizontal lines or dividers, tiny labels above headings, underlines on hover, em dashes, emoji.
@@ -24,6 +26,7 @@ Opalink builds private AI infrastructure for large companies. The brand is seaml
 - Circles behind icons, plain round corners, light outside a button, fast automatic scrolling, clutter.
 
 **Still open, so ask**
-- Photo style, video style, dark version of the app.
+- Social posts, photography, video, proposals and slides. These rules are coming soon.
+- Dark version of the app.
 
 The full system is at https://docs.opalink.ai/opalink-brand.txt

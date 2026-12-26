@@ -3,6 +3,8 @@
 
 {{app}}
 
+{{working}}
+
 ## Carried over from the brand
 [P] White page, Ink text, Inter in two weights, continuous corners, no lines.
 [P] Gradient appears once per screen at most: behind the most important number or on an empty state. Never behind a table.
@@ -27,6 +29,8 @@ This table is proposed.
 ## Behaviour
 [P] Every AI action shows what it read, what it suggests, and who approves it. This follows the website's promise that approvals stay with the client.
 [P] Approve and reject are never the same colour or next to each other without space.
+[P] While the AI works, a small dark tab says what it is reading or checking now. It never shows a spinner on its own.
+[P] When a person is needed, the tab says so and stops.
 [P] Loading shows the shape of the content with a slow Panel shimmer, not a spinner.
 [P] Empty screens say what will appear and give one button.
 
