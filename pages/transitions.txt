@@ -3,21 +3,7 @@
 
 ### Transitions
 - TR1 One card, every layout: Showing that one story, product or answer works everywhere. The whole run is a short film by itself. Keep in mind: Needs at least four real pictures. Sound: A soft pop as each card lands and a slide each time the layout changes.
-- TR2 Through the monitor: The strongest change here. Going from the real world into software, or opening the main point. Keep in mind: Once a film. It is too rich to repeat. Sound: A short flicker, then a long pull that peaks as the bars close.
-- TR7 Punched hole: Opening the main part of a film. The next picture is already behind the hole. Keep in mind: Needs a clear subject near the middle of the next picture. Sound: A pass, a dull punch, then the opening.
-- TR11 Torn in two: Something ends or breaks: a plan, a contract, an old way of working. Keep in mind: Never on a person’s face. Sound: Paper, then a pass as the halves leave.
-- TR12 Thrown away: Dropping an idea before showing the better one. Keep in mind: Never on a customer’s own work. Sound: Paper twice, then a quick throw.
-- TR10 Open shutter: Time passing, or speed. Best from one city or road to another. Keep in mind: Weak on pale, empty pictures. Sound: A long pull that peaks at the white frame.
 - TR5 Turned into print: Real life becoming a story. Good going into old footage, or out of it. Keep in mind: Do not use it twice in a film. Sound: A quick run of clicks, one for each plate.
-- TR8 End of the reel: A new chapter, or a jump back in time. Keep in mind: Not between two shots of the same moment. Sound: A film reel spinning, with a clack at each end.
-- TR9 Light in the camera: A quick lift between two shots of the same place or idea. Keep in mind: Keep it under a second, and never over words. Sound: One short, bright flicker.
-- TR4 Folding panels: A clean change between two calm shots, or into the Opalink name. Keep in mind: Weak when the picture is already symmetrical. Sound: One soft pass that peaks at the fold.
-- TR3 Lost signal: Something is missing, late or misheard. Also good between two short lines of type. Keep in mind: Not under a caption. Sound: One digital flicker.
-- TR6 Ink in a fold: A turn in the story, when the mood changes. Keep in mind: Too strong for a plain change of topic. Sound: One long, deep pass that peaks as the page opens.
-- TR13 Across the sheet: Three or more pictures that belong together: places, people, steps. Keep in mind: Not for one single cut. Sound: Two slides, one for each move of the camera.
-- TR14 Painted over: Covering something wrong with something right. Keep in mind: Leave out of serious or legal topics. Sound: Four short brush passes.
-- TR15 Half discs: A calm change of subject in an explainer, or before a number. Keep in mind: Not next to another round shape. Sound: A pass in, then a soft opening.
-- TR16 Blink: Right on a beat, when the film speeds up. Keep in mind: Once or twice a film. Flashing is hard on some eyes. Sound: One short digital flicker.
 
 ## Choosing one
 - **TRANSITIONS-01 [PROPOSED]** A plain cut is the default. A transition has to say something: time has passed, this became that, or here is the answer.
