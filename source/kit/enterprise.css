@@ -1,0 +1,27 @@
+/* The Opalink Enterprise section only. Everything here starts with .ent- so it can't touch other pages. */
+.ent-shot{margin:8px 0 32px}.ent-shot a{display:block;border-radius:20px}.ent-shot img{height:auto;border-radius:20px;box-shadow:0 1px 1px rgba(40,12,60,.05),0 2px 8px -1px rgba(40,12,60,.14)}
+.ent-app{white-space:nowrap}.ent-logo{display:inline-block;width:16px;height:16px;object-fit:contain;vertical-align:-3px;margin-right:6px}
+article [id^=ent]{scroll-margin-top:88px}
+.ent-flow{margin:0 0 64px}
+.ent-flow ol{display:flex;gap:32px;align-items:flex-start}
+.ent-flow li{flex:1;position:relative}
+.ent-flow li:not(:last-child)>.ent-card::after{content:"";position:absolute;left:calc(100% + 5px);top:63px;width:21px;height:10px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 10' fill='none' stroke='%23170a20' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 5h18M15 1l4 4-4 4'/%3E%3C/svg%3E")}
+.ent-card{min-height:136px;padding:16px;border-radius:20px;background:#fff;border:1px solid #ddd0ea}
+.ent-flow li>.ent-card{box-shadow:0 1px 1px rgba(40,12,60,.05),0 2px 8px -1px rgba(40,12,60,.1)}
+.ent-card small{display:block;font-size:12px;line-height:18px;color:var(--op-grey)}.ent-card b{display:block;font-weight:600;letter-spacing:-.035em;line-height:19px;margin:2px 0 10px;text-wrap:balance}
+.ent-card span{display:inline-flex;align-items:center;margin:0 4px 4px 0;padding:3px 9px;border-radius:99px;background:#f1eaf8;color:#503091;font-size:11.5px;line-height:17px}.ent-card .ent-logo{width:13px;height:13px;margin-right:5px;vertical-align:0}
+.ent-card.end{background:#000;border-color:#000;color:#fff}.ent-card.end small{color:#cfc3d4}
+.ent-side{position:relative;padding-top:64px}.ent-side::before{content:"";position:absolute;left:15px;top:4px;width:10px;height:54px;background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 10 54' fill='none' stroke='%23a79bb0' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M5 1v51M1 48l4 4 4-4'/%3E%3C/svg%3E")}
+.ent-side em{position:absolute;left:34px;right:0;top:12px;height:38px;display:flex;align-items:center;font-style:normal;font-size:12px;line-height:16px;color:var(--op-grey)}
+.ent-side .ent-card{background:#f7f3fb;border-color:#ece3f5;min-height:0}.ent-side .ent-card span{background:#fff}
+.ent-card.person,.ent-side .ent-card.person{border:1.5px dashed #170a20}
+.ent-find{position:relative;max-width:560px;margin:0 0 64px}.ent-find label{display:block;font-weight:600;letter-spacing:-.03em;margin-bottom:8px}
+.ent-find input{width:100%;border:0;border-radius:18px;padding:13px 18px;background:var(--op-panel);color:inherit;font:400 16px/22px var(--op-font);-webkit-appearance:none;appearance:none}
+.ent-found a{display:block;padding:12px 18px;border-radius:18px;font-weight:400;letter-spacing:0;color:inherit}.ent-found a b{display:block;font-weight:600;letter-spacing:-.03em}.ent-found a span,.ent-found p{color:var(--op-grey);font-size:13px;line-height:20px}.ent-found p{padding:12px 18px}.ent-found:not(:empty){margin-top:8px}.ent-found mark{background:none;color:#5b3f74;font-weight:600}
+@media(hover:hover) and (pointer:fine){.ent-found a:hover{background:var(--op-panel)}}
+@media(max-width:900px){
+.ent-flow ol{flex-direction:column;gap:32px;align-items:stretch}.ent-card{min-height:0}
+.ent-flow li:not(:last-child)::after{content:"";position:absolute;left:20px;top:calc(100% + 11px);width:21px;height:10px;transform:rotate(90deg);background:no-repeat center/contain url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 21 10' fill='none' stroke='%23170a20' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M1 5h18M15 1l4 4-4 4'/%3E%3C/svg%3E")}
+.ent-flow li:not(:last-child)>.ent-card::after{display:none}
+.ent-side{margin-left:40px;padding-top:44px}.ent-side::before{top:6px;height:32px}.ent-side em{top:3px}}
+#entbuild .term pre{max-height:none}
