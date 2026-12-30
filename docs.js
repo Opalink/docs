@@ -8,7 +8,7 @@
     if (!page) return;
     pages.forEach(p => (p.hidden = p !== page));
     $("#nav a").forEach(a => a.getAttribute("href") === "#" + page.id ? a.setAttribute("aria-current", "page") : a.removeAttribute("aria-current"));
-    document.title = (page.id === "start" ? "" : page.querySelector("h1").textContent + " | ") + "Opalink brand system";
+    document.title = (page.id === "start" || page.id === "enterprise" ? "" : page.querySelector("h1").textContent + " | ") + (page.id.startsWith("ent") ? "Opalink Enterprise" : "Opalink brand system");
     close();
     if (el && el !== page) el.scrollIntoView({ block: "center" }); else scrollTo(0, 0);
     window.OpalinkGradient && OpalinkGradient.scan(page);

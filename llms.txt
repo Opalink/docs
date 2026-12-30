@@ -49,3 +49,24 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Prompts](https://docs.opalink.ai/pages/prompts.txt): Paste one of these and fill the brackets. If your tool cannot open links, attach the file instead.
 - [Post maker](https://docs.opalink.ai/pages/maker.txt): Type a headline, pick a look, save the picture.
 - [Still open](https://docs.opalink.ai/pages/open.txt): Choices that are not final yet.
+
+## Opalink Enterprise
+
+- [Every page in one file](https://docs.opalink.ai/opalink-enterprise.txt)
+- [Opalink Enterprise](https://docs.opalink.ai/pages/enterprise.txt): One place for your people to ask, find and get work done, using what your company already knows.
+- [Get started](https://docs.opalink.ai/pages/entstart.txt): From signing in to your first useful answer, in about ten minutes.
+- [Chat](https://docs.opalink.ai/pages/entchat.txt): Ask in plain words. Opalink finds what it needs, answers, and shows where it came from.
+- [Projects](https://docs.opalink.ai/pages/entprojects.txt): One place for a piece of work: a shared chat, its files, and pages your team keeps together.
+- [Automations](https://docs.opalink.ai/pages/entauto.txt): Give Opalink a job and a time. It does it, and leaves the answer in a new chat.
+- [Skills](https://docs.opalink.ai/pages/entskills.txt): A skill teaches Opalink one job, done the way your company does it.
+- [Agents](https://docs.opalink.ai/pages/entagents.txt): A helper with its own instructions, knowledge and tools, ready for one kind of work.
+- [Apps](https://docs.opalink.ai/pages/entapps.txt): Connect the tools you already use, so chat can look things up and get things done in them.
+- [Settings and feedback](https://docs.opalink.ai/pages/entsettings.txt): Make Opalink answer your way, and tell us when something isn’t right.
+- [Set up your company](https://docs.opalink.ai/pages/entadmin.txt): For admins: the order to do things in, then people, departments, usage and feedback.
+- [Company knowledge](https://docs.opalink.ai/pages/entknow.txt): Connect the places your work already lives, so answers come from your own documents.
+- [AI models and chat](https://docs.opalink.ai/pages/entmodels.txt): Choose which AI answers, what it may use, and how it should talk about your company.
+- [Integrations and bots](https://docs.opalink.ai/pages/enttools.txt): For admins: add an app once, choose who gets it, and decide what it may do.
+- [Security and privacy](https://docs.opalink.ai/pages/entsecurity.txt): What stays with you, what leaves, and what to check before you invite people.
+- [Install and update](https://docs.opalink.ai/pages/entinstall.txt): Put Opalink Enterprise on a computer or a server with one command.
+- [Build on it](https://docs.opalink.ai/pages/entbuild.txt): For developers: how the code fits together, and how to add a page of your own.
+- [Fix a problem](https://docs.opalink.ai/pages/enthelp.txt): What you might see, why it happens, and what to do about it.
