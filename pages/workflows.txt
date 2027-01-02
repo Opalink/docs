@@ -1,0 +1,88 @@
+# Workflows
+> The exact steps, from what comes in to what comes out.
+
+Example, an invoice from arrival to ready to pay. A made-up company.
+
+1. Start: email, supplier form or scanned post.
+2. Reads the invoice (Gmail, within 1 minute). If it is not an invoice: ignored, nothing saved (ending).
+3. Finds the order (SharePoint). If there is no order: asks the buyer (Teams). If no reply in 2 days: goes to accounts (handoff to a person).
+4. Checks every price (price list). If a price is different: asks the supplier (Gmail). Once it is fixed: back to step 5.
+5. Manager approves (Teams). If the manager says no: returned with a reason (ending).
+6. Finish: ready to pay.
+
+## The four cards
+| Card | Means |
+|---|---|
+| Solid Ink, white text | Where it starts, and the result it reaches |
+| White, thin outline | A step on the main row |
+| Lavender | A side path, for when something is different |
+| White, dashed Ink outline | It ends here, or is handed to a person or another workflow |
+
+## How to read one
+- **WORKFLOWS-01 [DECIDED]** One main row, read from left to right. It shows what happens when everything goes well.
+- **WORKFLOWS-02 [DECIDED]** The first card is marked "Start here", so nobody has to look for the beginning.
+- **WORKFLOWS-03 [DECIDED]** The result is a solid card. It names what the person gets, such as "Ready to pay".
+- **WORKFLOWS-04 [DECIDED]** Side paths sit above or below the step they leave from. Each grey arrow has a short label that starts with "If".
+- **WORKFLOWS-05 [DECIDED]** A dashed card means it ends here, or a person or another workflow takes over.
+- **WORKFLOWS-06 [PROPOSED]** If there are several ways in, put them in the first card and join them into one arrow.
+- **WORKFLOWS-07 [PROPOSED]** If a side path comes back, its arrow lands on the step where the work carries on.
+
+## On each card
+- **WORKFLOWS-08 [DECIDED]** A small grey caption, a bold action of two to four words, and a small tag with the tool.
+- **WORKFLOWS-09 [DECIDED]** Start the action with a plain verb, such as "Finds the order".
+- **WORKFLOWS-10 [DECIDED]** Show the logo beside the tool name when the tool has one.
+- **WORKFLOWS-11 [DECIDED]** No step numbers and no long explanations.
+- **WORKFLOWS-12 [PROPOSED]** Use the caption for the time or the detail, such as "Within 1 minute".
+- **WORKFLOWS-13 [PROPOSED]** When a person decides, say so on the card.
+
+## When steps wait for a reply
+Put the day in the caption. Use one dashed bracket for something that can happen during several steps.
+
+Example, chasing a certificate. Start: it runs out in 30 days. Day 1 sends a reminder, day 3 sends a text, day 6 calls the supplier, day 10 goes to the site manager (handoff). If it arrives at any point: files it and stops.
+
+## Done when
+Every workflow ends with a short list of tests. The work is finished when all of them pass.
+
+- [ ] A test invoice by email, form and scanned post is read each time
+- [ ] A test message that is not an invoice is ignored
+- [ ] A test invoice with a wrong price sends a query to the supplier
+- [ ] A test invoice with no order reaches a person after 2 days
+- [ ] Nothing is marked ready to pay until a manager approves it
+
+- **WORKFLOWS-14 [PROPOSED]** Write four or five tests that anyone can run with a made-up example.
+- **WORKFLOWS-15 [PROPOSED]** Test the side paths too, not only the main row.
+- **WORKFLOWS-16 [PROPOSED]** The list has open boxes and space between the lines. No dividers.
+
+## Size
+- **WORKFLOWS-17 [PROPOSED]** Six cards at most on the main row. A longer job becomes two workflows, and the first one ends by naming the second.
+- **WORKFLOWS-18 [PROPOSED]** One workflow on a page, with a title, a short summary, the drawing and the list.
+- **WORKFLOWS-19 [PROPOSED]** Labels never touch a card or cross an arrow.
+- **WORKFLOWS-20 [PROPOSED]** On a phone the row turns into one column, and side paths sit under their step.
+
+## Workflow or explainer
+| Show this | Use |
+|---|---|
+| The idea, to someone new | An [explainer drawing](drawings.txt) |
+| The exact steps, to the people who will use it | A workflow |
+| A proposal | An explainer drawing first, then the workflows |
+
+## Use the code
+Put this in the page after the [Setup](setup.txt) step. The styles are in `figures.css`. Add `side`, `end` or `solid` to a `step` to change the card, and `up` or `down` to place a side path. For fewer than six steps, set `--cols` on the figure.
+
+```html
+<figure class="workflow" style="--cols:3">
+  <ol>
+    <li>
+      <div class="step solid"><span class="here">Start here</span><b>Invoice arrives</b></div>
+    </li>
+    <li>
+      <div class="step"><small>Order and delivery</small><b>Finds the order</b><span class="tool">SharePoint</span></div>
+      <div class="down">
+        <p class="if">If there is no order</p>
+        <div class="step side"><b>Asks the buyer</b></div>
+      </div>
+    </li>
+    <li><div class="step solid"><b>Ready to pay</b></div></li>
+  </ol>
+</figure>
+```

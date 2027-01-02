@@ -32,7 +32,8 @@ Rules marked DECIDED or BUILT are fixed: follow them. PROPOSED means a suggestio
 - [Website](https://docs.opalink.ai/pages/web.txt): One page. Few words. A light first screen and a dark ending.
 - [Mobile](https://docs.opalink.ai/pages/mobile.txt): Designed for the thumb, not shrunk from the desktop.
 - [Components](https://docs.opalink.ai/pages/components.txt): The parts that already exist. Reuse them before drawing a new one.
-- [Explainer drawings](https://docs.opalink.ai/pages/drawings.txt): Four ways to show a system in one look.
+- [Explainer drawings](https://docs.opalink.ai/pages/drawings.txt): Eight ways to show a system in one look.
+- [Workflows](https://docs.opalink.ai/pages/workflows.txt): The exact steps, from what comes in to what comes out.
 - [App design](https://docs.opalink.ai/pages/app.txt): A starting point for the dashboard and any product screen. This section is a draft.
 - [Film look](https://docs.opalink.ai/pages/film.txt): Expensive because of what was left out.
 - [Words on screen](https://docs.opalink.ai/pages/screenwords.txt): Say it, or show it. Rarely both.

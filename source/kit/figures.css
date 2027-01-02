@@ -128,3 +128,89 @@
 .caption .f i{position:absolute;left:calc(66.6% - 55px);top:calc(38.2% - 50px);width:110px;height:110px;border-radius:50%;background:radial-gradient(circle at 36% 28%,#fff,#e0dbe2 46%,#a79bb0);box-shadow:0 24px 40px -14px rgba(52,20,72,.5);transition:opacity .8s var(--op-ease)}.caption .f:not(:has(.c1.on)) i{opacity:0}
 .strip ol{transition:transform .8s var(--op-ease)}
 @media(max-width:700px){.strip ol{transform:translateX(calc((2 - var(--i,0))*62px))}}
+
+/* Flow: many inputs, one agent, one result. Strands are drawn by figures.js */
+.show>canvas.strands,.show canvas.strands{pointer-events:none}
+.flow{background:#fff;grid-template-columns:130px 1fr 132px 120px 130px;min-height:460px;padding:24px 20px;overflow:visible}
+.flow ul{display:grid;gap:36px;position:relative}.flow li{font-size:13px;line-height:20px;color:var(--op-grey)}.flow li.on{color:#6a4db5;font-weight:600;letter-spacing:-.03em}
+.flow .agent{grid-column:3;position:relative;aspect-ratio:1;border-radius:32px;overflow:hidden;background:var(--op-night);color:#fff;display:grid;place-content:center;text-align:center;box-shadow:0 1px 1px rgba(23,10,32,.16),0 24px 40px -18px rgba(52,0,76,.55)}
+.flow .agent::after{content:"";position:absolute;inset:0;border-radius:inherit;corner-shape:inherit;box-shadow:inset 0 1px 1px rgba(255,255,255,.4),inset 0 0 12px rgba(207,195,212,.22)}
+.flow .agent>:not(canvas){position:relative}.flow .agent img{width:26px;margin:0 auto 8px}
+.flow b,.marked b,.stream b{display:block;font-weight:600;letter-spacing:-.035em}.flow .agent span{font-size:12px;line-height:18px;color:var(--op-night-text)}
+.flow .out{grid-column:5;position:relative}.flow .out span{display:block;font-size:13px;line-height:20px;color:var(--op-grey)}
+
+/* Marked-up document: each finding runs back to the words it came from */
+.marked{background:var(--op-night);color:#fff;grid-template-columns:1.15fr 1fr;gap:96px;padding:32px 40px 32px 32px}
+.marked .paper{position:relative;background:#fff;color:var(--op-ink);border-radius:14px;padding:28px 28px 32px;font-size:12px;line-height:19px}
+.marked .paper h4{margin:0 0 16px;font:600 15px/20px var(--op-font);letter-spacing:-.05em}.marked .paper b{margin-top:12px}.marked .paper p{margin:0;max-width:none;color:#4b4452}
+.marked mark{background:#e3d9f5;color:var(--op-ink);border-radius:4px;padding:1px 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+.marked ul{position:relative;display:grid;gap:32px}.marked li{position:relative;padding-left:20px;font-size:13px;line-height:20px;color:var(--op-night-text)}.marked li b{color:#fff;font-size:14px}
+.marked li::before{content:"";position:absolute;left:0;top:7px;width:7px;height:7px;border-radius:50%;background:#fff;box-shadow:0 0 10px #b07ac8}
+
+.marked>canvas:first-child{opacity:.6}
+
+/* Company brain: every point is a document, every line is a link */
+.brain{background:var(--op-deep);min-height:600px;color:#fff}
+.brain span{position:absolute;transform:translate(-50%,8px);font:600 13px/18px var(--op-font);letter-spacing:-.03em;text-shadow:0 0 8px #0b050f,0 0 3px #0b050f}
+
+/* Stream: one process running past, with the gains falling out of it */
+.stream{background:#fff;min-height:460px;overflow:visible;align-content:space-between;padding:20px 0;box-shadow:none}
+.stream ol{position:relative;display:grid;grid-auto-flow:column;grid-auto-columns:1fr;text-align:center}.stream ol:last-child{padding:0 9%}
+.stream ol:last-child b{color:#6a4db5}.stream ol span{display:block;font-size:12px;line-height:18px;color:var(--op-grey)}
+
+/* Workflow: the exact steps. One row, read left to right. Stacks into one column when narrow. */
+.workflow{--gap:28px;--line:#a79bb0;container-type:inline-size;margin:0 0 20px;padding:0 1px}
+.workflow>ol{display:grid;grid-template-columns:repeat(var(--cols,6),minmax(0,1fr));grid-template-rows:auto auto auto;column-gap:var(--gap)}
+.workflow>ol>li{display:grid;grid-row:1/4;grid-template-rows:subgrid;position:relative}
+.workflow>ol>li:nth-child(1){grid-column:1}.workflow>ol>li:nth-child(2){grid-column:2}.workflow>ol>li:nth-child(3){grid-column:3}.workflow>ol>li:nth-child(4){grid-column:4}.workflow>ol>li:nth-child(5){grid-column:5}.workflow>ol>li:nth-child(6){grid-column:6}
+.step{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:4px;min-height:76px;padding:12px 8px;text-align:center;border-radius:18px;background:#fff;box-shadow:inset 0 0 0 1px #cfc3d4,0 1px 2px rgba(40,12,60,.06)}
+.step small{font:400 11px/15px var(--op-font);color:var(--op-grey)}.step b{font:600 13px/17px var(--op-font);letter-spacing:-.035em;text-wrap:balance}
+.step .tool{display:inline-flex;align-items:center;gap:5px;margin-top:3px;padding:3px 8px;border-radius:99px;background:#ece7f6;color:#503091;font:400 11px/16px var(--op-font)}.step .tool img{width:12px;height:12px}
+.workflow>ol>li>.step{grid-row:2;min-height:116px}
+.step.solid{background:var(--op-ink);color:#fff;box-shadow:none}.step.solid small{color:var(--op-night-text)}
+.step.side{background:#f3f0f9;box-shadow:none}
+.step.end{background:#fff;box-shadow:none;outline:1.5px dashed var(--op-ink);outline-offset:-1.5px}
+/* the black arrow to the next step */
+.workflow>ol>li:not(:last-child,.last,.any)>.step::after{content:"";position:absolute;left:calc(100% + 2px);top:50%;width:calc(var(--gap) - 5px);height:9px;margin-top:-4.5px;background:var(--op-ink);-webkit-mask:var(--arrow) right/auto 100% no-repeat,linear-gradient(#000 0 0) left/calc(100% - 2px) 1.5px no-repeat;mask:var(--arrow) right/auto 100% no-repeat,linear-gradient(#000 0 0) left/calc(100% - 2px) 1.5px no-repeat;
+ --arrow:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 6 9'%3E%3Cpath d='M1 .8 5 4.5 1 8.2' fill='none' stroke='%23000' stroke-width='1.5' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E")}
+/* several ways in */
+.step.inputs{display:grid;grid-auto-rows:1fr;gap:0;padding:0 8px;align-items:center}
+.step.inputs::before{content:"";position:absolute;left:100%;top:16.7%;bottom:16.7%;width:11px;border:1.5px solid var(--op-ink);border-left:0;border-radius:0 7px 7px 0}
+.workflow .here{position:absolute;left:0;right:0;bottom:calc(100% + 8px);text-align:center;font:600 12px/16px var(--op-font);letter-spacing:-.03em;color:#6a4db5}
+/* side paths, above and below */
+.workflow .up{grid-row:1;align-self:end;display:flex;flex-direction:column-reverse}.workflow .down{grid-row:3;align-self:start;display:flex;flex-direction:column}
+.if{position:relative;height:60px;display:flex;align-items:center;padding-left:calc(50% + 10px);margin-right:-24px;font:600 11px/14px var(--op-font);letter-spacing:-.02em;color:#4b4452}
+.if::before{content:"";position:absolute;left:calc(50% - 12px);top:4px;bottom:5px;width:1.5px;margin-left:-.75px;background:var(--line)}
+.if::after{content:"";position:absolute;left:calc(50% - 12px);width:6px;height:6px;margin-left:-3.75px;border:solid var(--line);border-width:0 1.5px 1.5px 0;bottom:5px;transform:rotate(45deg)}
+.if{text-wrap:balance}:is(.up,.any) .if::before{top:5px;bottom:4px}:is(.up,.any) .if::after{bottom:auto;top:5px;transform:rotate(225deg)}
+/* a side path that comes back to the next step */
+.back{position:absolute;left:100%;top:50%;width:calc(50% + var(--gap));height:calc(50% + 54px);border:solid var(--line);border-width:1.5px 1.5px 0 0;border-radius:0 14px 0 0;font:600 11px/14px var(--op-font);letter-spacing:-.02em;color:#4b4452;text-align:left}
+.back::after{content:"";position:absolute;right:-4.25px;bottom:0;width:6px;height:6px;border:solid var(--line);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+.back>span{position:absolute;left:calc(100% + 10px);bottom:12px;width:88px}.back i{display:none}
+/* something that can happen during several steps */
+.workflow>ol>li.any{grid-row:1;grid-column:var(--from)/var(--to);display:flex;flex-direction:column-reverse;align-items:center}
+.workflow>ol>.any>.step{width:150px;min-height:76px}.any .if{width:150px;margin:0;height:48px;white-space:nowrap}.any .if{padding-left:87px}.any .if::before,.any .if::after{left:50%}
+.any .span{width:calc(100% - 136px);height:22px;margin-bottom:6px;border:1.5px dashed var(--line);border-bottom:0;border-radius:12px 12px 0 0}
+:where(.workflow,.workflow *){box-sizing:border-box;min-width:0}:where(.workflow ol,.workflow p){margin:0;padding:0;list-style:none}
+@media(min-width:901px){.body>.workflow{margin:32px 0 48px calc(-50% - 20px)}section:has(>.body>.workflow) h2{position:static}#drawings>.show+p{margin-bottom:72px}}
+@media(max-width:900px){#drawings>.show+p{margin-bottom:56px}}
+/* done when */
+.done{margin:0 0 20px}.done li{position:relative;padding:8px 0 8px 32px}.done li::before{content:"";position:absolute;left:0;top:11px;width:16px;height:16px;border-radius:5px;box-shadow:inset 0 0 0 1.5px #a79bb0}
+.kinds{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin:0 0 20px}.kinds .step{min-height:116px}.kinds p{margin-top:12px;font-size:13px;line-height:20px;color:var(--op-grey)}.kinds p b{display:block;font-weight:600;letter-spacing:-.03em;color:var(--op-ink)}
+@container (max-width:780px){
+ .workflow>ol{display:block;padding-top:24px}.workflow>ol>li,.workflow>ol>li.any{display:block;padding-bottom:36px}.workflow>ol>li:is(:last-child,.last){padding-bottom:0}.workflow>ol>li.any{padding:24px 0 0 44px}
+ .workflow>ol>li>.step{min-height:76px}.step b{font-size:15px;line-height:20px}.step small,.step .tool{font-size:12px}
+ .step.inputs{grid-auto-rows:auto;padding:14px 8px;gap:6px}.step.inputs::before,.any .span{display:none}
+ .workflow>ol>li:not(:last-child,.last,.any)>.step::after{display:none}
+ .workflow>ol>li:not(:last-child,.last,.any)::before{content:"";position:absolute;left:20px;top:60px;bottom:6px;width:1.5px;background:var(--op-ink)}
+ .workflow>ol>li:not(:last-child,.last,.any)::after{content:"";position:absolute;left:16.5px;bottom:6px;width:7px;height:7px;border:solid var(--op-ink);border-width:0 1.5px 1.5px 0;transform:rotate(45deg)}
+ .workflow .up,.workflow .down{display:block;padding-left:44px}
+ .if,.any .if{height:44px;width:auto;margin:0;padding-left:36px;font-size:13px;line-height:18px}.if::before,.any .if::before{left:20px}.if::after,.any .if::after,.up .if::after{left:20px;top:auto;bottom:5px;transform:rotate(45deg)}
+ .workflow>ol>.any>.step{width:auto}
+ .back{position:static;width:auto;height:auto;border:0;text-align:center}.back::after{display:none}.back>span{position:static;font-size:12px;line-height:17px;color:var(--op-grey)}.back i{display:inline;font-style:normal}
+}
+@supports (corner-shape:superellipse(1.7)){.step,.flow .agent{corner-shape:superellipse(1.7)}}
+@media(max-width:700px){.kinds{grid-template-columns:1fr 1fr}
+.flow{grid-template-columns:104px 1fr 104px;padding:8px 0;min-height:420px}.flow li{font-size:12px}.flow .agent{border-radius:28px}.flow .out{position:absolute;right:0;bottom:16px;width:104px;text-align:center}.flow ul{gap:30px}
+.marked{grid-template-columns:1fr;gap:56px;padding:20px 20px 32px}.marked .paper{padding:22px 20px}.brain{min-height:480px}.brain span{font-size:12px}.brain .x{display:none}
+.stream ol{font-size:12px}.stream ol:last-child{padding:0}.stream{min-height:420px}}

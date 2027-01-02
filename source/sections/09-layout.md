@@ -12,6 +12,7 @@
 ## No lines
 [D] Never separate things with horizontal lines. Use position, space and size.
 [P] The same goes for borders around boxes, table rules, and lines between list items.
+[P] [Workflows](#workflows) are the one exception. Their cards have a thin outline so you can tell the kinds apart, and their arrows join steps.
 
 ## Grid
 [B] One centred column, 960 px wide, split into three. The gap is 20 px on desktop and 16 px on phones.
