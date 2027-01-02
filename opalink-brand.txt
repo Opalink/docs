@@ -453,25 +453,26 @@ background: linear-gradient(#fff, #e0dbe2 8%, #9484d0 17%, #241a2a 34%, #110817 
 ### No lines
 - **LAYOUT-05 [DECIDED]** Never separate things with horizontal lines. Use position, space and size.
 - **LAYOUT-06 [PROPOSED]** The same goes for borders around boxes, table rules, and lines between list items.
+- **LAYOUT-07 [PROPOSED]** Workflows are the one exception. Their cards have a thin outline so you can tell the kinds apart, and their arrows join steps.
 
 ### Grid
-- **LAYOUT-07 [BUILT]** One centred column, 960 px wide, split into three. The gap is 20 px on desktop and 16 px on phones.
-- **LAYOUT-08 [BUILT]** Page margin is 40 px on desktop and 24 px on phones, and grows to clear the notch.
-- **LAYOUT-09 [BUILT]** Space between sections is 192 px on desktop and 136 px on phones.
-- **LAYOUT-10 [BUILT]** Space from a heading to its content is 48 px on desktop and 40 px on phones.
-- **LAYOUT-11 [BUILT]** The layout changes at 768 px.
-- **LAYOUT-12 [BUILT]** Text, headings and buttons are centred on the page. The logo is at the left edge and the social icons at the right.
-- **LAYOUT-13 [DECIDED]** Follow best practice for margins everywhere, not only where it was pointed out.
-- **LAYOUT-14 [DECIDED]** Balance by eye. A centred heading can sit slightly high if it feels better.
+- **LAYOUT-08 [BUILT]** One centred column, 960 px wide, split into three. The gap is 20 px on desktop and 16 px on phones.
+- **LAYOUT-09 [BUILT]** Page margin is 40 px on desktop and 24 px on phones, and grows to clear the notch.
+- **LAYOUT-10 [BUILT]** Space between sections is 192 px on desktop and 136 px on phones.
+- **LAYOUT-11 [BUILT]** Space from a heading to its content is 48 px on desktop and 40 px on phones.
+- **LAYOUT-12 [BUILT]** The layout changes at 768 px.
+- **LAYOUT-13 [BUILT]** Text, headings and buttons are centred on the page. The logo is at the left edge and the social icons at the right.
+- **LAYOUT-14 [DECIDED]** Follow best practice for margins everywhere, not only where it was pointed out.
+- **LAYOUT-15 [DECIDED]** Balance by eye. A centred heading can sit slightly high if it feels better.
 
 ### Editorial pages
 For documents, long pages and this site.
 
-- **LAYOUT-15 [PROPOSED]** Headings sit in the first third and the reading sits in the other two. The gap under a heading stays empty.
-- **LAYOUT-16 [PROPOSED]** Each page opens with one large picture that shows its idea. The words come after.
-- **LAYOUT-17 [PROPOSED]** Mark the exception, not the rule. If most items are the same kind, only the different one gets a label.
-- **LAYOUT-18 [PROPOSED]** Use a big jump in scale once: a large picture beside small type, with nothing in between.
-- **LAYOUT-19 [PROPOSED]** A page ends by opening the next one.
+- **LAYOUT-16 [PROPOSED]** Headings sit in the first third and the reading sits in the other two. The gap under a heading stays empty.
+- **LAYOUT-17 [PROPOSED]** Each page opens with one large picture that shows its idea. The words come after.
+- **LAYOUT-18 [PROPOSED]** Mark the exception, not the rule. If most items are the same kind, only the different one gets a label.
+- **LAYOUT-19 [PROPOSED]** Use a big jump in scale once: a large picture beside small type, with nothing in between.
+- **LAYOUT-20 [PROPOSED]** A page ends by opening the next one.
 
 ### Spacing steps
 
@@ -636,11 +637,31 @@ Dark button: Ink fill, white label, 9 x 16 px padding on desktop and 12 x 22 on 
 - **COMPONENTS-06 [OPEN]** Form fields, menus, tables, dialogs and notifications. Proposals for these are in App design.
 
 ## Explainer drawings
-> Four ways to show a system in one look.
+> Eight ways to show a system in one look.
 
 Example of the Layers drawing, bottom to top: your data, private AI platform, AI agents, your people.
 
+**Layers.** What rests on what.
+
 Example of the Loop drawing. Middle: one costly problem. Around it: find it, build small, expand, hand over.
+
+**Loop.** Steps around one idea.
+
+Example of the Flow drawing. In: invoices (lit), contract terms, delivery dockets, price checks, policy questions, report drafts. Middle: one agent, many skills. Out: your people check the work and decide.
+
+**Flow.** Many inputs, one agent, and a person at the end.
+
+Example of the Marked-up document drawing. Left: a made-up supply agreement with three phrases marked. Right: lower than your standard, ends too early, matches. All three lead to: your manager decides.
+
+**Marked-up document.** Each finding runs back to the words it came from. The contract is made up.
+
+Example of the Company brain drawing. Thousands of points gather around twelve named subjects such as Projects, Contracts and Payments, all linked to one bright centre.
+
+**Company brain.** Each point stands for a document, and each line for a link between two of them.
+
+Example of the Stream drawing. Along the top: order, delivery, invoice, payment, report. Falling out of it: time (faster checks), money (prices matched), money (nothing paid twice), time (reports prepared).
+
+**Stream.** A process running past, with the gains falling out of it.
 
 ### Which one to use
 | Drawing | Use it when | Do not use it when |
@@ -649,23 +670,120 @@ Example of the Loop drawing. Middle: one costly problem. Around it: find it, bui
 | Loop | Steps repeat around one idea | There is a clear end |
 | Swap | Something changes from before to after | The two sides are equal |
 | Strip | Parts follow each other in order | There are more than five |
+| Flow | Many kinds of work go into one agent | Each input takes its own path |
+| Marked-up document | The answer has to point at its source | There is no real page to show |
+| Company brain | The point is how much is joined up | The reader has to follow one link |
+| Stream | You show where a process can save time or money | You need the exact steps |
 
 Swap is on the Voice page and Strip is on the Website page.
 
+These drawings show an idea. To show the exact steps, and what happens when something goes wrong, use a Workflow.
+
 ### Rules
-- **DRAWINGS-01 [PROPOSED]** One idea per drawing, with three to five parts. More than that needs two drawings.
+- **DRAWINGS-01 [PROPOSED]** One idea per drawing, with three to five parts. More than that needs two drawings. Flow can take up to eight inputs, because they read as one group.
 - **DRAWINGS-02 [PROPOSED]** Depth has to mean something. Use layers only when one thing really rests on another.
-- **DRAWINGS-03 [PROPOSED]** Show links through position and light. No arrows, boxes or connecting lines.
-- **DRAWINGS-04 [PROPOSED]** One part is lit with the gradient. The others are glass or white.
-- **DRAWINGS-05 [PROPOSED]** Labels are real text beside the drawing, never tilted with it.
-- **DRAWINGS-06 [PROPOSED]** It has to make sense standing still, for print, slides and people who ask for less motion.
-- **DRAWINGS-07 [PROPOSED]** Colours come from the gradient family only.
+- **DRAWINGS-03 [PROPOSED]** Show links through position, light or strands. No arrows, boxes or plain connecting lines. Workflows are the one exception.
+- **DRAWINGS-04 [PROPOSED]** Strands are bundles of fine purple lines. They fade out at the loose end, and they always lead to something with a name.
+- **DRAWINGS-05 [PROPOSED]** One dark part holds the eye. In Flow it is the agent, and it sits where the strands meet.
+- **DRAWINGS-06 [PROPOSED]** One part is lit with the gradient. The others are glass or white.
+- **DRAWINGS-07 [PROPOSED]** Labels are real text beside the drawing, never tilted with it.
+- **DRAWINGS-08 [PROPOSED]** It has to make sense standing still, for print, slides and people who ask for less motion.
+- **DRAWINGS-09 [PROPOSED]** Colours come from the gradient family only.
 
 ### Use the code
-Put these in the page after the Setup step. The drawings use the classes `layers`, `loop`, `swap` and `strip`.
+Put these in the page after the Setup step. The drawings use the classes `layers`, `loop`, `swap`, `strip`, `flow`, `marked`, `brain` and `stream`.
 
 ```sh
 curl -fsSL --create-dirs "https://docs.opalink.ai/{figures.css,figures.js}" -o "opalink/#1"
+```
+
+## Workflows
+> The exact steps, from what comes in to what comes out.
+
+Example, an invoice from arrival to ready to pay. A made-up company.
+
+1. Start: email, supplier form or scanned post.
+2. Reads the invoice (Gmail, within 1 minute). If it is not an invoice: ignored, nothing saved (ending).
+3. Finds the order (SharePoint). If there is no order: asks the buyer (Teams). If no reply in 2 days: goes to accounts (handoff to a person).
+4. Checks every price (price list). If a price is different: asks the supplier (Gmail). Once it is fixed: back to step 5.
+5. Manager approves (Teams). If the manager says no: returned with a reason (ending).
+6. Finish: ready to pay.
+
+### The four cards
+| Card | Means |
+|---|---|
+| Solid Ink, white text | Where it starts, and the result it reaches |
+| White, thin outline | A step on the main row |
+| Lavender | A side path, for when something is different |
+| White, dashed Ink outline | It ends here, or is handed to a person or another workflow |
+
+### How to read one
+- **WORKFLOWS-01 [DECIDED]** One main row, read from left to right. It shows what happens when everything goes well.
+- **WORKFLOWS-02 [DECIDED]** The first card is marked "Start here", so nobody has to look for the beginning.
+- **WORKFLOWS-03 [DECIDED]** The result is a solid card. It names what the person gets, such as "Ready to pay".
+- **WORKFLOWS-04 [DECIDED]** Side paths sit above or below the step they leave from. Each grey arrow has a short label that starts with "If".
+- **WORKFLOWS-05 [DECIDED]** A dashed card means it ends here, or a person or another workflow takes over.
+- **WORKFLOWS-06 [PROPOSED]** If there are several ways in, put them in the first card and join them into one arrow.
+- **WORKFLOWS-07 [PROPOSED]** If a side path comes back, its arrow lands on the step where the work carries on.
+
+### On each card
+- **WORKFLOWS-08 [DECIDED]** A small grey caption, a bold action of two to four words, and a small tag with the tool.
+- **WORKFLOWS-09 [DECIDED]** Start the action with a plain verb, such as "Finds the order".
+- **WORKFLOWS-10 [DECIDED]** Show the logo beside the tool name when the tool has one.
+- **WORKFLOWS-11 [DECIDED]** No step numbers and no long explanations.
+- **WORKFLOWS-12 [PROPOSED]** Use the caption for the time or the detail, such as "Within 1 minute".
+- **WORKFLOWS-13 [PROPOSED]** When a person decides, say so on the card.
+
+### When steps wait for a reply
+Put the day in the caption. Use one dashed bracket for something that can happen during several steps.
+
+Example, chasing a certificate. Start: it runs out in 30 days. Day 1 sends a reminder, day 3 sends a text, day 6 calls the supplier, day 10 goes to the site manager (handoff). If it arrives at any point: files it and stops.
+
+### Done when
+Every workflow ends with a short list of tests. The work is finished when all of them pass.
+
+- [ ] A test invoice by email, form and scanned post is read each time
+- [ ] A test message that is not an invoice is ignored
+- [ ] A test invoice with a wrong price sends a query to the supplier
+- [ ] A test invoice with no order reaches a person after 2 days
+- [ ] Nothing is marked ready to pay until a manager approves it
+
+- **WORKFLOWS-14 [PROPOSED]** Write four or five tests that anyone can run with a made-up example.
+- **WORKFLOWS-15 [PROPOSED]** Test the side paths too, not only the main row.
+- **WORKFLOWS-16 [PROPOSED]** The list has open boxes and space between the lines. No dividers.
+
+### Size
+- **WORKFLOWS-17 [PROPOSED]** Six cards at most on the main row. A longer job becomes two workflows, and the first one ends by naming the second.
+- **WORKFLOWS-18 [PROPOSED]** One workflow on a page, with a title, a short summary, the drawing and the list.
+- **WORKFLOWS-19 [PROPOSED]** Labels never touch a card or cross an arrow.
+- **WORKFLOWS-20 [PROPOSED]** On a phone the row turns into one column, and side paths sit under their step.
+
+### Workflow or explainer
+| Show this | Use |
+|---|---|
+| The idea, to someone new | An explainer drawing |
+| The exact steps, to the people who will use it | A workflow |
+| A proposal | An explainer drawing first, then the workflows |
+
+### Use the code
+Put this in the page after the Setup step. The styles are in `figures.css`. Add `side`, `end` or `solid` to a `step` to change the card, and `up` or `down` to place a side path. For fewer than six steps, set `--cols` on the figure.
+
+```html
+<figure class="workflow" style="--cols:3">
+  <ol>
+    <li>
+      <div class="step solid"><span class="here">Start here</span><b>Invoice arrives</b></div>
+    </li>
+    <li>
+      <div class="step"><small>Order and delivery</small><b>Finds the order</b><span class="tool">SharePoint</span></div>
+      <div class="down">
+        <p class="if">If there is no order</p>
+        <div class="step side"><b>Asks the buyer</b></div>
+      </div>
+    </li>
+    <li><div class="step solid"><b>Ready to pay</b></div></li>
+  </ol>
+</figure>
 ```
 
 ## App design

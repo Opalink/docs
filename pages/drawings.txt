@@ -1,9 +1,29 @@
 # Explainer drawings
-> Four ways to show a system in one look.
+> Eight ways to show a system in one look.
 
 Example of the Layers drawing, bottom to top: your data, private AI platform, AI agents, your people.
 
+**Layers.** What rests on what.
+
 Example of the Loop drawing. Middle: one costly problem. Around it: find it, build small, expand, hand over.
+
+**Loop.** Steps around one idea.
+
+Example of the Flow drawing. In: invoices (lit), contract terms, delivery dockets, price checks, policy questions, report drafts. Middle: one agent, many skills. Out: your people check the work and decide.
+
+**Flow.** Many inputs, one agent, and a person at the end.
+
+Example of the Marked-up document drawing. Left: a made-up supply agreement with three phrases marked. Right: lower than your standard, ends too early, matches. All three lead to: your manager decides.
+
+**Marked-up document.** Each finding runs back to the words it came from. The contract is made up.
+
+Example of the Company brain drawing. Thousands of points gather around twelve named subjects such as Projects, Contracts and Payments, all linked to one bright centre.
+
+**Company brain.** Each point stands for a document, and each line for a link between two of them.
+
+Example of the Stream drawing. Along the top: order, delivery, invoice, payment, report. Falling out of it: time (faster checks), money (prices matched), money (nothing paid twice), time (reports prepared).
+
+**Stream.** A process running past, with the gains falling out of it.
 
 ## Which one to use
 | Drawing | Use it when | Do not use it when |
@@ -12,20 +32,28 @@ Example of the Loop drawing. Middle: one costly problem. Around it: find it, bui
 | Loop | Steps repeat around one idea | There is a clear end |
 | Swap | Something changes from before to after | The two sides are equal |
 | Strip | Parts follow each other in order | There are more than five |
+| Flow | Many kinds of work go into one agent | Each input takes its own path |
+| Marked-up document | The answer has to point at its source | There is no real page to show |
+| Company brain | The point is how much is joined up | The reader has to follow one link |
+| Stream | You show where a process can save time or money | You need the exact steps |
 
 Swap is on the [Voice](voice.txt) page and Strip is on the [Website](web.txt) page.
 
+These drawings show an idea. To show the exact steps, and what happens when something goes wrong, use a [Workflow](workflows.txt).
+
 ## Rules
-- **DRAWINGS-01 [PROPOSED]** One idea per drawing, with three to five parts. More than that needs two drawings.
+- **DRAWINGS-01 [PROPOSED]** One idea per drawing, with three to five parts. More than that needs two drawings. Flow can take up to eight inputs, because they read as one group.
 - **DRAWINGS-02 [PROPOSED]** Depth has to mean something. Use layers only when one thing really rests on another.
-- **DRAWINGS-03 [PROPOSED]** Show links through position and light. No arrows, boxes or connecting lines.
-- **DRAWINGS-04 [PROPOSED]** One part is lit with the gradient. The others are glass or white.
-- **DRAWINGS-05 [PROPOSED]** Labels are real text beside the drawing, never tilted with it.
-- **DRAWINGS-06 [PROPOSED]** It has to make sense standing still, for print, slides and people who ask for less motion.
-- **DRAWINGS-07 [PROPOSED]** Colours come from the gradient family only.
+- **DRAWINGS-03 [PROPOSED]** Show links through position, light or strands. No arrows, boxes or plain connecting lines. [Workflows](#workflows) are the one exception.
+- **DRAWINGS-04 [PROPOSED]** Strands are bundles of fine purple lines. They fade out at the loose end, and they always lead to something with a name.
+- **DRAWINGS-05 [PROPOSED]** One dark part holds the eye. In Flow it is the agent, and it sits where the strands meet.
+- **DRAWINGS-06 [PROPOSED]** One part is lit with the gradient. The others are glass or white.
+- **DRAWINGS-07 [PROPOSED]** Labels are real text beside the drawing, never tilted with it.
+- **DRAWINGS-08 [PROPOSED]** It has to make sense standing still, for print, slides and people who ask for less motion.
+- **DRAWINGS-09 [PROPOSED]** Colours come from the gradient family only.
 
 ## Use the code
-Put these in the page after the [Setup](setup.txt) step. The drawings use the classes `layers`, `loop`, `swap` and `strip`.
+Put these in the page after the [Setup](setup.txt) step. The drawings use the classes `layers`, `loop`, `swap`, `strip`, `flow`, `marked`, `brain` and `stream`.
 
 ```sh
 curl -fsSL --create-dirs "https://docs.opalink.ai/{figures.css,figures.js}" -o "opalink/#1"

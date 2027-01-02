@@ -10,6 +10,7 @@ Opalink builds private AI infrastructure for large companies. The brand is seaml
 - Small type. Website headline 28 px on desktop, 32 px on phones. Label 14/15. Sentence 12/13.
 - Lots of white space, balanced. One centred column of 960 px, three columns, 20 px gap. Spacing steps: 8 16 20 24 32 48 80 128 136 192.
 - Corners are continuous Apple style curves: 20 px on desktop, 24 px on phones. Cards have a thin top highlight and a soft bottom shadow.
+- Workflows show exact steps: one row of cards from left to right, "Start here" on the first, a solid Ink card for the result, lavender side paths with "If" labels, and a dashed outline for an ending or a handoff.
 - Motion is smooth and small: `cubic-bezier(.22,1,.36,1)`, 0.4 to 0.8 s.
 - Logo: the word Opalink in Inter SemiBold at -0.07em, Ink or white. Top left, or tucked tightly into the top right corner of a banner.
 

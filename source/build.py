@@ -75,7 +75,7 @@ def ht_page(p):
     first, *rest = re.split(r'(?=<h2>)', h)
     return first + ''.join('<section>' + re.sub(r'^(<h2>.*?</h2>)', r'\1<div class="body">', x, flags=re.S) + '</div></section>' for x in rest)
 GROUPS = [('', ['start', 'setup']), (enterprise.NAME, enterprise.PAGES), ('Foundation', ['philosophy', 'message', 'voice']), ('Identity', ['logo', 'signature', 'colour', 'gradients', 'type', 'layout', 'shape', 'motion']),
-  ('Digital', ['web', 'mobile', 'components', 'drawings', 'app']), ('Film', ['film', 'screenwords', 'explainers', 'sound', 'devices', 'filmwords', 'brief']), ('Content', ['content', 'pieces', 'transitions']), ('Use', ['access', 'never', 'prompts', 'maker', 'open'])]
+  ('Digital', ['web', 'mobile', 'components', 'drawings', 'workflows', 'app']), ('Film', ['film', 'screenwords', 'explainers', 'sound', 'devices', 'filmwords', 'brief']), ('Content', ['content', 'pieces', 'transitions']), ('Use', ['access', 'never', 'prompts', 'maker', 'open'])]
 used = sum((g for _, g in GROUPS), []); pages = [p for p in pages if p['id'] in used]
 by = {p['id']: p for p in pages}; assert sorted(sum((g for _, g in GROUPS), [])) == sorted(by)
 MENU = enterprise.MENU

@@ -139,8 +139,51 @@ def maker(T):
       '<fieldset><legend>Size</legend><div class="opts">' + opt('size', [('1080x1440', 'Instagram post'), ('1080x1920', 'Story'), ('1080x1350', 'LinkedIn post'), ('1200x627', 'Link preview'), ('1600x900', 'X post')]) + '</div></fieldset>'
       '<p class="say" role="status"></p><button class="cta" type="submit">Save picture</button> <button class="again" type="button">New gradient</button></div>'
       '<div class="out"><canvas id="post" role="img" aria-label="Preview of the post"></canvas></div></form>')
-HTML = dict(maker=maker, hero=hero, files=files, emphasis=emphasis, logos=logos, favicon=favicon, swatches=swatches, gradients=gradients, type=typ, spacing=spacing, corners=corners, cards=cards, web=web, mobile=mobile, components=components, app=app, signature=signature, pieces=pieces, cuts=cuts, films=films, credits=credits, parts=parts, sits=sits, loop=loop, swap=swap, beats=beats, remove=remove, curve=curve, thirds=thirds, balance=balance, working=working, launch=launch, frames=frames, caption=caption, moves=moves, soundline=soundline)
-TEXT = dict(sits='Example of the Layers drawing, bottom to top: your data, private AI platform, AI agents, your people.',
+STRANDS = '<canvas class="strands" aria-hidden="true"></canvas>'
+def flow(T):
+    P = ['Invoices', 'Contract terms', 'Delivery dockets', 'Price checks', 'Policy questions', 'Report drafts']
+    return f'<figure class="show flow" aria-label="Six kinds of work go into one agent, and your people check what comes out">{STRANDS}<ul>' + ''.join(f'<li{" class=on" if k == 0 else ""}>{p}</li>' for k, p in enumerate(P)) + f'</ul><div class="agent">{cv("panel")}<b>One agent</b><span>Many skills</span></div><div class="out"><b>Your people</b><span>Check the work and decide</span></div></figure>'
+def marked(T):
+    return f'<figure class="show marked" aria-label="A made-up contract with three phrases marked, each linked to what was found">{cv("panel")}{STRANDS}<div class="paper"><h4>Supply agreement</h4><b>4. Delivery</b><p>Goods are delivered to the site named in the order.</p><b>5. Insurance</b><p>The supplier holds cover of <mark>at least $5 million</mark> for each event. Cover stays in place <mark>until the goods arrive</mark>. The supplier shows <mark>proof of cover when asked</mark>.</p><b>6. Payment</b><p>Each correct invoice is paid within 30 days.</p><b>7. Ending</b><p>Either side may end this agreement with 60 days of notice.</p></div><ul><li><b>Lower than your standard</b>You ask for $10 million</li><li><b>Ends too early</b>Yours runs to the end of the contract</li><li><b>Matches</b>Same as your standard wording</li><li><b>Your manager decides</b>Accept, ask for a change or reject</li></ul></figure>'
+def brain(T):
+    P = [('Projects', 36, 24, 0), ('Property', 53, 13, 0), ('Tax', 68, 27, 0), ('Meetings', 78, 42, 1), ('Contracts', 70, 56, 0), ('Insurance', 76, 72, 1), ('Suppliers', 60, 82, 0), ('Policies', 46, 88, 1), ('Approvals', 32, 78, 0), ('Reporting', 24, 62, 1), ('Payments', 22, 42, 0), ('Procedures', 38, 48, 1)]
+    return f'<figure class="show brain" aria-label="A company brain: thousands of documents gathered around twelve subjects">{STRANDS}' + ''.join(f'<span{" class=x" if x else ""} style="left:{a}%;top:{b}%">{n}</span>' for n, a, b, x in P) + '</figure>'
+def stream(T):
+    return f'<figure class="show stream" aria-label="A process from order to report, with the time and money it can save">{STRANDS}<ol>' + ''.join(f'<li><b>{n}</b></li>' for n in ('Order', 'Delivery', 'Invoice', 'Payment', 'Report')) + '</ol><ol>' + ''.join(f'<li><b>{a}</b><span>{d}</span></li>' for a, d in [('Time', 'Faster checks'), ('Money', 'Prices matched'), ('Money', 'Nothing paid twice'), ('Time', 'Reports prepared')]) + '</ol></figure>'
+LOGO = {'Gmail': 'gmail', 'SharePoint': 'sharepoint', 'Teams': 'teams', 'Google Drive': 'google-drive'}
+def step(name, cap='', tool='', kind='', extra=''):
+    return f'<div class="step {kind}">'.replace(' ">', '">') + (f'<small>{cap}</small>' if cap else '') + f'<b>{name}</b>' + (f'<span class="tool">' + (f'<img src="enterprise/apps/{LOGO[tool]}.svg" alt="">' if tool in LOGO else '') + f'{tool}</span>' if tool else '') + extra + '</div>'
+def iff(t): return f'<p class="if">{t}</p>'
+def workflow(T):
+    back = '<div class="back"><span>Once it is fixed<i>, go on to the next step</i></span></div>'
+    return '<figure class="workflow" aria-label="Workflow: an invoice arrives, is read, matched, checked and approved, then is ready to pay"><ol>' + ''.join([
+      '<li><div class="step solid inputs"><span class="here">Start here</span><b>Email</b><b>Supplier form</b><b>Scanned post</b></div></li>',
+      '<li>' + step('Reads the invoice', 'Within 1 minute', 'Gmail') + '<div class="down">' + iff('If it is not an invoice') + step('Ignored, nothing saved', '', '', 'end') + '</div></li>',
+      '<li>' + step('Finds the order', 'Order and delivery', 'SharePoint') + '<div class="down">' + iff('If there is no order') + step('Asks the buyer', '', 'Teams', 'side') + iff('If no reply in 2 days') + step('Goes to accounts', 'A person takes over', '', 'end') + '</div></li>',
+      '<li>' + step('Checks every price', 'Line by line', 'Price list') + '<div class="up">' + iff('If a price is different') + step('Asks the supplier', 'Draft, then sent', 'Gmail', 'side', back) + '</div></li>',
+      '<li>' + step('Manager approves', 'A person decides', 'Teams') + '<div class="down">' + iff('If the manager says no') + step('Returned with a reason', '', 'Gmail', 'end') + '</div></li>',
+      '<li>' + step('Ready to pay', '', '', 'solid') + '</li>']) + '</ol></figure>'
+def chase(T):
+    return '<figure class="workflow" style="--cols:5" aria-label="Workflow: reminders for a certificate, which stop as soon as it arrives"><ol>' + ''.join([
+      '<li><div class="step solid"><span class="here">Start here</span><small>30 days before</small><b>Certificate runs out soon</b></div></li>',
+      '<li>' + step('Sends a reminder', 'Day 1', 'Gmail') + '</li>', '<li>' + step('Sends a text', 'Day 3', 'SMS') + '</li>', '<li>' + step('Calls the supplier', 'Day 6', 'Phone') + '</li>',
+      '<li class="last">' + step('Goes to the site manager', 'Day 10', 'Teams', 'end') + '</li>',
+      '<li class="any" style="--from:2;--to:5"><div class="span"></div>' + iff('If it arrives at any point') + step('Files it and stops', '', 'SharePoint', 'side') + '</li>']) + '</ol></figure>'
+DONE = ['A test invoice by email, form and scanned post is read each time', 'A test message that is not an invoice is ignored', 'A test invoice with a wrong price sends a query to the supplier', 'A test invoice with no order reaches a person after 2 days', 'Nothing is marked ready to pay until a manager approves it']
+def done(T): return '<ul class="done">' + ''.join(f'<li>{d}</li>' for d in DONE) + '</ul>'
+def kinds(T):
+    P = [(step('Invoice arrives', 'Start here', '', 'solid'), 'Solid', 'Where it starts, and the result it reaches.'), (step('Finds the order', 'Order and delivery', 'SharePoint'), 'White', 'A step on the main row.'), (step('Asks the buyer', '', 'Teams', 'side'), 'Lavender', 'A side path, for when something is different.'), (step('Goes to accounts', 'A person takes over', '', 'end'), 'Dashed', 'It ends here, or is handed to a person or another workflow.')]
+    return '<div class="kinds">' + ''.join(f'<div>{c}<p><b>{n}</b>{d}</p></div>' for c, n, d in P) + '</div>'
+HTML = dict(flow=flow, marked=marked, brain=brain, stream=stream, workflow=workflow, chase=chase, done=done, kinds=kinds, maker=maker, hero=hero, files=files, emphasis=emphasis, logos=logos, favicon=favicon, swatches=swatches, gradients=gradients, type=typ, spacing=spacing, corners=corners, cards=cards, web=web, mobile=mobile, components=components, app=app, signature=signature, pieces=pieces, cuts=cuts, films=films, credits=credits, parts=parts, sits=sits, loop=loop, swap=swap, beats=beats, remove=remove, curve=curve, thirds=thirds, balance=balance, working=working, launch=launch, frames=frames, caption=caption, moves=moves, soundline=soundline)
+TEXT = dict(flow='Example of the Flow drawing. In: invoices (lit), contract terms, delivery dockets, price checks, policy questions, report drafts. Middle: one agent, many skills. Out: your people check the work and decide.',
+ marked='Example of the Marked-up document drawing. Left: a made-up supply agreement with three phrases marked. Right: lower than your standard, ends too early, matches. All three lead to: your manager decides.',
+ brain='Example of the Company brain drawing. Thousands of points gather around twelve named subjects such as Projects, Contracts and Payments, all linked to one bright centre.',
+ stream='Example of the Stream drawing. Along the top: order, delivery, invoice, payment, report. Falling out of it: time (faster checks), money (prices matched), money (nothing paid twice), time (reports prepared).',
+ workflow='Example, an invoice from arrival to ready to pay. A made-up company.\n\n1. Start: email, supplier form or scanned post.\n2. Reads the invoice (Gmail, within 1 minute). If it is not an invoice: ignored, nothing saved (ending).\n3. Finds the order (SharePoint). If there is no order: asks the buyer (Teams). If no reply in 2 days: goes to accounts (handoff to a person).\n4. Checks every price (price list). If a price is different: asks the supplier (Gmail). Once it is fixed: back to step 5.\n5. Manager approves (Teams). If the manager says no: returned with a reason (ending).\n6. Finish: ready to pay.',
+ chase='Example, chasing a certificate. Start: it runs out in 30 days. Day 1 sends a reminder, day 3 sends a text, day 6 calls the supplier, day 10 goes to the site manager (handoff). If it arrives at any point: files it and stops.',
+ done='\n'.join(f'- [ ] {d}' for d in DONE),
+ kinds='| Card | Means |\n|---|---|\n| Solid Ink, white text | Where it starts, and the result it reaches |\n| White, thin outline | A step on the main row |\n| Lavender | A side path, for when something is different |\n| White, dashed Ink outline | It ends here, or is handed to a person or another workflow |',
+ sits='Example of the Layers drawing, bottom to top: your data, private AI platform, AI agents, your people.',
  loop='Example of the Loop drawing. Middle: one costly problem. Around it: find it, build small, expand, hand over.',
  swap='| Vague | Clear |\n|---|---|\n| Leverage cutting-edge AI | AI that runs in your own systems |\n| Unlock your true potential | Start with one costly problem |\n| Seamless end-to-end solutions | Connect finance and operations |\n| Supercharge your workforce | Train your people to run it |',
  launch='\n'.join(f'{k + 1}. {n}: {d}' for k, (n, d) in enumerate(LAUNCH)),
